@@ -79,6 +79,7 @@ Data:AddBossLoot(237, { -- Golem Lord Argelmach
     { 11669, 0.205 }, -- Naglering
     { 11819, 0.242 }, -- Second Wind
     { 273113, 0.062 }, -- Blueprint: Master Forge
+    { 273127 }, -- Golem Heart
 })
 
 Data:AddBossLoot(238, { -- Hurley Blackbreath
@@ -248,7 +249,7 @@ Data:AddQuests(230, {
     { id = 3802, name = "Dark Iron Legacy", side = "Both", requiredLevel = 48, xp = 9450, objective = "Slay Fineous Darkvire and recover the great hammer, Ironfel. Take Ironfel to the Shrine of Thaurissan and place it on the statue of Franclorn Forgewright.", description = "Speak to Franclorn's ghost while dead. Kill Fineous Darkvire for Ironfel and place it on Franclorn's monument by the Ring of Law. The Shadowforge Key opens shortcuts inside BRD.", requires = { { id = 3801, name = "Dark Iron Legacy" } }, start = { description = "Blackrock Mountain", npc = "Franclorn Forgewright" }, turnIn = { description = "Blackrock Mountain", npc = "Franclorn Forgewright" }, items = {
         { 11000 }, -- Shadowforge Key
     } },
-    { id = 4123, name = "The Heart of the Mountain", side = "Both", requiredLevel = 50, xp = 10450, objective = "Bring the Heart of the Mountain to Maxwort Uberglint in the Burning Steppes.", description = "The Heart of the Mountain is in the vault safe after the Dark Keepers.", start = { description = "Burning Steppes", location = { 1428, 65.2, 23.8 }, npc = "Maxwort Uberglint" }, turnIn = { description = "Burning Steppes", location = { 1428, 65.2, 23.8 }, npc = "Maxwort Uberglint" }, items = {} },
+    { id = 4123, name = "The Heart of the Mountain", side = "Both", requiredLevel = 50, xp = 10450, objective = "Bring the Heart of the Mountain to Maxwort Uberglint in the Burning Steppes.", description = "Bring 12 Relic Coffer Keys for the group. Open all 12 coffers in the Black Vault to spawn Watchman Doomgrip, then defeat him for the key to the Heart of the Mountain.", start = { description = "Burning Steppes", location = { 1428, 65.2, 23.8 }, npc = "Maxwort Uberglint" }, turnIn = { description = "Burning Steppes", location = { 1428, 65.2, 23.8 }, npc = "Maxwort Uberglint" }, items = {} },
     { id = 4083, name = "The Spectral Chalice", side = "Both", requiredLevel = 40, xp = 5650, objective = "Bring Gloom'rel 2 Star Rubies, 20 Gold Bars and 10 Truesilver Bars, then place them in the Spectral Chalice in the Summoners' Tomb.", description = "Mining 230. Talk to Gloom'rel before the Seven fight; give the Spectral Chalice 2 Star Rubies, 20 Gold Bars and 10 Truesilver Bars to learn Smelt Dark Iron.", start = { description = "Blackrock Depths", npc = "Gloom'rel" }, turnIn = { description = "Blackrock Depths", npc = "Gloom'rel" }, items = {} },
     { id = 4136, name = "Ribbly Screwspigot", side = "Both", requiredLevel = 48, xp = 5550, objective = "Bring Ribbly's Head to Yuka Screwspigot in the Burning Steppes.", description = "Optional introductory quest:", start = { description = "Flame Crest, Burning Steppes", location = { 1428, 66, 22 }, npc = "Yuka Screwspigot" }, turnIn = { description = "Flame Crest, Burning Steppes", location = { 1428, 66, 22 }, npc = "Yuka Screwspigot" }, items = {
         { 11865 }, -- Rancor Boots

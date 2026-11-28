@@ -312,13 +312,13 @@
       "requires": [86791],
       "start": {
         "npc": "Korsa",
-        "location": [1447, 63, 23.3],
-        "description": "Korsa, outside Legashi Stronghold, Azshara (63.0, 23.3)"
+        "location": [1447, 62.9, 21.1],
+        "description": "Outside Legashi Stronghold, Azshara"
       },
       "turnIn": {
         "npc": "Korsa",
-        "location": [1447, 63, 23.3],
-        "description": "Korsa, outside Legashi Stronghold, Azshara (63.0, 23.3)"
+        "location": [1447, 62.9, 21.1],
+        "description": "Outside Legashi Stronghold, Azshara"
       },
       "items": []
     },
@@ -328,16 +328,17 @@
       "requiredLevel": 47,
       "xp": 5450,
       "objective": "Kill 6 Legashi Hellraisers, 4 Legashi Soulstealers, and 2 Legashi Blackguards for Korsa outside Legashi Stronghold.",
-      "requires": [86777],
+      "description": "Pick this up alongside Master Feardred before entering Legashi Stronghold.",
+      "requires": [86791],
       "start": {
         "npc": "Korsa",
-        "location": [1447, 63, 23.3],
-        "description": "Korsa, outside Legashi Stronghold, Azshara (63.0, 23.3)"
+        "location": [1447, 62.9, 21.1],
+        "description": "Outside Legashi Stronghold, Azshara"
       },
       "turnIn": {
         "npc": "Korsa",
-        "location": [1447, 63, 23.3],
-        "description": "Korsa, outside Legashi Stronghold, Azshara (63.0, 23.3)"
+        "location": [1447, 62.9, 21.1],
+        "description": "Outside Legashi Stronghold, Azshara"
       },
       "items": []
     },
@@ -347,7 +348,7 @@
       "requiredLevel": 47,
       "xp": 5450,
       "objective": "Help Graal break out of Legashi Stronghold, then inform Korsa outside Legashi Stronghold.",
-      "requires": [86792],
+      "requires": [86777, 86792],
       "start": {
         "npc": "Graal",
         "location": [1447, 65.9, 14.4],
@@ -355,8 +356,8 @@
       },
       "turnIn": {
         "npc": "Korsa",
-        "location": [1447, 63, 23.3],
-        "description": "Korsa, outside Legashi Stronghold, Azshara (63.0, 23.3)"
+        "location": [1447, 62.9, 21.1],
+        "description": "Outside Legashi Stronghold, Azshara"
       },
       "items": []
     },
@@ -369,8 +370,8 @@
       "requires": [86796],
       "start": {
         "npc": "Korsa",
-        "location": [1447, 63, 23.3],
-        "description": "Korsa, outside Legashi Stronghold, Azshara (63.0, 23.3)"
+        "location": [1447, 62.9, 21.1],
+        "description": "Outside Legashi Stronghold, Azshara"
       },
       "turnIn": {
         "npc": "Gatekeeper Rageroar",
@@ -538,8 +539,8 @@
       },
       "turnIn": {
         "npc": "Korsa",
-        "location": [1447, 63, 23.3],
-        "description": "outside Legashi Stronghold, Azshara"
+        "location": [1447, 62.9, 21.1],
+        "description": "Outside Legashi Stronghold, Azshara"
       },
       "items": []
     }

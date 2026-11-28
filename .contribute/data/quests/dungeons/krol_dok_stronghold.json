@@ -774,8 +774,8 @@
       },
       "turnIn": {
         "npc": "Clubtoe",
-        "location": [2548, 50, 47],
-        "description": "Clubtoe, in the cave under Sunnyglade, Riverglades (50.0, 47.0; the cave's entrance is near 50, 46)"
+        "location": [2548, 49.9, 46],
+        "description": "In the cave beneath Sunnyglade, Riverglades"
       },
       "items": []
     },
@@ -790,13 +790,13 @@
       "requires": [94727],
       "start": {
         "npc": "Clubtoe",
-        "location": [2548, 50, 47],
-        "description": "Clubtoe, in the cave under Sunnyglade, Riverglades (50.0, 47.0; the cave's entrance is near 50, 46)"
+        "location": [2548, 49.9, 46],
+        "description": "In the cave beneath Sunnyglade, Riverglades"
       },
       "turnIn": {
         "npc": "Twilight Brute",
-        "location": [2548, 49.2, 46.7],
-        "description": "Twilight Brute, in the cave under Sunnyglade, Riverglades (49.2, 46.7)"
+        "location": [2548, 49.3, 46.9],
+        "description": "In the cave beneath Sunnyglade, Riverglades"
       },
       "items": []
     },
@@ -811,13 +811,13 @@
       "requires": [95417],
       "start": {
         "npc": "Twilight Brute",
-        "location": [2548, 49.2, 46.7],
-        "description": "Twilight Brute, in the cave under Sunnyglade, Riverglades (49.2, 46.7)"
+        "location": [2548, 49.3, 46.9],
+        "description": "In the cave beneath Sunnyglade, Riverglades"
       },
       "turnIn": {
         "npc": "Clubtoe",
-        "location": [2548, 50, 47],
-        "description": "Clubtoe, in the cave under Sunnyglade, Riverglades (50.0, 47.0; the cave's entrance is near 50, 46)"
+        "location": [2548, 49.9, 46],
+        "description": "In the cave beneath Sunnyglade, Riverglades"
       },
       "items": []
     },
