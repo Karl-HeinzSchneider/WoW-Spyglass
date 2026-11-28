@@ -447,7 +447,7 @@
       "requiredLevel": 50,
       "xp": 10450,
       "objective": "Bring the Heart of the Mountain to Maxwort Uberglint in the Burning Steppes.",
-      "description": "The Heart of the Mountain is in the vault safe after the Dark Keepers.",
+      "description": "Bring 12 Relic Coffer Keys for the group. Open all 12 coffers in the Black Vault to spawn Watchman Doomgrip, then defeat him for the key to the Heart of the Mountain.",
       "start": {
         "npc": "Maxwort Uberglint",
         "location": [1428, 65.2, 23.8],
@@ -852,6 +852,7 @@
       "side": "Alliance",
       "requiredLevel": 48,
       "objective": "Slay Overmaster Pyron and return to Jalinda Sprig. You recall Jalinda talking about Pyron guarding the quarry. Perhaps you should search there?",
+      "description": "Overmaster Pyron is just outside the Blackrock Depths instance entrance.",
       "start": {
         "npc": "Jalinda Sprig",
         "location": [1428, 85.4, 70],

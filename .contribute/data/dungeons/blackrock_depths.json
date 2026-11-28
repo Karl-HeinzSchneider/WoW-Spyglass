@@ -338,6 +338,10 @@
           "item": 273113,
           "name": "Blueprint: Master Forge",
           "chance": 0.062
+        },
+        {
+          "item": 273127,
+          "name": "Golem Heart"
         }
       ]
     },

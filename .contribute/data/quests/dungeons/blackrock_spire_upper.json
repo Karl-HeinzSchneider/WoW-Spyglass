@@ -425,11 +425,12 @@
       "requiredLevel": 50,
       "xp": 9950,
       "objective": "Follow Reginald Windsor through Stormwind. Protect him from harm!",
+      "description": "Speak to Squire Rowe at the gates to summon Reginald Windsor for the escort.",
       "requires": [6402],
       "start": {
-        "npc": "Reginald Windsor",
-        "location": [1429, 32, 49.2],
-        "description": "Elwynn Forest"
+        "npc": "Squire Rowe",
+        "location": [1453, 74.2, 90.3],
+        "description": "Stormwind gates"
       },
       "turnIn": {
         "npc": "Highlord Bolvar Fordragon",
