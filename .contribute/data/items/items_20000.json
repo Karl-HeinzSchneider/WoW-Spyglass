@@ -8662,7 +8662,7 @@
     "classID": 12,
     "subclassID": 0,
     "slot": "INVTYPE_NON_EQUIP_IGNORE",
-    "bind": 4,
+    "bind": 0,
     "icon": 134332,
     "sellPrice": 0,
     "stackCount": 250,

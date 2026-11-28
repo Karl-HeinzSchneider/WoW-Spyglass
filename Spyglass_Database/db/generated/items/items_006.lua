@@ -2384,7 +2384,7 @@ Data:AddItems({
     [20401] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 134458, nil, 0, 1, 0, 0, false },
     [20402] = { 2, 60, 0, 15, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 132093, nil, 0, 1, 0, 0, false },
     [20403] = { 2, 60, 0, 15, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 135971, nil, 0, 1, 0, 0, false },
-    [20404] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 134332, nil, 0, 250, 0, 0, false },
+    [20404] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 0, 134332, nil, 0, 250, 0, 0, false },
     [20405] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 0, 134331, nil, 0, 1, 0, 0, false },
     [20406] = { 2, 60, 60, 4, 1, "INVTYPE_SHOULDER", 0, 135036, { RESISTANCE0_NAME = 58 }, 1929, 1, 492, 0, false },
     [20407] = { 2, 60, 60, 4, 1, "INVTYPE_ROBE", 0, 132658, { RESISTANCE0_NAME = 77 }, 2581, 1, 492, 0, false },
