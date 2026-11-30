@@ -34,8 +34,8 @@ format of every file here (instance files with split dungeons, `displayName`, bo
 - Only ids matter: every `name` in an item row is informational and rewritten by `fix`. A boss's
   `name`, a split dungeon's `name`, `displayName` and quest titles are the exceptions `fix` leaves
   alone.
-- A new instance only shows in the browser once its `SG.InstanceFolder(<id>)` line in
-  `Spyglass/modules/dungeons/dungeons.lua` or `raids/raids.lua` is uncommented.
+- A new instance only shows in the browser once its ID in `Spyglass/modules/dungeons/dungeons.lua`
+  or its `SG.InstanceFolder(<id>)` line in `raids/raids.lua` is uncommented.
 - Texture paths in JSON need `\\`; write these files with the Write/Edit tools, not shell
   heredocs.
 - When asked to pull data in from somewhere (a website's drop tables, a spreadsheet), do it with

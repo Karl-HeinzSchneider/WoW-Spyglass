@@ -99,9 +99,9 @@ Spyglass`, no private table); never give them private hooks.
 - Root order by `order`: dungeons 10, raids 20, itemsets 25, crafting 30, reputation 40, pvp 50,
   collections 60, lists 70. The database companion's `items` module follows at 1000, after a
   spacer.
-- `raids` and `dungeons` are `display = "tiles"` modules listing explicit `SG.InstanceFolder(id)`
-  lines, commented out until the instance has curated loot (a split dungeon's parts by their own
-  ids, e.g. `18901`). Crafting, reputation, pvp and collections return `SG.ListFolders(kind)`;
+- `raids` and `dungeons` are `display = "tiles"` modules listing explicit instance IDs, commented out until the
+  instance has curated loot (a split dungeon's parts by their own IDs, e.g. `18901`). Dungeons
+  skip IDs missing from the generated data. Crafting, reputation, pvp and collections return `SG.ListFolders(kind)`;
   `reputation` groups its tiles by parent faction, `crafting` sets `showIcon` on each tile, and
   `collections` ships with curated lists for Mounts, Toys, and Tarnished Undermine Real rewards.
 - `itemsets` shows dungeon sets and their Forever upgrade variants in Tier 0/0.5.
