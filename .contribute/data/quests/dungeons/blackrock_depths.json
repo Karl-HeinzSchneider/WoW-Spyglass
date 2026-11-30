@@ -246,7 +246,7 @@
       "requiredLevel": 52,
       "xp": 11450,
       "objective": "Travel to Blackrock Depths and slay Bael'Gar. Use the Altered Black Dragonflight Molt on Bael'Gar's remains to capture the Fiery Essence. Return the Encased Fiery Essence to Cyrus Therepentous.",
-      "description": "Show Cyrus a Black Dragonflight Molt first (A Taste of Flame, or kill the drake he summons). Then kill Bael'Gar and use the Altered Black Dragonflight Molt on his remains to collect the Encased Fiery Essence.",
+      "description": "Show Cyrus Therepentous a Black Dragonflight Molt. You can earn one through the Divine Retribution chain or by defeating the level 54 elite Frenzied Black Drake he summons. Then kill Bael'Gar and use the Altered Black Dragonflight Molt on his remains.",
       "requires": [4022],
       "start": {
         "npc": "Cyrus Therepentous",

@@ -133,6 +133,7 @@
       "side": "Horde",
       "requiredLevel": 20,
       "objective": "Wait for Scooty to calibrate the Goblin Transponder.",
+      "description": "Completing this quest unlocks the Gnomeregan teleporter.",
       "requires": [2842],
       "start": {
         "npc": "Scooty",

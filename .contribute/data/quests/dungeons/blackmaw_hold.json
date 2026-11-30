@@ -289,12 +289,14 @@
       "side": "Both",
       "requiredLevel": 45,
       "objective": "Bring Fel-Tainted Flesh.",
-      "description": "Repeatable. The quest text sends you after the Legashi satyrs. Who gives it isn't known yet.",
+      "description": "This repeatable quest exchanges Fel-Tainted Flesh for a Regurgitated Seed Pod.",
       "start": {
-        "description": "Not known yet"
+        "npc": "Flesh-Eating Lasher",
+        "description": "Inside Blackmaw Hold"
       },
       "turnIn": {
-        "description": "Not known yet"
+        "npc": "Flesh-Eating Lasher",
+        "description": "Inside Blackmaw Hold"
       },
       "items": [
         {

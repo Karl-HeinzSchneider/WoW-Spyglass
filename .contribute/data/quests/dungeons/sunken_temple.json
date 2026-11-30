@@ -739,11 +739,11 @@
       "objective": "Seek out Ogtinc in Azshara.",
       "description": "Introductory step leading to Blood of Morphaz.\n\nOPTIONAL, not required",
       "start": {
-        "npc": "Priest trainers",
-        "description": "Priest trainers"
+        "description": "Speak to a priest trainer."
       },
       "turnIn": {
         "npc": "Ogtinc",
+        "location": [1447, 42.4, 42.6],
         "description": "Azshara"
       },
       "items": []

@@ -23,6 +23,7 @@
       "side": "Alliance",
       "requiredLevel": 53,
       "objective": "Use Jaron's Pick to find the four Highborne Relic Fragments. Bring them to Aurora Skycaller in Eastern Plaguelands.",
+      "description": "Use Jaron's Pick on the Highborne Relic Fragments around Lake Kel'Theril, Winterspring.",
       "requires": [5244],
       "start": {
         "npc": "Jaron Stoneshaper",
@@ -41,6 +42,7 @@
       "side": "Alliance",
       "requiredLevel": 53,
       "objective": "Find the Sacred Highborne Writings in the Temple of Zin-Malor in Azshara, and bring them to Aurora Skycaller near the Northpass Tower in Eastern Plaguelands.",
+      "description": "The Sacred Highborne Writings are in the Temple of Zin-Malor at 41.5, 52.5 in Azshara.",
       "requires": [5245],
       "start": {
         "npc": "Aurora Skycaller",

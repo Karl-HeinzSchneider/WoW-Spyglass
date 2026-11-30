@@ -189,6 +189,7 @@
       "side": "Horde",
       "requiredLevel": 40,
       "objective": "Bring an Undamaged Venom Sac to Apothecary Lydon in Tarren Mill.",
+      "description": "Witherbark Broodguards near 32.0, 72.0 in the Hinterlands drop the venom sac.",
       "requires": [2933],
       "start": {
         "npc": "Apothecary Lydon",

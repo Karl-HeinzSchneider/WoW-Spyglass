@@ -636,7 +636,7 @@
       "requiredLevel": 37,
       "xp": 4800,
       "objective": "Look for a valuable necklace within the Uldaman dig site and bring it back to Dran Droffers in Orgrimmar. The necklace may be damaged.",
-      "description": "Elite troggs and Shadowforge dwarves outside the instance can drop the necklace.",
+      "description": "Elite troggs and Shadowforge dwarves outside the instance can drop the necklace. Look for elite Shadowforge dwarves near 47.3, 12.0 in the Badlands.",
       "start": {
         "npc": "Dran Droffers",
         "location": [1454, 59.4, 36.8],

@@ -230,6 +230,10 @@
     {
       "item": 1992,
       "name": "Swampchill Fetish"
+    },
+    {
+      "item": 255730,
+      "name": "Manual: Surgical Tourniquet"
     }
   ],
   "quests": [1048, 1053, 1113]
