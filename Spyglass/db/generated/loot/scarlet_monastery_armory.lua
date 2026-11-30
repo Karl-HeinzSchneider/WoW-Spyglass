@@ -53,6 +53,7 @@ Data:AddTrashLoot(18903, {
     { 8225 }, -- Tainted Pierce
     { 8226 }, -- The Butcher
     { 1992 }, -- Swampchill Fetish
+    { 255730 }, -- Manual: Surgical Tourniquet
 })
 
 Data:AddQuests(18903, {

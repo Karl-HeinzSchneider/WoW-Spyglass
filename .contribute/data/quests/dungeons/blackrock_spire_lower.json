@@ -424,6 +424,7 @@
       "name": "The Lost Tablets of Mosh'aru",
       "requiredLevel": 40,
       "objective": "Bring the Third and Fourth Mosh'aru Tablets to Prospector Ironboot in Tanaris.",
+      "description": "The Third Tablet is at the top of the troll temple in Zul'Mashar, around 72.4, 13.0 in Eastern Plaguelands.",
       "requires": [3528],
       "start": {
         "npc": "Prospector Ironboot",

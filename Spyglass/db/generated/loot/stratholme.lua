@@ -241,7 +241,7 @@ Data:AddQuests(329, {
         { 18022 }, -- Royal Seal of Alexis
         { 17001 }, -- Elemental Circle
     } },
-    { id = 5125, name = "Aurius' Reckoning", side = "Both", requiredLevel = 55, xp = 21900, objective = "Give Aurius the Medallion of Faith; he joins the fight against Baron Rivendare. Claim his reward after the battle.", description = "Give Aurius the Medallion of Faith before the Baron fight; speak to him after Baron Rivendare dies.", requires = { { id = 5122, name = "The Medallion of Faith" } }, start = { description = "Stratholme", npc = "Aurius" }, turnIn = { description = "Stratholme", npc = "Aurius" }, items = {
+    { id = 5125, name = "Aurius' Reckoning", side = "Both", requiredLevel = 55, xp = 21900, objective = "Give Aurius the Medallion of Faith; he joins the fight against Baron Rivendare. Claim his reward after the battle.", description = "Give Aurius the Medallion of Faith before the fight so he appears at Baron Rivendare. Speak to Aurius after you defeat the Baron.", requires = { { id = 5122, name = "The Medallion of Faith" } }, start = { description = "Stratholme", npc = "Aurius" }, turnIn = { description = "Stratholme", npc = "Aurius" }, items = {
         { 17044 }, -- Will of the Martyr
         { 17045 }, -- Blood of the Martyr
     } },

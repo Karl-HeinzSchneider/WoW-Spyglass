@@ -35,6 +35,7 @@
       "name": "A Reliquary of Purity",
       "requiredLevel": 56,
       "objective": "Travel to Silithus and search for a Reliquary of Purity within the ruins of Southwind Village. If you are able to find it, return with it to Rabine Saturna in Nighthaven, Moonglade.",
+      "description": "Discover the Dire Maul area to unlock this quest. The Dusty Reliquary is at 63.2, 55.3 in Southwind Village, Silithus.",
       "start": {
         "npc": "Rabine Saturna",
         "location": [1450, 51.6, 44.4],
