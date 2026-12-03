@@ -101,7 +101,7 @@
       "requiredLevel": 55,
       "xp": 17450,
       "objective": "Find Fras Siabi's smoke shop in Stratholme and recover a box of Siabi's Premium Tobacco. Return to Smokey LaRue when the job is done.",
-      "description": "Newer Classic records call him Ezra Grimm. Clear the smoke shop, touch the tobacco box and kill the shopkeeper.",
+      "description": "Clear the smoke shop, then open the tobacco box to summon Fras Siabi. Defeat him and collect Siabi's Premium Tobacco.",
       "start": {
         "npc": "Smokey LaRue",
         "location": [1423, 72.8, 49.2],
@@ -225,7 +225,7 @@
       "objective": "Find Egan. You only know that he was last seen around Stratholme.",
       "start": {
         "npc": "Caretaker Alen",
-        "location": [1423, 71.8, 54.4],
+        "location": [1423, 69.8, 54],
         "description": "Light's Hope Chapel, Eastern Plaguelands"
       },
       "turnIn": {
@@ -571,6 +571,63 @@
           "name": "Ysida's Satchel"
         }
       ]
+    },
+    {
+      "id": 84318,
+      "name": "Oi!",
+      "side": "Both",
+      "class": "Paladin",
+      "requiredLevel": 55,
+      "objective": "Find Orthas' missing hammer in Corin's Crossing: players find it on the top floor of the easternmost two-story building. Then rub Orthas' Favorite Gold Tooth.",
+      "start": {
+        "npc": "Orthas",
+        "location": [1423, 24.1, 69.3],
+        "description": "Kill the Slack-Jawed Ghoul north of Darrowshire to summon Orthas."
+      },
+      "turnIn": {
+        "npc": "Orthas",
+        "description": "Rub Orthas' Favorite Gold Tooth to summon him."
+      },
+      "items": []
+    },
+    {
+      "id": 84319,
+      "name": "Oh No Ye Don't!",
+      "side": "Both",
+      "class": "Paladin",
+      "requiredLevel": 55,
+      "objective": "Recover Orthas' armor, the Partially-Digested Plate Armor, from an abomination: players get it from the Stitched Horrors around Corin's Crossing.",
+      "requires": [84318],
+      "start": {
+        "npc": "Orthas",
+        "description": "Rub Orthas' Favorite Gold Tooth to summon him."
+      },
+      "turnIn": {
+        "npc": "Orthas",
+        "description": "Rub Orthas' Favorite Gold Tooth to summon him."
+      },
+      "items": []
+    },
+    {
+      "id": 84330,
+      "name": "A Wee Bit O' Necromancy",
+      "side": "Both",
+      "class": "Paladin",
+      "requiredLevel": 55,
+      "xp": 16900,
+      "objective": "Obtain a Necrotic Runestone from Maleki the Pallid in Stratholme, then find the Rotting Dwarf Corpse near the Undercroft in southwestern Eastern Plaguelands.",
+      "description": "Continue with Send Me On Me Way and A Thane's Gratitude for the Hammer of the Fallen Thane.",
+      "requires": [84319],
+      "start": {
+        "npc": "Orthas",
+        "description": "Rub Orthas' Favorite Gold Tooth to summon him."
+      },
+      "turnIn": {
+        "npc": "Rotting Dwarf Corpse",
+        "location": [1423, 23, 73.5],
+        "description": "Near the Undercroft, Eastern Plaguelands"
+      },
+      "items": []
     }
   ]
 }

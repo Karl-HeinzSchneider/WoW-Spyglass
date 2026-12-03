@@ -132,7 +132,7 @@
       "objective": "Read Henrig Lonebrow's Journal and take it to Falfindel Waywarder in Thalanaar.",
       "start": {
         "location": [1441, 30.7, 24.4],
-        "description": "Henrig Lonebrow's Journal beside his corpse at the bottom of the Great Lift."
+        "description": "Henrig Lonebrow's Journal beside his corpse at the bottom of the Great Lift. The journal can also spawn at 31.3, 28.1 in Thousand Needles."
       },
       "turnIn": {
         "npc": "Falfindel Waywarder",

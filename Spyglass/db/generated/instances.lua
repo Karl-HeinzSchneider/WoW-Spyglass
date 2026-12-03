@@ -521,12 +521,12 @@ Data:AddBoss(478, { instanceID = 329, order = 6000, portrait = "Interface\\Encou
 Data:AddBoss(472, { instanceID = 329, order = 6500, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-The Unforgiven", level = 57 }) -- The Unforgiven
 Data:AddBoss(479, { instanceID = 329, order = 7000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Baroness Anastari", level = 59 }) -- Baroness Anastari
 Data:AddBoss(480, { instanceID = 329, order = 8000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Nerubenkan", level = 60 }) -- Nerub'enkan
-Data:AddBoss(481, { instanceID = 329, order = 9000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Maleki the Pallid", level = 61 }) -- Maleki the Pallid
+Data:AddBoss(481, { instanceID = 329, order = 9000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Maleki the Pallid", level = 61, quests = { 84330 } }) -- Maleki the Pallid
 Data:AddBoss(482, { instanceID = 329, order = 10000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Magistrate Barthilas", level = 58 }) -- Magistrate Barthilas
 Data:AddBoss(483, { instanceID = 329, order = 11000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Ramstein the Gorger", level = 61 }) -- Ramstein the Gorger
 Data:AddBoss(484, { instanceID = 329, order = 12000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Lord Aurius Rivendare", level = 62 }) -- Baron Rivendare
-Data:AddBoss(2795, { instanceID = 329, order = 13000 }) -- Black Guard Swordsmith
-Data:AddBoss(2796, { instanceID = 329, order = 14000 }) -- Crimson Hammersmith
+Data:AddBoss(2795, { instanceID = 329, order = 13000, displayID = 775 }) -- Black Guard Swordsmith
+Data:AddBoss(2796, { instanceID = 329, order = 14000, displayID = 10637, level = 60 }) -- Crimson Hammersmith
 Data:AddBoss(2797, { instanceID = 329, order = 15000 }) -- Ezra Grimm
 Data:AddBoss(2798, { instanceID = 329, order = 16000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-PostmasterMalown", level = 60 }) -- Postmaster Malown
 Data:AddBoss(2799, { instanceID = 329, order = 17000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\skul.blp", displayID = 2606, level = 58 }) -- Skul
