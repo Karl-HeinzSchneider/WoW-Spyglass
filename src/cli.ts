@@ -118,7 +118,8 @@ for (const path of importPaths) {
   }
 }
 if (importedDiscovered) {
-  await saveScannedItems(ref.items);
+  const written = await saveScannedItems(ref.items);
+  console.log(written.length ? `  item files written: ${written.join(", ")}` : "  no item files written");
   relinkRecipes(ref);
 }
 

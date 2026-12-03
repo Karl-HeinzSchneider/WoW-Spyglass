@@ -58,6 +58,16 @@ function fileFor(rangeStart: number): string {
   return resolve(SCANNED_ITEMS_DIR, `items_${rangeStart}.json`);
 }
 
+export function serializeScannedItem(item: ScannedItem): Record<string, unknown> {
+  const entry: Record<string, unknown> = {};
+  for (const field of FIELDS) {
+    const value = item[field];
+    if (value === undefined || value === null) continue;
+    entry[field] = field === "names" || field === "stats" ? sortedKeys(value as Record<string, unknown>) : value;
+  }
+  return entry;
+}
+
 export function loadScannedItems(): Map<number, ScannedItem> {
   const items = new Map<number, ScannedItem>();
   if (!existsSync(SCANNED_ITEMS_DIR)) return items;
@@ -74,32 +84,30 @@ export function loadScannedItems(): Map<number, ScannedItem> {
 }
 
 /** Sorted ids, fixed field order and sorted stat/name keys, one file per id range; empty ranges get no file. */
-export async function saveScannedItems(items: Map<number, ScannedItem>): Promise<void> {
+export async function saveScannedItems(items: Map<number, ScannedItem>): Promise<string[]> {
   const byRange = new Map<number, Record<string, unknown>>();
   for (const id of [...items.keys()].sort((a, b) => a - b)) {
     const item = items.get(id)!;
-    const entry: Record<string, unknown> = {};
-    for (const field of FIELDS) {
-      const value = item[field];
-      if (value === undefined || value === null) continue;
-      entry[field] = field === "names" || field === "stats" ? sortedKeys(value as Record<string, unknown>) : value;
-    }
     const start = Math.floor(id / ID_RANGE) * ID_RANGE;
     let bucket = byRange.get(start);
     if (!bucket) {
       bucket = {};
       byRange.set(start, bucket);
     }
-    bucket[String(id)] = entry;
+    bucket[String(id)] = serializeScannedItem(item);
   }
   mkdirSync(SCANNED_ITEMS_DIR, { recursive: true });
   for (const entry of readdirSync(SCANNED_ITEMS_DIR)) {
     const m = /^items_(\d+)\.json$/.exec(entry);
     if (m && !byRange.has(Number(m[1]))) rmSync(resolve(SCANNED_ITEMS_DIR, entry));
   }
+  const written: string[] = [];
   for (const [start, bucket] of byRange) {
-    await writeJson(fileFor(start), JSON.stringify(bucket, null, 2) + "\n");
+    if (await writeJson(fileFor(start), JSON.stringify(bucket, null, 2) + "\n")) {
+      written.push(`items_${start}.json`);
+    }
   }
+  return written;
 }
 
 function sortedKeys<T>(obj: Record<string, T>): Record<string, T> {
