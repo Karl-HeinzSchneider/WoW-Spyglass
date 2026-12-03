@@ -8,7 +8,7 @@ import { type Reference } from "../../src/reference.js";
 function fixture(): { discovered: Discovered; ref: Reference; files: CuratedFile[] } {
   const discovered: Discovered = {
     locale: "enUS",
-    items: new Map([[101, { id: 101, name: "Scanned Item", quality: 2 } as DiscoveredItem]]),
+    items: new Map([[101, { id: 101, name: "Scanned Item", quality: 2, stats: undefined } as DiscoveredItem]]),
     loot: new Map([[7, { kills: 12, items: new Map([[101, 3]]) }]]),
     trainers: new Map(),
   };
@@ -42,6 +42,16 @@ test("importing scanned items leaves observed loot alone by default", () => {
   importDiscovered(discovered, ref, files);
   assert.equal(ref.items.get(101)?.names.enUS, "Scanned Item");
   assert.deepEqual(files[0].data.encounters[0].loot, []);
+});
+
+test("item report distinguishes new, unchanged and changed records across imports", () => {
+  const { discovered, ref, files } = fixture();
+  assert.match(importDiscovered(discovered, ref, files)[0], /1 read, 1 new, 0 unchanged, 0 updated/);
+  assert.match(importDiscovered(discovered, ref, files)[0], /1 read, 0 new, 1 unchanged, 0 updated/);
+  discovered.items.get(101)!.quality = 3;
+  assert.match(importDiscovered(discovered, ref, files)[0], /1 read, 0 new, 0 unchanged, 1 updated/);
+  discovered.items.clear();
+  assert.match(importDiscovered(discovered, ref, files)[0], /0 read, 0 new, 0 unchanged, 0 updated/);
 });
 
 test("observed loot is imported when requested", () => {
