@@ -74,7 +74,7 @@ export function loadScannedItems(): Map<number, ScannedItem> {
 }
 
 /** Sorted ids, fixed field order and sorted stat/name keys, one file per id range; empty ranges get no file. */
-export async function saveScannedItems(items: Map<number, ScannedItem>): Promise<void> {
+export async function saveScannedItems(items: Map<number, ScannedItem>): Promise<string[]> {
   const byRange = new Map<number, Record<string, unknown>>();
   for (const id of [...items.keys()].sort((a, b) => a - b)) {
     const item = items.get(id)!;
@@ -97,9 +97,13 @@ export async function saveScannedItems(items: Map<number, ScannedItem>): Promise
     const m = /^items_(\d+)\.json$/.exec(entry);
     if (m && !byRange.has(Number(m[1]))) rmSync(resolve(SCANNED_ITEMS_DIR, entry));
   }
+  const written: string[] = [];
   for (const [start, bucket] of byRange) {
-    await writeJson(fileFor(start), JSON.stringify(bucket, null, 2) + "\n");
+    if (await writeJson(fileFor(start), JSON.stringify(bucket, null, 2) + "\n")) {
+      written.push(`items_${start}.json`);
+    }
   }
+  return written;
 }
 
 function sortedKeys<T>(obj: Record<string, T>): Record<string, T> {

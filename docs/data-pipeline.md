@@ -165,7 +165,8 @@ Records carry their own `id`, which wins over the container key.
 
 `importDiscovered` merges items into the scans (the newest observation wins, names are kept per
 locale). For each recording, the report counts items read, new, unchanged and updated against the
-data as it stands after earlier files in the same import. Observed drops are imported only with `npm run import -- --loot` (or
+data as it stands after earlier files in the same import. After merging all recordings, the CLI
+reports which item files it actually wrote. Observed drops are imported only with `npm run import -- --loot` (or
 `npm run import -- --loot <path>`). The loot import creates an instance file when needed (slug from the
 instance name) and, on a split map, uses the file that lists the encounter, else skips it. New
 rows get a `chance` only after `MIN_KILLS_FOR_CHANCE` = 10 kills; existing rows are never

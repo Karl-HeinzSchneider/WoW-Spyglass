@@ -3,7 +3,7 @@ import { isDeepStrictEqual } from "node:util";
 import { CURATED_DIRS } from "./config.js";
 import { type CuratedFile } from "./curated.js";
 import { type Discovered } from "./discovered.js";
-import { ID_RANGE, type ScannedItem } from "./items.js";
+import { type ScannedItem } from "./items.js";
 import { type Reference, nameOf, refreshItemNames } from "./reference.js";
 
 /** Below this many kills an observed ratio says little; the row is added without a chance. */
@@ -34,7 +34,6 @@ export function importDiscovered(d: Discovered, ref: Reference, files: CuratedFi
   let added = 0;
   let updated = 0;
   let unchanged = 0;
-  const touchedRanges = new Set<number>();
   for (const [id, item] of [...d.items].sort(([a], [b]) => a - b)) {
     const { name, id: _id, ...fields } = item; // the id is the key of the dump
     const existing = ref.items.get(id);
@@ -43,11 +42,9 @@ export function importDiscovered(d: Discovered, ref: Reference, files: CuratedFi
     else if (isDeepStrictEqual(JSON.parse(JSON.stringify(existing)), JSON.parse(JSON.stringify(merged)))) unchanged++;
     else updated++;
     ref.items.set(id, merged);
-    touchedRanges.add(Math.floor(id / ID_RANGE) * ID_RANGE);
   }
-  const ranges = [...touchedRanges].sort((a, b) => a - b).map((start) => `items_${start}.json`);
   lines.push(
-    `items (${d.locale}): ${d.items.size} read, ${added} new, ${unchanged} unchanged, ${updated} updated${ranges.length ? ` -> ${ranges.join(", ")}` : ""}`,
+    `items (${d.locale}): ${d.items.size} read, ${added} new, ${unchanged} unchanged, ${updated} updated`,
   );
   refreshItemNames(ref);
   if (!includeLoot) return lines;
