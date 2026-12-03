@@ -3,7 +3,7 @@ import { isDeepStrictEqual } from "node:util";
 import { CURATED_DIRS } from "./config.js";
 import { type CuratedFile } from "./curated.js";
 import { type Discovered } from "./discovered.js";
-import { type ScannedItem } from "./items.js";
+import { serializeScannedItem, type ScannedItem } from "./items.js";
 import { type Reference, nameOf, refreshItemNames } from "./reference.js";
 
 /** Below this many kills an observed ratio says little; the row is added without a chance. */
@@ -35,11 +35,15 @@ export function importDiscovered(d: Discovered, ref: Reference, files: CuratedFi
   let updated = 0;
   let unchanged = 0;
   for (const [id, item] of [...d.items].sort(([a], [b]) => a - b)) {
-    const { name, id: _id, ...fields } = item; // the id is the key of the dump
+    const { name, id: _id, stats, ...fields } = item; // the id is the key of the dump
     const existing = ref.items.get(id);
-    const merged: ScannedItem = { ...fields, names: { ...(existing?.names ?? {}), [d.locale]: name } };
+    const merged: ScannedItem = {
+      ...fields,
+      names: { ...(existing?.names ?? {}), [d.locale]: name },
+      stats: stats && { ...stats },
+    };
     if (!existing) added++;
-    else if (isDeepStrictEqual(JSON.parse(JSON.stringify(existing)), JSON.parse(JSON.stringify(merged)))) unchanged++;
+    else if (isDeepStrictEqual(serializeScannedItem(existing), serializeScannedItem(merged))) unchanged++;
     else updated++;
     ref.items.set(id, merged);
   }

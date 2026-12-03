@@ -54,6 +54,30 @@ test("item report distinguishes new, unchanged and changed records across import
   assert.match(importDiscovered(discovered, ref, files)[0], /0 read, 0 new, 0 unchanged, 0 updated/);
 });
 
+test("item updates include individual stat changes and localized names", () => {
+  const { discovered, ref, files } = fixture();
+  const item = discovered.items.get(101)!;
+  item.stats = { STAMINA: 4, INTELLECT: 2 };
+  importDiscovered(discovered, ref, files);
+  ref.items.get(101)!.names.deDE = "Gegenstand";
+
+  item.stats = { INTELLECT: 2, STAMINA: 4 };
+  assert.match(importDiscovered(discovered, ref, files)[0], /1 unchanged, 0 updated/);
+
+  item.stats.STAMINA = 5;
+  assert.match(importDiscovered(discovered, ref, files)[0], /0 unchanged, 1 updated/);
+  assert.equal(ref.items.get(101)?.stats?.STAMINA, 5);
+
+  delete item.stats.INTELLECT;
+  item.stats.SPIRIT = 2;
+  assert.match(importDiscovered(discovered, ref, files)[0], /0 unchanged, 1 updated/);
+  assert.deepEqual(ref.items.get(101)?.stats, { STAMINA: 5, SPIRIT: 2 });
+
+  item.name = "Renamed Item";
+  assert.match(importDiscovered(discovered, ref, files)[0], /0 unchanged, 1 updated/);
+  assert.deepEqual(ref.items.get(101)?.names, { enUS: "Renamed Item", deDE: "Gegenstand" });
+});
+
 test("observed loot is imported when requested", () => {
   const { discovered, ref, files } = fixture();
   importDiscovered(discovered, ref, files, true);

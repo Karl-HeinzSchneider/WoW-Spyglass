@@ -58,6 +58,16 @@ function fileFor(rangeStart: number): string {
   return resolve(SCANNED_ITEMS_DIR, `items_${rangeStart}.json`);
 }
 
+export function serializeScannedItem(item: ScannedItem): Record<string, unknown> {
+  const entry: Record<string, unknown> = {};
+  for (const field of FIELDS) {
+    const value = item[field];
+    if (value === undefined || value === null) continue;
+    entry[field] = field === "names" || field === "stats" ? sortedKeys(value as Record<string, unknown>) : value;
+  }
+  return entry;
+}
+
 export function loadScannedItems(): Map<number, ScannedItem> {
   const items = new Map<number, ScannedItem>();
   if (!existsSync(SCANNED_ITEMS_DIR)) return items;
@@ -78,19 +88,13 @@ export async function saveScannedItems(items: Map<number, ScannedItem>): Promise
   const byRange = new Map<number, Record<string, unknown>>();
   for (const id of [...items.keys()].sort((a, b) => a - b)) {
     const item = items.get(id)!;
-    const entry: Record<string, unknown> = {};
-    for (const field of FIELDS) {
-      const value = item[field];
-      if (value === undefined || value === null) continue;
-      entry[field] = field === "names" || field === "stats" ? sortedKeys(value as Record<string, unknown>) : value;
-    }
     const start = Math.floor(id / ID_RANGE) * ID_RANGE;
     let bucket = byRange.get(start);
     if (!bucket) {
       bucket = {};
       byRange.set(start, bucket);
     }
-    bucket[String(id)] = entry;
+    bucket[String(id)] = serializeScannedItem(item);
   }
   mkdirSync(SCANNED_ITEMS_DIR, { recursive: true });
   for (const entry of readdirSync(SCANNED_ITEMS_DIR)) {
