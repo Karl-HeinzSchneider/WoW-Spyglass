@@ -432,6 +432,7 @@
       "portrait": "Interface\\EncounterJournal\\UI-EJ-BOSS-Maleki the Pallid",
       "npc": 10438,
       "level": 61,
+      "quests": [84330],
       "loot": [
         {
           "item": 16691,
@@ -698,12 +699,59 @@
     {
       "id": 2795,
       "name": "Black Guard Swordsmith",
-      "loot": []
+      "displayID": 775,
+      "npc": 11121,
+      "loot": [
+        {
+          "item": 276434,
+          "name": "Black Guard Skullcap"
+        },
+        {
+          "item": 276456,
+          "name": "Plague Defiled Buckler"
+        },
+        {
+          "item": 276455,
+          "name": "Swordsmith Mitts"
+        },
+        {
+          "item": 18783,
+          "name": "Bottom Half of Advanced Armorsmithing: Volume III"
+        },
+        {
+          "item": 13350,
+          "name": "Insignia of the Black Guard"
+        }
+      ]
     },
     {
       "id": 2796,
       "name": "Crimson Hammersmith",
-      "loot": []
+      "displayID": 10637,
+      "npc": 11120,
+      "level": 60,
+      "loot": [
+        {
+          "item": 276403,
+          "name": "Scarlet Bonebreaker"
+        },
+        {
+          "item": 276404,
+          "name": "Masterwork Crimson Hammer"
+        },
+        {
+          "item": 276419,
+          "name": "Lightcrest Hammer"
+        },
+        {
+          "item": 18781,
+          "name": "Bottom Half of Advanced Armorsmithing: Volume II"
+        },
+        {
+          "item": 13351,
+          "name": "Crimson Hammersmith's Apron"
+        }
+      ]
     },
     {
       "id": 2797,
@@ -971,5 +1019,5 @@
       "name": "Plans: Corruption"
     }
   ],
-  "quests": [5263, 5213, 5282, 6163, 5125, 8945, 5463, 5262, 5212, 5243, 5214, 5848, 5122]
+  "quests": [5263, 5213, 5282, 6163, 5125, 8945, 5463, 5262, 5212, 5243, 5214, 5848, 5122, 84330]
 }

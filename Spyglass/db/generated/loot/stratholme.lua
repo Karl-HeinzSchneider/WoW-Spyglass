@@ -159,6 +159,22 @@ Data:AddBossLoot(484, { -- Baron Rivendare
     { 13251 }, -- Head of Baron Rivendare
 })
 
+Data:AddBossLoot(2795, { -- Black Guard Swordsmith
+    { 276434 }, -- Black Guard Skullcap
+    { 276456 }, -- Plague Defiled Buckler
+    { 276455 }, -- Swordsmith Mitts
+    { 18783 }, -- Bottom Half of Advanced Armorsmithing: Volume III
+    { 13350 }, -- Insignia of the Black Guard
+})
+
+Data:AddBossLoot(2796, { -- Crimson Hammersmith
+    { 276403 }, -- Scarlet Bonebreaker
+    { 276404 }, -- Masterwork Crimson Hammer
+    { 276419 }, -- Lightcrest Hammer
+    { 18781 }, -- Bottom Half of Advanced Armorsmithing: Volume II
+    { 13351 }, -- Crimson Hammersmith's Apron
+})
+
 Data:AddBossLoot(2797, { -- Ezra Grimm
     { 276396, 0.301 }, -- Ezra's Seal of Authenticity
     { 276395, 0.301 }, -- Grimm's Packing Gloves
@@ -257,9 +273,10 @@ Data:AddQuests(329, {
         { 3928 }, -- Superior Healing Potion
         { 6149 }, -- Greater Mana Potion
     } },
-    { id = 5214, name = "The Great Fras Siabi", side = "Both", requiredLevel = 55, xp = 17450, objective = "Find Fras Siabi's smoke shop in Stratholme and recover a box of Siabi's Premium Tobacco. Return to Smokey LaRue when the job is done.", description = "Newer Classic records call him Ezra Grimm. Clear the smoke shop, touch the tobacco box and kill the shopkeeper.", start = { description = "Light's Hope Chapel, Eastern Plaguelands", location = { 1423, 72.8, 49.2 }, npc = "Smokey LaRue" }, turnIn = { description = "Light's Hope Chapel, Eastern Plaguelands", location = { 1423, 72.8, 49.2 }, npc = "Smokey LaRue" }, items = {
+    { id = 5214, name = "The Great Fras Siabi", side = "Both", requiredLevel = 55, xp = 17450, objective = "Find Fras Siabi's smoke shop in Stratholme and recover a box of Siabi's Premium Tobacco. Return to Smokey LaRue when the job is done.", description = "Clear the smoke shop, then open the tobacco box to summon Fras Siabi. Defeat him and collect Siabi's Premium Tobacco.", start = { description = "Light's Hope Chapel, Eastern Plaguelands", location = { 1423, 72.8, 49.2 }, npc = "Smokey LaRue" }, turnIn = { description = "Light's Hope Chapel, Eastern Plaguelands", location = { 1423, 72.8, 49.2 }, npc = "Smokey LaRue" }, items = {
         { 13171 }, -- Smokey's Lighter
     } },
     { id = 5848, name = "Of Love and Family", side = "Both", requiredLevel = 52, xp = 13850, objective = "Travel to Stratholme, in the northern part of the Plaguelands. It is in the Scarlet Bastion that you will find the painting 'Of Love and Family,' hidden behind another painting depicting the twin moons of our world. Return the painting to Tirion Fordring.", description = "Take the painting hidden behind the twin-moons picture in Archivist Galford's room before you burn the archives.", requires = { { id = 5846, name = "Of Love and Family" } }, start = { description = "Caer Darrow, Western Plaguelands", location = { 1422, 65.6, 75.4 }, npc = "Artist Renfray" }, turnIn = { description = "Eastern Plaguelands", npc = "Tirion Fordring" }, items = {} },
     { id = 5122, name = "The Medallion of Faith", side = "Both", requiredLevel = 55, objective = "Retrieve the Medallion of Faith from Malor the Zealous in the Scarlet Bastion and bring it back to Aurius.", description = "Malor's Strongbox in the Scarlet Bastion holds the medallion. Give it to Aurius in the chapel before fighting the Baron. This quest is repeatable after the first turn-in.", start = { description = "Stratholme", npc = "Aurius" }, turnIn = { description = "Stratholme", npc = "Aurius" }, items = {} },
+    { id = 84330, name = "A Wee Bit O' Necromancy", side = "Both", class = "PALADIN", requiredLevel = 55, xp = 16900, objective = "Obtain a Necrotic Runestone from Maleki the Pallid in Stratholme, then find the Rotting Dwarf Corpse near the Undercroft in southwestern Eastern Plaguelands.", description = "Continue with Send Me On Me Way and A Thane's Gratitude for the Hammer of the Fallen Thane.", requires = { { id = 84319, name = "Oh No Ye Don't!" } }, start = { description = "Rub Orthas' Favorite Gold Tooth to summon him.", npc = "Orthas" }, turnIn = { description = "Near the Undercroft, Eastern Plaguelands", location = { 1423, 23, 73.5 }, npc = "Rotting Dwarf Corpse" }, items = {} },
 })
