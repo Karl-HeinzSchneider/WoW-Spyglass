@@ -93,8 +93,6 @@ Data:AddBossLoot(239, { -- Phalanx
     { 11745, 0.207 }, -- Fists of Phalanx
     { 11744, 0.241 }, -- Bloodfist
     { 22212, 0.266 }, -- Golem Fitted Pauldrons
-    { 11746 }, -- Golem Skull Helm
-    { 11743 }, -- #11743
     { 276879, 0.235 }, -- Backroom Bulwark
 })
 
@@ -328,7 +326,7 @@ Data:AddQuests(230, {
     } },
     { id = 4295, name = "Rocknot's Ale", side = "Both", requiredLevel = 50, xp = 0, objective = "Bring Private Rocknot two Dark Iron Ale Mugs.", description = "Buy Dark Iron Ale Mugs from Plugger Spazzring and keep handing them to Rocknot. The drunken event opens the bar route and can turn Phalanx hostile.", start = { description = "Grim Guzzler, Blackrock Depths", npc = "Private Rocknot" }, turnIn = { description = "Grim Guzzler, Blackrock Depths", npc = "Private Rocknot" }, items = {} },
     { id = 97197, name = "Fragment of the Firelands", side = "Horde", requiredLevel = 49, xp = 14800, objective = "Recover a Fragment of the Firelands from Magmus in Blackrock Depths for Alaana Stormwalker in Mulgore.", description = "Get the fragment from the Firelands elementals inside Blackrock Depths. Which one drops it isn't confirmed yet. Seen picked up at level 49.", start = { description = "Skywatcher Plateau, Mulgore", location = { 1412, 33.4, 22.5 }, npc = "Alaana Stormwalker" }, turnIn = { description = "Skywatcher Plateau, Mulgore (33.4, 22.5)", location = { 1412, 33.4, 22.5 }, npc = "Alaana Stormwalker" }, items = {} },
-    { id = 82062, name = "Ever After", side = "Both", requiredLevel = 48, xp = 8400, objective = "Speak with the Rugged Traveler.", start = { description = "on a hidden ledge above the lava, Blackrock Depths", npc = "Rugged Traveler" }, turnIn = { description = "Blackrock Depths", npc = "Rugged Traveler" }, items = {
+    { id = 82062, name = "Ever After", side = "Both", requiredLevel = 48, xp = 8400, objective = "Speak with the Rugged Traveler.", start = { description = "on a hidden ledge above the lava, Blackrock Depths", npc = "Rugged Traveler" }, turnIn = { description = "Blackrock Depths. A paladin can use Divine Shield to survive the drop to the ledge, then resurrect party members who died in the fall.", npc = "Rugged Traveler" }, items = {
         { 221316 }, -- Premo's Poise-Demanding Uniform
         { 216619 }, -- Student Fodder
         { 221315 }, -- Traveler's Symbols
