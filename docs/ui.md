@@ -245,6 +245,8 @@ In Item Sets, Tier 0/0.5 shows the dungeon set in rare blue on the left and its 
 variants in epic purple on the right. All rows use the class icon. The Class dropdown starts
 on the current character's class and also offers All. When a class has several upgrades, each
 row names its wrist reward and opens a popup with the eight pieces of that variant.
+Tier 1 sits beside Tier 0/0.5 and uses the same Class dropdown. Its rows show the available
+Forever specializations and open the six-piece set popup.
 
 ## Info pane (`infopane.lua` / `.xml`)
 

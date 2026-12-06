@@ -70,7 +70,35 @@ local setsByClass = {
     },
 }
 
-local function setRow(setID, fallbackName, itemID, class, description, items)
+-- Forever client ItemSet records 2098–2115 (build 1.60.1.71139).
+local raidSets = {
+    { "Druid", 2112, "Grovekeeper Raiment", "Restoration", { 280977, 280976, 280974, 280965, 280971, 280967 } },
+    { "Druid", 2113, "Grovekeeper Rage", "Guardian", { 280986, 280987, 280988, 280991, 280989, 280990 } },
+    { "Druid", 2114, "Grovekeeper Eclipse", "Balance", { 280998, 280999, 281000, 281003, 281001, 281002 } },
+    { "Druid", 2115, "Grovekeeper Ferocity", "Feral", { 280992, 280993, 280994, 280997, 280995, 280996 } },
+    { "Hunter", 2101, "Wildstalker Armor", nil, { 280898, 280897, 280896, 280893, 280895, 280894 } },
+    { "Mage", 2098, "Manaflare Regalia", nil, { 280455, 280454, 280450, 280451, 280453, 280452 } },
+    { "Paladin", 2107, "Justice Armor", "Holy", { 280936, 280935, 280934, 280931, 280933, 280932 } },
+    { "Paladin", 2108, "Justice Battleplate", "Protection", { 280937, 280942, 280941, 280938, 280940, 280939 } },
+    { "Paladin", 2106, "Justice Battlegear", "Retribution", { 280930, 280929, 280928, 280925, 280927, 280926 } },
+    {
+        "Priest",
+        2104,
+        "Vestments of Conviction",
+        "Discipline / Holy",
+        { 280918, 280917, 280912, 280913, 280915, 280914 },
+    },
+    { "Priest", 2105, "Raiments of Conviction", "Shadow", { 280924, 280923, 280919, 280920, 280922, 280921 } },
+    { "Rogue", 2099, "Grimstitch Armor", nil, { 280877, 280876, 280879, 280875, 280872, 280878 } },
+    { "Shaman", 2111, "The Spiritcaller's Storm", "Elemental", { 280963, 280962, 280961, 280958, 280960, 280959 } },
+    { "Shaman", 2110, "The Spiritcaller's Rage", "Enhancement", { 280957, 280956, 280955, 280952, 280954, 280953 } },
+    { "Shaman", 2109, "The Spiritcaller", "Restoration", { 280951, 280944, 280950, 280949, 280947, 280945 } },
+    { "Warlock", 2100, "Demonheart Raiment", nil, { 280887, 280882, 280883, 280888, 280886, 280889 } },
+    { "Warrior", 2102, "Battlegear of Glory", "Arms / Fury", { 280904, 280903, 280902, 280899, 280901, 280900 } },
+    { "Warrior", 2103, "Battleplate of Glory", "Protection", { 280910, 280909, 280908, 280905, 280907, 280906 } },
+}
+
+local function setRow(setID, fallbackName, itemID, class, description, items, column)
     local name = Data:GetSetName(setID)
     if name == ("Set #%d"):format(setID) then
         name = fallbackName
@@ -80,7 +108,7 @@ local function setRow(setID, fallbackName, itemID, class, description, items)
         icon = "Interface\\Icons\\ClassIcon_" .. class,
         description = description,
         quality = items and Enum.ItemQuality.Epic or Enum.ItemQuality.Rare,
-        column = items and 2 or 1,
+        column = column,
         setItemID = itemID,
         setItems = items,
         meta = { section = class },
@@ -92,14 +120,14 @@ SG:RegisterModule({
     name = "Item Sets",
     icon = icon,
     order = 25,
-    description = "Dungeon armor sets and their upgrades.",
+    description = "Dungeon and raid armor sets.",
     getChildren = function()
         local rows = {}
         for _, sets in ipairs(setsByClass) do
             local token, base, upgrade = sets[1], sets[2], sets[3]
             local class = token:sub(1, 1) .. token:sub(2):lower()
             local className = LOCALIZED_CLASS_NAMES_MALE and LOCALIZED_CLASS_NAMES_MALE[token] or class
-            rows[#rows + 1] = setRow(base[1], base[3], base[2], class, className .. " · Tier 0")
+            rows[#rows + 1] = setRow(base[1], base[3], base[2], class, className .. " · Tier 0", nil, 1)
             for index = 4, #sets do
                 local items = sets[index]
                 local description = className .. " · Tier 0.5"
@@ -107,7 +135,7 @@ SG:RegisterModule({
                     local wristName, known = Data:GetItemName(items[1])
                     description = "Tier 0.5 · " .. (known and wristName or ("Variant %d"):format(index - 3))
                 end
-                rows[#rows + 1] = setRow(upgrade[1], upgrade[2], items[1], class, description, items)
+                rows[#rows + 1] = setRow(upgrade[1], upgrade[2], items[1], class, description, items, 2)
             end
         end
         local dungeonSets = SG.Folder("Tier 0/0.5", icon, rows, {
@@ -115,6 +143,19 @@ SG:RegisterModule({
             meta = { listID = "tier-0" },
         })
         dungeonSets.panel = { { classDropdown = "Class" } }
-        return { dungeonSets }
+
+        local raidRows = {}
+        for _, set in ipairs(raidSets) do
+            local class, setID, name, spec, items = unpack(set, 1, 5)
+            local className = LOCALIZED_CLASS_NAMES_MALE and LOCALIZED_CLASS_NAMES_MALE[class:upper()] or class
+            local description = spec and (className .. " · " .. spec) or className
+            raidRows[#raidRows + 1] = setRow(setID, name, items[1], class, description, items)
+        end
+        local tierOne = SG.Folder("Tier 1", icon, raidRows, {
+            columns = 2,
+            meta = { listID = "tier-1" },
+        })
+        tierOne.panel = { { classDropdown = "Class" } }
+        return { dungeonSets, tierOne }
     end,
 })

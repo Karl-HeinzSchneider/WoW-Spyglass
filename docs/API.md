@@ -50,6 +50,7 @@ Built-in module ids: `"raids"`, `"dungeons"`, `"itemsets"`, `"crafting"`, `"pvp"
 `"reputation"`, `"lists"` (the user's [item lists](#lists-and-favorites)); `Spyglass_Database` adds
 `"items"` (the item browser). `"itemsets"` contains the Tier 0/0.5 comparison
 (`itemsets/tier-0`), with a dungeon set and its Forever upgrade variants for each class.
+Tier 1 (`itemsets/tier-1`) lists the 18 Forever raid sets by class and specialization.
 `"collections"` shows curated lists, including Mounts and
 Tarnished Undermine Real rewards. The built-in
 dungeons sort by level range (`minLevel`, then `maxLevel`; none last), then name; the raids keep
