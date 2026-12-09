@@ -11,6 +11,10 @@ merged into `Spyglass.Data` (tracked in `module.merged`). Loot observations are 
 Scanned items are merged on the scan timer and flushed when the scan ends, so an entire batch
 shares its cache invalidations and browser refreshes. Trainer snapshots are saved alongside them for import.
 
+New items found by a scan or loot observation appear in your local chat as item links when the
+client provides a link. Click a link to inspect the item, or Shift-click it with the chat input
+open to share it. Re-recording an already known item with a forced scan skips the announcement.
+
 ## Scanning (`/sg scan`)
 
 `/sg scan <from> [to]`, `missing`, `resume`, `stop`, `limit <n|off>`, `batch [n|reset]`, `<from> <to> force`.

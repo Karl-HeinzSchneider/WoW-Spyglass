@@ -281,7 +281,8 @@ end
 ---@return boolean
 function module:RecordItem(itemID, force, scan)
     local activeScan = self.scan
-    if not force and (Data:GetItem(itemID) or (activeScan and activeScan.rows[itemID])) then
+    local known = Data:GetItem(itemID) or (activeScan and activeScan.rows[itemID])
+    if not force and known then
         return false
     end
     local name, link, quality, itemLevel, reqLevel, _, _, stackCount, slot, icon, sellPrice, classID, subclassID, bind, expansionID, setID, craftingReagent =
@@ -309,6 +310,7 @@ function module:RecordItem(itemID, force, scan)
         stats = readStats(link),
     }
     local d = discovered()
+    local isNew = not known and not d.items[itemID]
     d.items[itemID] = item
     d.locale = GetLocale()
     self.merged[itemID] = true
@@ -319,7 +321,11 @@ function module:RecordItem(itemID, force, scan)
         Data:AddItems({ [itemID] = toRow(item) })
         Data:AddNames(d.locale, "items", { [itemID] = name })
     end
-    log:debug("Item recorded: %s (%d)", name, itemID)
+    if isNew then
+        log:chat("New item recorded: %s (%d)", link or name, itemID)
+    else
+        log:debug("Item recorded: %s (%d)", name, itemID)
+    end
     return true
 end
 
@@ -336,9 +342,7 @@ function module:NoteItem(itemID)
             return
         end
         pending[itemID] = nil
-        if self:RecordItem(itemID) then
-            log:info("New item recorded: %s (%d)", Data:GetItemName(itemID), itemID)
-        end
+        self:RecordItem(itemID)
     end)
 end
 
