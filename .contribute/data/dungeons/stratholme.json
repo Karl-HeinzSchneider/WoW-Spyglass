@@ -10,6 +10,33 @@
   "entrance": [1423, 31, 16],
   "encounters": [
     {
+      "id": -16101,
+      "name": "Jarien and Sothos",
+      "npc": 16101,
+      "loot": [
+        {
+          "item": 22301,
+          "name": "Ironweave Robe"
+        },
+        {
+          "item": 22327,
+          "name": "Amulet of the Redeemed"
+        },
+        {
+          "item": 22328,
+          "name": "Legplates of Vigilance"
+        },
+        {
+          "item": 22329,
+          "name": "Scepter of Interminable Focus"
+        },
+        {
+          "item": 22334,
+          "name": "Band of Mending"
+        }
+      ]
+    },
+    {
       "id": 473,
       "name": "Hearthsinger Forresten",
       "portrait": "Interface\\EncounterJournal\\UI-EJ-BOSS-Hearthsinger Forresten",
@@ -878,31 +905,9 @@
       ]
     },
     {
-      "id": -16101,
+      "id": 3760,
       "name": "Jarien and Sothos",
-      "npc": 16101,
-      "loot": [
-        {
-          "item": 22301,
-          "name": "Ironweave Robe"
-        },
-        {
-          "item": 22327,
-          "name": "Amulet of the Redeemed"
-        },
-        {
-          "item": 22328,
-          "name": "Legplates of Vigilance"
-        },
-        {
-          "item": 22329,
-          "name": "Scepter of Interminable Focus"
-        },
-        {
-          "item": 22334,
-          "name": "Band of Mending"
-        }
-      ]
+      "loot": []
     }
   ],
   "trash": [

@@ -39,6 +39,251 @@
       ]
     },
     {
+      "id": -9027,
+      "name": "Gorosh the Dervish",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\gorosh_the_dervish.blp",
+      "displayID": 8760,
+      "npc": 9027,
+      "level": 56,
+      "loot": [
+        {
+          "item": 11726,
+          "name": "Savage Gladiator Chain",
+          "chance": 0.103
+        },
+        {
+          "item": 22257,
+          "name": "Bloodclot Band",
+          "chance": 0.345
+        },
+        {
+          "item": 22266,
+          "name": "Flarethorn",
+          "chance": 0.328
+        },
+        {
+          "item": 22271,
+          "name": "Leggings of Frenzied Magic",
+          "chance": 0.207
+        }
+      ]
+    },
+    {
+      "id": -9028,
+      "name": "Grizzle",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\grizzle.blp",
+      "displayID": 7873,
+      "npc": 9028,
+      "level": 54,
+      "loot": [
+        {
+          "item": 11702,
+          "name": "Grizzle's Skinner",
+          "chance": 0.183
+        },
+        {
+          "item": 11703,
+          "name": "Stonewall Girdle",
+          "chance": 0.19
+        },
+        {
+          "item": 11722,
+          "name": "Dregmetal Spaulders",
+          "chance": 0.23
+        },
+        {
+          "item": 22270,
+          "name": "Entrenching Boots",
+          "chance": 0.175
+        },
+        {
+          "item": 11610,
+          "name": "Plans: Dark Iron Pulverizer",
+          "chance": 0.96
+        },
+        {
+          "item": 277117,
+          "name": "Savage Gladiator Shoulders",
+          "chance": 0.19
+        }
+      ]
+    },
+    {
+      "id": -9029,
+      "name": "Eviscerator",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\eviscerator.blp",
+      "displayID": 523,
+      "npc": 9029,
+      "level": 54,
+      "loot": [
+        {
+          "item": 11679,
+          "name": "Rubicund Armguards",
+          "chance": 0.286
+        },
+        {
+          "item": 11685,
+          "name": "Splinthide Shoulders",
+          "chance": 0.257
+        },
+        {
+          "item": 11686,
+          "name": "Girdle of Beastial Fury",
+          "chance": 0.219
+        },
+        {
+          "item": 11730,
+          "name": "Savage Gladiator Grips",
+          "chance": 0.229
+        }
+      ]
+    },
+    {
+      "id": -9030,
+      "name": "Ok'thor the Breaker",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\okthor_the_breaker.blp",
+      "displayID": 11538,
+      "npc": 9030,
+      "level": 53,
+      "loot": [
+        {
+          "item": 11662,
+          "name": "Ban'thok Sash",
+          "chance": 0.271
+        },
+        {
+          "item": 11665,
+          "name": "Ogreseer Fists",
+          "chance": 0.206
+        },
+        {
+          "item": 11824,
+          "name": "Cyclopean Band",
+          "chance": 0.28
+        },
+        {
+          "item": 11728,
+          "name": "Savage Gladiator Leggings",
+          "chance": 0.243
+        }
+      ]
+    },
+    {
+      "id": -9031,
+      "name": "Anub'shiah",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\anubshiah.blp",
+      "displayID": 3004,
+      "npc": 9031,
+      "level": 54,
+      "loot": [
+        {
+          "item": 11675,
+          "name": "Shadefiend Boots",
+          "chance": 0.227
+        },
+        {
+          "item": 11677,
+          "name": "Graverot Cape",
+          "chance": 0.159
+        },
+        {
+          "item": 11678,
+          "name": "Carapace of Anub'shiah",
+          "chance": 0.261
+        },
+        {
+          "item": 11731,
+          "name": "Savage Gladiator Greaves",
+          "chance": 0.352
+        }
+      ]
+    },
+    {
+      "id": -9032,
+      "name": "Hedrum the Creeper",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\hedrum_the_creeper.blp",
+      "displayID": 8271,
+      "npc": 9032,
+      "level": 53,
+      "loot": [
+        {
+          "item": 11633,
+          "name": "Spiderfang Carapace",
+          "chance": 0.294
+        },
+        {
+          "item": 11634,
+          "name": "Silkweb Gloves",
+          "chance": 0.245
+        },
+        {
+          "item": 11635,
+          "name": "Hookfang Shanker",
+          "chance": 0.186
+        },
+        {
+          "item": 11729,
+          "name": "Savage Gladiator Helm",
+          "chance": 0.275
+        }
+      ]
+    },
+    {
+      "id": -8923,
+      "name": "Panzor the Invincible",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\panzor_the_invincible.blp",
+      "displayID": 8270,
+      "npc": 8923,
+      "level": 57,
+      "loot": [
+        {
+          "item": 11787,
+          "name": "Shalehusk Boots",
+          "chance": 0.22
+        },
+        {
+          "item": 11786,
+          "name": "Stone of the Earth",
+          "chance": 0.203
+        },
+        {
+          "item": 11785,
+          "name": "Rock Golem Bulwark",
+          "chance": 0.22
+        },
+        {
+          "item": 22245,
+          "name": "Soot Encrusted Footwear",
+          "chance": 0.322
+        }
+      ]
+    },
+    {
+      "id": -16059,
+      "name": "Theldren",
+      "npc": 16059,
+      "level": 60,
+      "rare": true,
+      "loot": [
+        {
+          "item": 22305,
+          "name": "Ironweave Mantle"
+        },
+        {
+          "item": 22330,
+          "name": "Shroud of Arcane Mastery"
+        },
+        {
+          "item": 22317,
+          "name": "Lefty's Brass Knuckle"
+        },
+        {
+          "item": 22318,
+          "name": "Malgen's Long Bow"
+        }
+      ]
+    },
+    {
       "id": 228,
       "name": "Lord Roccor",
       "portrait": "Interface\\EncounterJournal\\UI-EJ-BOSS-Lord Roccor",
@@ -109,6 +354,11 @@
     {
       "id": 230,
       "name": "Ring of Law",
+      "loot": []
+    },
+    {
+      "id": 3758,
+      "name": "Theldren",
       "loot": []
     },
     {
@@ -679,251 +929,6 @@
           "item": 11684,
           "name": "Ironfoe",
           "chance": 0.012
-        }
-      ]
-    },
-    {
-      "id": -9027,
-      "name": "Gorosh the Dervish",
-      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\gorosh_the_dervish.blp",
-      "displayID": 8760,
-      "npc": 9027,
-      "level": 56,
-      "loot": [
-        {
-          "item": 11726,
-          "name": "Savage Gladiator Chain",
-          "chance": 0.103
-        },
-        {
-          "item": 22257,
-          "name": "Bloodclot Band",
-          "chance": 0.345
-        },
-        {
-          "item": 22266,
-          "name": "Flarethorn",
-          "chance": 0.328
-        },
-        {
-          "item": 22271,
-          "name": "Leggings of Frenzied Magic",
-          "chance": 0.207
-        }
-      ]
-    },
-    {
-      "id": -9028,
-      "name": "Grizzle",
-      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\grizzle.blp",
-      "displayID": 7873,
-      "npc": 9028,
-      "level": 54,
-      "loot": [
-        {
-          "item": 11702,
-          "name": "Grizzle's Skinner",
-          "chance": 0.183
-        },
-        {
-          "item": 11703,
-          "name": "Stonewall Girdle",
-          "chance": 0.19
-        },
-        {
-          "item": 11722,
-          "name": "Dregmetal Spaulders",
-          "chance": 0.23
-        },
-        {
-          "item": 22270,
-          "name": "Entrenching Boots",
-          "chance": 0.175
-        },
-        {
-          "item": 11610,
-          "name": "Plans: Dark Iron Pulverizer",
-          "chance": 0.96
-        },
-        {
-          "item": 277117,
-          "name": "Savage Gladiator Shoulders",
-          "chance": 0.19
-        }
-      ]
-    },
-    {
-      "id": -9029,
-      "name": "Eviscerator",
-      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\eviscerator.blp",
-      "displayID": 523,
-      "npc": 9029,
-      "level": 54,
-      "loot": [
-        {
-          "item": 11679,
-          "name": "Rubicund Armguards",
-          "chance": 0.286
-        },
-        {
-          "item": 11685,
-          "name": "Splinthide Shoulders",
-          "chance": 0.257
-        },
-        {
-          "item": 11686,
-          "name": "Girdle of Beastial Fury",
-          "chance": 0.219
-        },
-        {
-          "item": 11730,
-          "name": "Savage Gladiator Grips",
-          "chance": 0.229
-        }
-      ]
-    },
-    {
-      "id": -9030,
-      "name": "Ok'thor the Breaker",
-      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\okthor_the_breaker.blp",
-      "displayID": 11538,
-      "npc": 9030,
-      "level": 53,
-      "loot": [
-        {
-          "item": 11662,
-          "name": "Ban'thok Sash",
-          "chance": 0.271
-        },
-        {
-          "item": 11665,
-          "name": "Ogreseer Fists",
-          "chance": 0.206
-        },
-        {
-          "item": 11824,
-          "name": "Cyclopean Band",
-          "chance": 0.28
-        },
-        {
-          "item": 11728,
-          "name": "Savage Gladiator Leggings",
-          "chance": 0.243
-        }
-      ]
-    },
-    {
-      "id": -9031,
-      "name": "Anub'shiah",
-      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\anubshiah.blp",
-      "displayID": 3004,
-      "npc": 9031,
-      "level": 54,
-      "loot": [
-        {
-          "item": 11675,
-          "name": "Shadefiend Boots",
-          "chance": 0.227
-        },
-        {
-          "item": 11677,
-          "name": "Graverot Cape",
-          "chance": 0.159
-        },
-        {
-          "item": 11678,
-          "name": "Carapace of Anub'shiah",
-          "chance": 0.261
-        },
-        {
-          "item": 11731,
-          "name": "Savage Gladiator Greaves",
-          "chance": 0.352
-        }
-      ]
-    },
-    {
-      "id": -9032,
-      "name": "Hedrum the Creeper",
-      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\hedrum_the_creeper.blp",
-      "displayID": 8271,
-      "npc": 9032,
-      "level": 53,
-      "loot": [
-        {
-          "item": 11633,
-          "name": "Spiderfang Carapace",
-          "chance": 0.294
-        },
-        {
-          "item": 11634,
-          "name": "Silkweb Gloves",
-          "chance": 0.245
-        },
-        {
-          "item": 11635,
-          "name": "Hookfang Shanker",
-          "chance": 0.186
-        },
-        {
-          "item": 11729,
-          "name": "Savage Gladiator Helm",
-          "chance": 0.275
-        }
-      ]
-    },
-    {
-      "id": -8923,
-      "name": "Panzor the Invincible",
-      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\panzor_the_invincible.blp",
-      "displayID": 8270,
-      "npc": 8923,
-      "level": 57,
-      "loot": [
-        {
-          "item": 11787,
-          "name": "Shalehusk Boots",
-          "chance": 0.22
-        },
-        {
-          "item": 11786,
-          "name": "Stone of the Earth",
-          "chance": 0.203
-        },
-        {
-          "item": 11785,
-          "name": "Rock Golem Bulwark",
-          "chance": 0.22
-        },
-        {
-          "item": 22245,
-          "name": "Soot Encrusted Footwear",
-          "chance": 0.322
-        }
-      ]
-    },
-    {
-      "id": -16059,
-      "name": "Theldren",
-      "npc": 16059,
-      "level": 60,
-      "rare": true,
-      "loot": [
-        {
-          "item": 22305,
-          "name": "Ironweave Mantle"
-        },
-        {
-          "item": 22330,
-          "name": "Shroud of Arcane Mastery"
-        },
-        {
-          "item": 22317,
-          "name": "Lefty's Brass Knuckle"
-        },
-        {
-          "item": 22318,
-          "name": "Malgen's Long Bow"
         }
       ]
     }
