@@ -34,8 +34,24 @@
           "name": "Eskhandar's Pelt"
         },
         {
-          "item": 228360,
-          "name": "Eskhandar's Pelt"
+          "item": 278607,
+          "name": "Auroral Epaulets"
+        },
+        {
+          "item": 278615,
+          "name": "Crown of the Hollow Queen"
+        },
+        {
+          "item": 278616,
+          "name": "Winterhide Cinch"
+        },
+        {
+          "item": 278656,
+          "name": "Snowrunners"
+        },
+        {
+          "item": 278666,
+          "name": "Crystalstring Hornbow"
         }
       ]
     },
@@ -80,6 +96,10 @@
         {
           "item": 278961,
           "name": "Earthshaker Sabatons"
+        },
+        {
+          "item": 279497,
+          "name": "Warbelt of the Wildlord"
         }
       ]
     },
@@ -117,6 +137,18 @@
         {
           "item": 278935,
           "name": "Scarletfang Vest"
+        },
+        {
+          "item": 279496,
+          "name": "Broodweaver's Sabatons"
+        },
+        {
+          "item": 278659,
+          "name": "Webwoven Sash"
+        },
+        {
+          "item": 278660,
+          "name": "Twin Fang Mantle"
         }
       ]
     },
@@ -150,6 +182,10 @@
         {
           "item": 278933,
           "name": "Riptide Pendant"
+        },
+        {
+          "item": 278661,
+          "name": "Hexcalibur"
         }
       ]
     },
@@ -183,6 +219,14 @@
         {
           "item": 278919,
           "name": "Pulsewalker Boots"
+        },
+        {
+          "item": 278614,
+          "name": "Strataspike"
+        },
+        {
+          "item": 278658,
+          "name": "Crystalline Rampart"
         }
       ]
     },

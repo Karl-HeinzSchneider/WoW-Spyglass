@@ -18,6 +18,11 @@ Data:AddBossLoot(-249790, { -- Bandalar
     { 278207 }, -- Ironoak Breastplate
     { 278208 }, -- Seed of Eternity
     { 278496 }, -- Starbreaker Gauntlets
+    { 18202 }, -- Eskhandar's Left Claw
+    { 278213 }, -- Stormroot Bindings
+    { 278214 }, -- Rootbreaker Boots
+    { 278215 }, -- Drape of the Black Thorn
+    { 278513 }, -- Belt of Fallen Kingdoms
 })
 
 Data:AddBossLoot(-250076, { -- Ancient of Decay
@@ -37,6 +42,7 @@ Data:AddBossLoot(-250076, { -- Ancient of Decay
     { 278511 }, -- Kaldorei Resistance Leggings
     { 279484 }, -- Shawl of the Seventh Vision
     { 279486 }, -- Dynastic Breastplate
+    { 278217 }, -- Wyr'raendor, the Rotcleaver
 })
 
 Data:AddBossLoot(3339, { -- Time-Lost Battalion
@@ -49,6 +55,13 @@ Data:AddBossLoot(3339, { -- Time-Lost Battalion
     { 278260 }, -- Wraithfang Knives
     { 278263 }, -- Spritewing Mantle
     { 278268 }, -- #278268
+    { 278218 }, -- Rumination
+    { 278254 }, -- Footwraps of the Fallen Watch
+    { 278255 }, -- Echoesworn Brigandine
+    { 278256 }, -- Belt of Endless Marches
+    { 278257 }, -- Spiritbound Wristguards
+    { 278258 }, -- Greathelm of the Colossus
+    { 279489 }, -- Starcaller Cord
 })
 
 Data:AddBossLoot(3340, { -- Sylvestris Dusksong
@@ -60,6 +73,13 @@ Data:AddBossLoot(3340, { -- Sylvestris Dusksong
     { 278280 }, -- Tempestwing Circlet
     { 278297 }, -- Thundercrest Pauldrons
     { 278546 }, -- Shockseed Amulet
+    { 18203 }, -- Eskhandar's Right Claw
+    { 278272 }, -- Belt of Restorative Gales
+    { 278273 }, -- #278273
+    { 278274 }, -- Summitrider Footpads
+    { 278294 }, -- Dusksong Dungarees
+    { 278295 }, -- Girdle of Soothing Winds
+    { 278296 }, -- Aerieguard Breastplate
 })
 
 Data:AddBossLoot(-250070, { -- Old Gloomlurker
@@ -78,6 +98,9 @@ Data:AddBossLoot(-250070, { -- Old Gloomlurker
     { 278424 }, -- Girdle of the Drowned
     { 278425 }, -- Patient Terror Pauldrons
     { 278426 }, -- Gloomrunner's Ring
+    { 278503 }, -- Boots of Hidden Tracks
+    { 278508 }, -- Last Seer's Handwraps
+    { 278510 }, -- Thunderwake Handguards
 })
 
 Data:AddBossLoot(3345, { -- Gharalis the Abyssal
@@ -108,6 +131,7 @@ Data:AddBossLoot(-250077, { -- Kathris the Haunted
     { 278463 }, -- Shriekstep Slippers
     { 278449 }, -- Tunic of the Restless
     { 278229 }, -- Soulrip Staff
+    { 278453 }, -- Whisperchain Amulet
 })
 
 Data:AddBossLoot(-249787, { -- Anara Chillwind
@@ -138,6 +162,8 @@ Data:AddBossLoot(3342, { -- Elder Minderel
     { 278317 }, -- Shroud of Vitality
     { 278318 }, -- #278318
     { 278319 }, -- Leggings of the White Summit
+    { 278320 }, -- Waistband of Ala'ro
+    { 278542 }, -- Dreamsap Wristguards
 })
 
 Data:AddBossLoot(-250074, { -- Tracker Stillwind
@@ -148,6 +174,7 @@ Data:AddBossLoot(-250074, { -- Tracker Stillwind
     { 278451 }, -- Crown of Vigilance
     { 278390 }, -- Godhunter Grips
     { 278412 }, -- Cloak of the Unerring
+    { 278389 }, -- Wildweave Pants
 })
 
 Data:AddBossLoot(3347, { -- Council of Thorns
@@ -163,10 +190,12 @@ Data:AddBossLoot(3348, { -- Nythus the Dreambound
     { 278473 }, -- Sky-Shorn Bracers
     { 278474 }, -- Legplates of Mourning
     { 278475 }, -- Gorget of Remorse
+    { 278464 }, -- Gloves of Bitter Service
 })
 
 Data:AddBossLoot(-250079, { -- The Wild King
     { 279024 }, -- Corrupted Chestguard of the Warden
     { 279025 }, -- Corrupted Chestguard of the Sentinel
     { 279026 }, -- Corrupted Chestguard of the Harbinger
+    { 280213 }, -- Darkened Apotheosis Signet
 })
