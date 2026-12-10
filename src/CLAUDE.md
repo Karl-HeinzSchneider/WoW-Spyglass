@@ -20,9 +20,9 @@ contributors write are in `docs/contributing.md`.
   `.lua`/`.xml`/`.toc` under `Spyglass/` contains a companion's name except the intentional
   `Spyglass_Locale` load in `src/core/ace.lua` (plain substring, comments included).
 - `check-lua.ts` — `luac -p` on every `.lua` in every addon (requires Lua 5.1's `luac`).
-- `check-xml.ts` — validates every addon `.xml` against
-  `../_data/BlizzardInterfaceCode/Interface/AddOns/Blizzard_SharedXML/UI.xsd` with python + lxml;
-  exits 0 with a notice when that folder is absent.
+- `check-xml.ts` — validates every addon `.xml` with Python 3 and lxml using the WoW Forever
+  schema at `../_data/wow_forever/Interface/AddOns/Blizzard_SharedXML/UI.xsd` relative to the
+  original checkout. Exits 0 with a notice if the schema file is missing.
 - `link-addons.ts` — `npm run dev:link -- <AddOns dir>` (or `WOW_ADDONS_DIR`): a junction/symlink
   per addon; refuses to replace a path that isn't already our link.
 - `package-addons.ts` — deterministic zip (fixed timestamps, hand-rolled writer, no dependency)

@@ -92,7 +92,7 @@ non-English names, never as an item source. Details: `docs/data-pipeline.md`.
 | `npm run import`                     | Merges what the scraper recorded (every `.lua` and `.json` in `.contribute/inbox/`, or one file given as `-- <path>`) into the scans and curated files, including `/sg levels` dungeon ranges; then `npm run gen`.                                 |
 | `npm run check:addons`               | TOC entries exist, companions depend on `Spyglass`, no dependency cycles, and **no `.lua`/`.xml`/`.toc` under `Spyglass/` contains a companion's name** (`Spyglass_Database`, `_Locale`, `_Scraper`; comments included).                           |
 | `npm run check:lua`                  | `luac -p` on every addon Lua file (needs a Lua 5.1 `luac` on PATH).                                                                                                                                                                                |
-| `npm run check:xml`                  | Validates every addon XML against Blizzard's `UI.xsd` via python + lxml; skipped when `../_data/BlizzardInterfaceCode` is absent.                                                                                                                  |
+| `npm run check:xml`                  | Validates addon XML against the WoW Forever client schema using Python 3 and lxml. Skips if the schema file is missing.                                                                                                                            |
 | `npm run test:tooling` / `typecheck` | The node:test suite, `tsc --noEmit`.                                                                                                                                                                                                               |
 | `npm run dev:link -- <AddOns dir>`   | Symlink every addon into a client.                                                                                                                                                                                                                 |
 | `npm run package:addons`             | Deterministic `dist/Spyglass-<version>.zip` of all addons (gitignored).                                                                                                                                                                            |
@@ -151,12 +151,13 @@ change bumps `Spyglass.API_VERSION` and updates `docs/API.md`. Full rules:
 
 ## XML files
 
-Every XML file starts with `<Ui xmlns="http://www.blizzard.com/wow/ui/">` and **no**
-`xsi:schemaLocation` — the client ignores it and a wrong path makes the VS Code XML extension
-report errors. Schema validation comes from `xml.fileAssociations` in `.vscode/settings.json`
-(mapping `**/*.xml` to `../_data/BlizzardInterfaceCode/.../Blizzard_SharedXML/UI.xsd`) and from
-`npm run check:xml`. Lua mixin files must be listed in the TOC _before_ the XML that references
-them.
+Start project-owned addon XML with `<Ui xmlns="http://www.blizzard.com/wow/ui/">`. Omit
+`xsi:schemaLocation`. The schema is
+`../_data/wow_forever/Interface/AddOns/Blizzard_SharedXML/UI.xsd`. VS Code's
+`xml.fileAssociations` resolves it from the workspace folder when you open the original checkout.
+`npm run check:xml` resolves it from the original checkout even when run in a linked worktree
+and prints the schema path. Lua mixin files must be listed in the TOC before the XML that
+references them.
 
 ## Files with backslashes
 
@@ -164,26 +165,19 @@ Lua strings for texture paths need `\\` (`"Interface\\Icons\\INV_Misc_Bag_10"`),
 JSON files under `.contribute/data/`. Shell heredocs and inline Python strip the doubled
 backslash; write such files with the Write/Edit tools (or a script file with raw strings).
 
-## Optional: Blizzard's own UI source and art for reference
+## WoW Forever client data
 
-A developer may place Blizzard's exported interface files in `../_data/` (a sibling of the repo,
-`E:\Projects\_data\` here — outside the repo, so nothing needs gitignoring), typically as
-symlinks to what the client writes next to the WoW install:
+The client exports live in `../_data/` next to the original checkout at
+`E:\Projects\WoW-Spyglass`.
 
-- `../_data/BlizzardInterfaceCode/` — from `/run ExportInterfaceFiles("code")`: Lua/XML of all
-  FrameXML/AddOns.
-- `../_data/BlizzardInterfaceArt/` — from `/run ExportInterfaceFiles("art")`: every texture as
-  `.blp` under `BlizzardInterfaceArt/Interface/...`.
+- `../_data/wow_forever/` (`E:\Projects\_data\wow_forever`) contains the UI schema and
+  client Lua/XML under `Interface/`. Use it to verify API signatures, event payloads, frame
+  templates, global strings and atlas names.
+- `../_data/wow_forever_art/` (`E:\Projects\_data\wow_forever_art`) contains the client's BLP
+  textures under `Interface/`. Use it to verify texture paths case-insensitively and find
+  existing icons and textures.
 
-If they exist, **read them, never edit them**:
-
-- Code: look up exact API signatures/return values, event payloads, frame templates and global
-  strings. Prefer it over memory; this client's API differs from retail and from Classic.
-- Art: verify that a texture path used in code exists (case-insensitive) and browse for suitable
-  icons/textures by name. `.blp` can't be viewed; the file list is what matters. Atlas names
-  (`atlas="..."`) are _not_ in the export — find them in XML usages under `BlizzardInterfaceCode`.
-
-Never list anything from these folders in a TOC or copy files out of them into the repo.
+Treat these exports as read-only. Keep them outside the repo and out of addon TOCs.
 
 ## Textures and Blizzard frames: reuse art, remake code
 
