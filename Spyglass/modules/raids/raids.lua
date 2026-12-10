@@ -12,8 +12,14 @@ SG:RegisterModule({
     description = "Loot tables for raid instances.",
     display = "tiles",
     getChildren = function()
+        local barrowDeeps = SG.InstanceFolder(3052)
+        local panel = barrowDeeps and barrowDeeps.panel
+        if type(panel) == "table" then
+            panel[#panel + 1] = { header = "Reputation" }
+            panel[#panel + 1] = { button = "The Watchers", open = "reputation/the_watchers" }
+        end
         return {
-            SG.InstanceFolder(3052), -- The Barrow Deeps
+            barrowDeeps,
             SG.InstanceFolder(2981), -- Hyjal Summit
             SG.InstanceFolder(249), -- Onyxia's Lair
             -- SG.InstanceFolder(409), -- Molten Core

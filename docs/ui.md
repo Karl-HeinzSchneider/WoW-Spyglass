@@ -177,6 +177,8 @@ has a tile picture. It opens a large, closeable preview of the entire source tex
 the loading screen's border and logo; the tile's `backgroundCoords` crop does not apply there.
 All loading screens are displayed at 16:9. Dungeons without a picture have no preview button.
 
+The Barrow Deeps raid info panel links to The Watchers reputation rewards.
+
 ### Headers, subheaders, quest banners, groups, spacers
 
 Section headers use the `UI-Character-Info-Title` plate. Subheaders are a step smaller: centered
