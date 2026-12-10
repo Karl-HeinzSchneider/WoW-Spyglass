@@ -61,7 +61,7 @@ Data:AddBossLoot(-250077, { -- Kathris the Haunted
     { 279029 }, -- Corrupted Pauldrons of the Sentinel
     { 279030 }, -- Corrupted Pauldrons of the Harbinger
     { 278450 }, -- Phantomspeaker Mask
-    { 278463 }, -- #278463
+    { 278463 }, -- Shriekstep Slippers
     { 278449 }, -- Tunic of the Restless
 })
 
@@ -69,7 +69,7 @@ Data:AddBossLoot(-249787, { -- Anara Chillwind
     { 278299 }, -- Robe of Veiled Stars
     { 278302 }, -- Crown of the Crescent Hunt
     { 278305 }, -- Wand of Pale Light
-    { 278301 }, -- #278301
+    { 278301 }, -- Phasewalkers
     { 278304 }, -- Prism of Duality
     { 278306 }, -- Moonstep Slippers
     { 278309 }, -- Starfall Leggings

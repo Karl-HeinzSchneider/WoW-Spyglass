@@ -11504,6 +11504,24 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "282291": {
+    "names": {
+      "enUS": "Shen'dorei Wisp"
+    },
+    "quality": 1,
+    "itemLevel": 30,
+    "reqLevel": 0,
+    "classID": 15,
+    "subclassID": 2,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 135864,
+    "sellPrice": 1250,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "282294": {
     "names": {
       "enUS": "Guild Tabard"
@@ -13044,6 +13062,28 @@
     "stats": {
       "DEFENSE_SKILL_RATING": 4,
       "STAMINA": 10
+    }
+  },
+  "284042": {
+    "names": {
+      "enUS": "Eluvi'tor"
+    },
+    "quality": 4,
+    "itemLevel": 52,
+    "reqLevel": 55,
+    "classID": 2,
+    "subclassID": 7,
+    "slot": "INVTYPE_WEAPONMAINHAND",
+    "bind": 1,
+    "icon": 454050,
+    "sellPrice": 46796,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DAMAGE_PER_SECOND": 33.33,
+      "SPIRIT": 8
     }
   },
   "284043": {
