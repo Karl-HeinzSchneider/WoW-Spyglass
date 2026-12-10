@@ -34952,6 +34952,24 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "12731": {
+    "names": {
+      "enUS": "Pristine Hide of the Beast"
+    },
+    "quality": 4,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 134317,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": true
+  },
   "12732": {
     "names": {
       "enUS": "Incendia Agave"
@@ -35333,6 +35351,30 @@
       "DAMAGE_PER_SECOND": 0.75
     }
   },
+  "12752": {
+    "names": {
+      "enUS": "Cap of the Scarlet Savant"
+    },
+    "quality": 4,
+    "itemLevel": 62,
+    "reqLevel": 0,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 133161,
+    "sellPrice": 21936,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 28,
+      "INTELLECT": 20,
+      "RESISTANCE0_NAME": 78,
+      "STAMINA": 21
+    }
+  },
   "12753": {
     "names": {
       "enUS": "Skin of Shadow"
@@ -35391,6 +35433,55 @@
     "craftingReagent": false,
     "stats": {
       "DAMAGE_PER_SECOND": 0.75
+    }
+  },
+  "12756": {
+    "names": {
+      "enUS": "Leggings of Arcana"
+    },
+    "quality": 4,
+    "itemLevel": 62,
+    "reqLevel": 0,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 134585,
+    "sellPrice": 36560,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 20,
+      "RESISTANCE0_NAME": 166,
+      "SPELL_POWER": 27,
+      "SPIRIT": 26
+    }
+  },
+  "12757": {
+    "names": {
+      "enUS": "Breastplate of Bloodthirst"
+    },
+    "quality": 4,
+    "itemLevel": 62,
+    "reqLevel": 0,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 132635,
+    "sellPrice": 36560,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 29,
+      "HIT_RATING": 10,
+      "RESISTANCE0_NAME": 190,
+      "STAMINA": 20,
+      "STRENGTH": 17
     }
   },
   "12762": {
@@ -108084,6 +108175,72 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "17064": {
+    "names": {
+      "enUS": "Shard of the Scale"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_TRINKET",
+    "bind": 1,
+    "icon": 134317,
+    "sellPrice": 33858,
+    "stackCount": 1,
+    "setID": 241,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "MANA_REGENERATION": 10
+    }
+  },
+  "17067": {
+    "names": {
+      "enUS": "Ancient Cornerstone Grimoire"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_HOLDABLE",
+    "bind": 1,
+    "icon": 133739,
+    "sellPrice": 33858,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 14,
+      "SPELL_POWER": 20,
+      "SPIRIT": 7,
+      "STAMINA": 8
+    }
+  },
+  "17068": {
+    "names": {
+      "enUS": "Deathbringer"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 0,
+    "slot": "INVTYPE_WEAPON",
+    "bind": 1,
+    "icon": 132400,
+    "sellPrice": 84646,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DAMAGE_PER_SECOND": 47.24
+    }
+  },
   "17073": {
     "names": {
       "enUS": "Earthshaker"
@@ -108104,6 +108261,56 @@
     "stats": {
       "ATTACK_POWER": 22,
       "DAMAGE_PER_SECOND": 62.57
+    }
+  },
+  "17075": {
+    "names": {
+      "enUS": "Vis'kag the Bloodletter"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 7,
+    "slot": "INVTYPE_WEAPON",
+    "bind": 1,
+    "icon": 135316,
+    "sellPrice": 84646,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DAMAGE_PER_SECOND": 47.31
+    }
+  },
+  "17078": {
+    "names": {
+      "enUS": "Sapphiron Drape"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_CLOAK",
+    "bind": 1,
+    "icon": 133768,
+    "sellPrice": 25393,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "ARCANE_RESISTANCE": 6,
+      "CRIT_RATING": 7,
+      "FROST_RESISTANCE": 6,
+      "INTELLECT": 11,
+      "RESISTANCE0_NAME": 50,
+      "RESISTANCE4_NAME": 6,
+      "RESISTANCE6_NAME": 6,
+      "SPELL_POWER": 16,
+      "STAMINA": 9
     }
   },
   "17111": {
@@ -116075,6 +116282,97 @@
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
+  },
+  "18202": {
+    "names": {
+      "enUS": "Eskhandar's Left Claw"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 13,
+    "slot": "INVTYPE_WEAPONOFFHAND",
+    "bind": 1,
+    "icon": 134297,
+    "sellPrice": 84646,
+    "stackCount": 1,
+    "setID": 261,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 8,
+      "DAMAGE_PER_SECOND": 47,
+      "STRENGTH": 7
+    }
+  },
+  "18203": {
+    "names": {
+      "enUS": "Eskhandar's Right Claw"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 13,
+    "slot": "INVTYPE_WEAPONMAINHAND",
+    "bind": 1,
+    "icon": 134297,
+    "sellPrice": 84646,
+    "stackCount": 1,
+    "setID": 261,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DAMAGE_PER_SECOND": 47
+    }
+  },
+  "18204": {
+    "names": {
+      "enUS": "Eskhandar's Pelt"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_CLOAK",
+    "bind": 1,
+    "icon": 133759,
+    "sellPrice": 25393,
+    "stackCount": 1,
+    "setID": 261,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "HIT_RATING": 10,
+      "RESISTANCE0_NAME": 50,
+      "STAMINA": 15
+    }
+  },
+  "18205": {
+    "names": {
+      "enUS": "Eskhandar's Collar"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_NECK",
+    "bind": 1,
+    "icon": 132501,
+    "sellPrice": 33858,
+    "stackCount": 1,
+    "setID": 261,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "DODGE_RATING": 12,
+      "STAMINA": 14
+    }
   },
   "18206": {
     "names": {
@@ -127011,6 +127309,29 @@
       "SPELL_POWER": 14,
       "SPIRIT": 12,
       "STAMINA": 12
+    }
+  },
+  "18813": {
+    "names": {
+      "enUS": "Ring of Binding"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_FINGER",
+    "bind": 1,
+    "icon": 133355,
+    "sellPrice": 33858,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 4,
+      "RESISTANCE0_NAME": 50,
+      "SPELL_RESISTANCE_ALL_SCHOOLS": 8
     }
   },
   "18814": {

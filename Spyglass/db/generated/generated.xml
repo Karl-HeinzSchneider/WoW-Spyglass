@@ -15,8 +15,10 @@
 	<Script file="loot\dire_maul_west.lua" />
 	<Script file="loot\excavation_site_wetlands.lua" />
 	<Script file="loot\gnomeregan.lua" />
+	<Script file="loot\hyjal_summit.lua" />
 	<Script file="loot\krol_dok_stronghold.lua" />
 	<Script file="loot\maraudon.lua" />
+	<Script file="loot\onyxias_lair.lua" />
 	<Script file="loot\ragefire_chasm.lua" />
 	<Script file="loot\razorfen_downs.lua" />
 	<Script file="loot\razorfen_kraul.lua" />
@@ -30,6 +32,7 @@
 	<Script file="loot\stormwind_stockade.lua" />
 	<Script file="loot\stratholme.lua" />
 	<Script file="loot\sunken_temple.lua" />
+	<Script file="loot\the_barrow_deeps.lua" />
 	<Script file="loot\the_drowned_city.lua" />
 	<Script file="loot\the_hall_of_thanes.lua" />
 	<Script file="loot\the_shaper_s_terrace.lua" />

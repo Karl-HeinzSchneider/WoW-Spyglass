@@ -10,7 +10,60 @@
       "id": -249790,
       "name": "Bandalar",
       "npc": 249790,
-      "loot": []
+      "loot": [
+        {
+          "item": 278202,
+          "name": "Dreampiercer"
+        },
+        {
+          "item": 278204,
+          "name": "Wildkeeper's Cord"
+        },
+        {
+          "item": 278206,
+          "name": "Dreamcaller's Visage"
+        },
+        {
+          "item": 278209,
+          "name": "Bandalar's Grasp"
+        },
+        {
+          "item": 278210,
+          "name": "Moonwake Bands"
+        },
+        {
+          "item": 278211,
+          "name": "Grovewalker Treads"
+        },
+        {
+          "item": 278212,
+          "name": "Mantle of the Greatstag"
+        },
+        {
+          "item": 278509,
+          "name": "Vest of the Lightless Sky"
+        },
+        {
+          "item": 278519,
+          "name": "Votive Ring"
+        },
+        {
+          "item": 278203,
+          "name": "Moonwoven Leggings"
+        },
+        {
+          "item": 278205,
+          "name": "Longwatch Handguards"
+        },
+        {
+          "item": 278207,
+          "name": "Ironoak Breastplate"
+        },
+        {
+          "item": 278208,
+          "name": "Seed of Eternity"
+        }
+      ]
     },
     {
       "id": -250076,
@@ -33,25 +86,209 @@
       "id": -250070,
       "name": "Old Gloomlurker",
       "npc": 250070,
-      "loot": []
+      "loot": [
+        {
+          "item": 278226,
+          "name": "Wand of Forgotten Wails"
+        },
+        {
+          "item": 278227,
+          "name": "Dreadmire Hatchet"
+        },
+        {
+          "item": 278413,
+          "name": "Mirewoven Mitts"
+        },
+        {
+          "item": 278416,
+          "name": "Belt of Faded Steps"
+        },
+        {
+          "item": 278418,
+          "name": "Suffocating Gauntlets"
+        },
+        {
+          "item": 278419,
+          "name": "Old Gloomlurker Eye"
+        },
+        {
+          "item": 278421,
+          "name": "Spaulders of Lost Paths"
+        },
+        {
+          "item": 278422,
+          "name": "Gloomhide Chestguard"
+        },
+        {
+          "item": 278514,
+          "name": "Shroud of Bygone Thrones"
+        },
+        {
+          "item": 278414,
+          "name": "Miststalker Leggings"
+        },
+        {
+          "item": 278417,
+          "name": "Helm of the Murkwatch"
+        },
+        {
+          "item": 278420,
+          "name": "Robe of Unseen Whispers"
+        },
+        {
+          "item": 278424,
+          "name": "Girdle of the Drowned"
+        },
+        {
+          "item": 278425,
+          "name": "Patient Terror Pauldrons"
+        },
+        {
+          "item": 278426,
+          "name": "Gloomrunner's Ring"
+        }
+      ]
     },
     {
       "id": 3345,
       "name": "Gharalis the Abyssal",
       "npc": 250075,
-      "loot": []
+      "loot": [
+        {
+          "item": 278228,
+          "name": "Halberd of Regret"
+        },
+        {
+          "item": 278428,
+          "name": "Cincture of Possession"
+        },
+        {
+          "item": 278431,
+          "name": "Pauldrons of the Hollow God"
+        },
+        {
+          "item": 278442,
+          "name": "Sunken Spaulders"
+        },
+        {
+          "item": 278430,
+          "name": "Rothide Handguards"
+        },
+        {
+          "item": 278432,
+          "name": "Helm of the Empty Vessel"
+        },
+        {
+          "item": 278433,
+          "name": "Loop of Lingering Echoes"
+        },
+        {
+          "item": 278434,
+          "name": "Specterskin Bracers"
+        },
+        {
+          "item": 278435,
+          "name": "Bands of the Abyss"
+        },
+        {
+          "item": 278436,
+          "name": "Leggings of Borrowed Flesh"
+        },
+        {
+          "item": 278438,
+          "name": "Soulwake Gauntlets"
+        },
+        {
+          "item": 278439,
+          "name": "Monolith Sabatons"
+        },
+        {
+          "item": 278440,
+          "name": "Totem of The Undergrove"
+        },
+        {
+          "item": 280206,
+          "name": "Abysswalker Greathammer"
+        },
+        {
+          "item": 278504,
+          "name": "Gharalis' Nightmare"
+        },
+        {
+          "item": 279491,
+          "name": "Stagspeaker Sash"
+        }
+      ]
     },
     {
       "id": -250077,
       "name": "Kathris the Haunted",
       "npc": 250077,
-      "loot": []
+      "loot": [
+        {
+          "item": 279028,
+          "name": "Corrupted Pauldrons of the Warden"
+        },
+        {
+          "item": 279029,
+          "name": "Corrupted Pauldrons of the Sentinel"
+        },
+        {
+          "item": 279030,
+          "name": "Corrupted Pauldrons of the Harbinger"
+        },
+        {
+          "item": 278450,
+          "name": "Phantomspeaker Mask"
+        },
+        {
+          "item": 278463,
+          "name": "Shriekstep Slippers"
+        },
+        {
+          "item": 278449,
+          "name": "Tunic of the Restless"
+        }
+      ]
     },
     {
       "id": -249787,
       "name": "Anara Chillwind",
       "npc": 249787,
-      "loot": []
+      "loot": [
+        {
+          "item": 278299,
+          "name": "Robe of Veiled Stars"
+        },
+        {
+          "item": 278302,
+          "name": "Crown of the Crescent Hunt"
+        },
+        {
+          "item": 278305,
+          "name": "Wand of Pale Light"
+        },
+        {
+          "item": 278301,
+          "name": "Phasewalkers"
+        },
+        {
+          "item": 278304,
+          "name": "Prism of Duality"
+        },
+        {
+          "item": 278306,
+          "name": "Moonstep Slippers"
+        },
+        {
+          "item": 278309,
+          "name": "Starfall Leggings"
+        },
+        {
+          "item": 278303,
+          "name": "Shattering Star Girdle"
+        }
+      ]
     },
     {
       "id": 3342,
@@ -63,7 +300,24 @@
       "id": -250074,
       "name": "Tracker Stillwind",
       "npc": 250074,
-      "loot": []
+      "loot": [
+        {
+          "item": 279040,
+          "name": "Corrupted Boots of the Warden"
+        },
+        {
+          "item": 279041,
+          "name": "Corrupted Boots of the Sentinel"
+        },
+        {
+          "item": 279042,
+          "name": "Corrupted Boots of the Harbinger"
+        },
+        {
+          "item": 278224,
+          "name": "Yjn'raathma, Sword of the Still Wind"
+        }
+      ]
     },
     {
       "id": 3347,

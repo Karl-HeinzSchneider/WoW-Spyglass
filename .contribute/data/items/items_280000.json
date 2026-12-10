@@ -1559,6 +1559,30 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "280206": {
+    "names": {
+      "enUS": "Abysswalker Greathammer"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 5,
+    "slot": "INVTYPE_2HWEAPON",
+    "bind": 1,
+    "icon": 7816733,
+    "sellPrice": 101469,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "ATTACK_POWER_VS_UNDEAD": 33,
+      "DAMAGE_PER_SECOND": 61.53,
+      "STAMINA": 24,
+      "STRENGTH": 26
+    }
+  },
   "280304": {
     "names": {
       "enUS": "Invisible Dagger"
@@ -2369,6 +2393,171 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "280450": {
+    "names": {
+      "enUS": "Manaflare Robes"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_ROBE",
+    "bind": 1,
+    "icon": 7672595,
+    "sellPrice": 32216,
+    "stackCount": 1,
+    "setID": 2098,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "HIT_RATING": 11,
+      "INTELLECT": 15,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 100,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 20,
+      "STAMINA": 21
+    }
+  },
+  "280451": {
+    "names": {
+      "enUS": "Manaflare Gloves"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7672596,
+    "sellPrice": 16170,
+    "stackCount": 1,
+    "setID": 2098,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 10,
+      "INTELLECT": 16,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 63,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 14,
+      "SPIRIT": 11,
+      "STAMINA": 13
+    }
+  },
+  "280452": {
+    "names": {
+      "enUS": "Manaflare Boots"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7672592,
+    "sellPrice": 24350,
+    "stackCount": 1,
+    "setID": 2098,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 12,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 69,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 27,
+      "STAMINA": 16
+    }
+  },
+  "280453": {
+    "names": {
+      "enUS": "Manaflare Pants"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7672598,
+    "sellPrice": 33489,
+    "stackCount": 1,
+    "setID": 2098,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 88,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_PENETRATION": 5,
+      "SPELL_POWER": 21,
+      "SPIRIT": 10,
+      "STAMINA": 17
+    }
+  },
+  "280454": {
+    "names": {
+      "enUS": "Manaflare Mantle"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7672599,
+    "sellPrice": 25208,
+    "stackCount": 1,
+    "setID": 2098,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 10,
+      "INTELLECT": 13,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 75,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_PENETRATION": 4,
+      "SPELL_POWER": 14,
+      "STAMINA": 16
+    }
+  },
+  "280455": {
+    "names": {
+      "enUS": "Manaflare Crown"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7672597,
+    "sellPrice": 25302,
+    "stackCount": 1,
+    "setID": 2098,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 21,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 81,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 27,
+      "STAMINA": 18
+    }
+  },
   "280456": {
     "names": {
       "enUS": "Weevil K. Neevil"
@@ -3122,6 +3311,819 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "280872": {
+    "names": {
+      "enUS": "Grimstitch Pants"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7583592,
+    "sellPrice": 42957,
+    "stackCount": 1,
+    "setID": 2099,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 20,
+      "HIT_RATING": 16,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 173,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 21,
+      "STRENGTH": 17
+    }
+  },
+  "280875": {
+    "names": {
+      "enUS": "Grimstitch Gloves"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7583590,
+    "sellPrice": 21887,
+    "stackCount": 1,
+    "setID": 2099,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 16,
+      "CRIT_RATING": 14,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 123,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 16,
+      "STRENGTH": 11
+    }
+  },
+  "280876": {
+    "names": {
+      "enUS": "Grimstitch Spaulders"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7583594,
+    "sellPrice": 32772,
+    "stackCount": 1,
+    "setID": 2099,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 18,
+      "CRIT_RATING": 14,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 148,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 17,
+      "STRENGTH": 10
+    }
+  },
+  "280877": {
+    "names": {
+      "enUS": "Grimstitch Mask"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7583591,
+    "sellPrice": 32889,
+    "stackCount": 1,
+    "setID": 2099,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 20,
+      "HIT_RATING": 16,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 160,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 21,
+      "STRENGTH": 17
+    }
+  },
+  "280878": {
+    "names": {
+      "enUS": "Grimstitch Boots"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7583587,
+    "sellPrice": 33007,
+    "stackCount": 1,
+    "setID": 2099,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 23,
+      "HIT_RATING": 12,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 136,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 16
+    }
+  },
+  "280879": {
+    "names": {
+      "enUS": "Grimstitch Chestpiece"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7583593,
+    "sellPrice": 44045,
+    "stackCount": 1,
+    "setID": 2099,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 27,
+      "CRIT_RATING": 14,
+      "HIT_RATING": 15,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 197,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 20
+    }
+  },
+  "280882": {
+    "names": {
+      "enUS": "Demonheart Spaulders"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7583603,
+    "sellPrice": 24167,
+    "stackCount": 1,
+    "setID": 2100,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "HIT_RATING": 10,
+      "INTELLECT": 13,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 75,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 14,
+      "STAMINA": 14
+    }
+  },
+  "280883": {
+    "names": {
+      "enUS": "Demonheart Robes"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_ROBE",
+    "bind": 1,
+    "icon": 7583599,
+    "sellPrice": 32344,
+    "stackCount": 1,
+    "setID": 2100,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 20,
+      "INTELLECT": 16,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 100,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 20,
+      "STAMINA": 21
+    }
+  },
+  "280886": {
+    "names": {
+      "enUS": "Demonheart Leggings"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7583602,
+    "sellPrice": 32720,
+    "stackCount": 1,
+    "setID": 2100,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 12,
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 88,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 21,
+      "SPIRIT": 11,
+      "STAMINA": 17
+    }
+  },
+  "280887": {
+    "names": {
+      "enUS": "Demonheart Skullcap"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7583601,
+    "sellPrice": 25304,
+    "stackCount": 1,
+    "setID": 2100,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 11,
+      "INTELLECT": 17,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 81,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_PENETRATION": 4,
+      "SPELL_POWER": 21,
+      "STAMINA": 20
+    }
+  },
+  "280888": {
+    "names": {
+      "enUS": "Demonheart Gloves"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7583600,
+    "sellPrice": 16932,
+    "stackCount": 1,
+    "setID": 2100,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 15,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 63,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 14,
+      "STAMINA": 16
+    }
+  },
+  "280889": {
+    "names": {
+      "enUS": "Demonheart Boots"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7583596,
+    "sellPrice": 25492,
+    "stackCount": 1,
+    "setID": 2100,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 16,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 69,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 18,
+      "STAMINA": 21
+    }
+  },
+  "280893": {
+    "names": {
+      "enUS": "Wildstalker's Gauntlets"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7699437,
+    "sellPrice": 25866,
+    "stackCount": 1,
+    "setID": 2101,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 16,
+      "CRIT_RATING": 14,
+      "INTELLECT": 13,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 260,
+      "RESISTANCE3_NAME": 7,
+      "SPIRIT": 8,
+      "STAMINA": 12
+    }
+  },
+  "280894": {
+    "names": {
+      "enUS": "Wildstalker's Greaves"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7699433,
+    "sellPrice": 39113,
+    "stackCount": 1,
+    "setID": 2101,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 16,
+      "HIT_RATING": 10,
+      "INTELLECT": 11,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 286,
+      "RESISTANCE3_NAME": 7,
+      "SPIRIT": 13,
+      "STAMINA": 12
+    }
+  },
+  "280895": {
+    "names": {
+      "enUS": "Wildstalker's Legguards"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7699439,
+    "sellPrice": 52103,
+    "stackCount": 1,
+    "setID": 2101,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 21,
+      "CRIT_RATING": 14,
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 364,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 19
+    }
+  },
+  "280896": {
+    "names": {
+      "enUS": "Wildstalker's Breastplate"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7699436,
+    "sellPrice": 52290,
+    "stackCount": 1,
+    "setID": 2101,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 27,
+      "CRIT_RATING": 14,
+      "INTELLECT": 15,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 416,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 20
+    }
+  },
+  "280897": {
+    "names": {
+      "enUS": "Wildstalker's Spaulders"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7699440,
+    "sellPrice": 39534,
+    "stackCount": 1,
+    "setID": 2101,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 24,
+      "CRIT_RATING": 14,
+      "INTELLECT": 8,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 312,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 11
+    }
+  },
+  "280898": {
+    "names": {
+      "enUS": "Wildstalker's Helm"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7699438,
+    "sellPrice": 39671,
+    "stackCount": 1,
+    "setID": 2101,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 21,
+      "CRIT_RATING": 14,
+      "INTELLECT": 19,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 338,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 20
+    }
+  },
+  "280899": {
+    "names": {
+      "enUS": "Gauntlets of Glory"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7699249,
+    "sellPrice": 31005,
+    "stackCount": 1,
+    "setID": 2102,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 13,
+      "EXPERTISE_RATING": 12,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 461,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 16,
+      "STRENGTH": 16
+    }
+  },
+  "280900": {
+    "names": {
+      "enUS": "Greaves of Glory"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7699245,
+    "sellPrice": 46319,
+    "stackCount": 1,
+    "setID": 2102,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 507,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 15,
+      "STRENGTH": 23
+    }
+  },
+  "280901": {
+    "names": {
+      "enUS": "Legplates of Glory"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7699251,
+    "sellPrice": 62096,
+    "stackCount": 1,
+    "setID": 2102,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 16,
+      "HIT_RATING": 10,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 646,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 25,
+      "STRENGTH": 24
+    }
+  },
+  "280902": {
+    "names": {
+      "enUS": "Breastplate of Glory"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7699248,
+    "sellPrice": 56378,
+    "stackCount": 1,
+    "setID": 2102,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "EXPERTISE_RATING": 16,
+      "HIT_RATING": 17,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 738,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 21,
+      "STRENGTH": 20
+    }
+  },
+  "280903": {
+    "names": {
+      "enUS": "Shoulders of Glory"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7699252,
+    "sellPrice": 43542,
+    "stackCount": 1,
+    "setID": 2102,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 12,
+      "EXPERTISE_RATING": 10,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 553,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 18,
+      "STRENGTH": 18
+    }
+  },
+  "280904": {
+    "names": {
+      "enUS": "Helm of Glory"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7699250,
+    "sellPrice": 43706,
+    "stackCount": 1,
+    "setID": 2102,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "HASTE_RATING": 10,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 599,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 20,
+      "STRENGTH": 29
+    }
+  },
+  "280905": {
+    "names": {
+      "enUS": "Handguards of Glory"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7699249,
+    "sellPrice": 29470,
+    "stackCount": 1,
+    "setID": 2103,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 7,
+      "DEFENSE_SKILL_RATING": 9,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 461,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 22,
+      "STRENGTH": 16
+    }
+  },
+  "280906": {
+    "names": {
+      "enUS": "Sabatons of Glory"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7699245,
+    "sellPrice": 44030,
+    "stackCount": 1,
+    "setID": 2103,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 9,
+      "EXPERTISE_RATING": 8,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 507,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 22,
+      "STRENGTH": 14
+    }
+  },
+  "280907": {
+    "names": {
+      "enUS": "Legguards of Glory"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7699251,
+    "sellPrice": 59038,
+    "stackCount": 1,
+    "setID": 2103,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 12,
+      "NATURE_RESISTANCE": 10,
+      "PARRY_RATING": 15,
+      "RESISTANCE0_NAME": 646,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 21,
+      "STRENGTH": 20
+    }
+  },
+  "280908": {
+    "names": {
+      "enUS": "Chestguard of Glory"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7699248,
+    "sellPrice": 59258,
+    "stackCount": 1,
+    "setID": 2103,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 7,
+      "DEFENSE_SKILL_RATING": 9,
+      "HIT_RATING": 10,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 738,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 29,
+      "STRENGTH": 19
+    }
+  },
+  "280909": {
+    "names": {
+      "enUS": "Pauldrons of Glory"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7699252,
+    "sellPrice": 44523,
+    "stackCount": 1,
+    "setID": 2103,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 8,
+      "EXPERTISE_RATING": 10,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 553,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 23,
+      "STRENGTH": 14
+    }
+  },
+  "280910": {
+    "names": {
+      "enUS": "Greathelm of Glory"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7699250,
+    "sellPrice": 44682,
+    "stackCount": 1,
+    "setID": 2103,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 11,
+      "EXPERTISE_RATING": 12,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 599,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 31,
+      "STRENGTH": 16
+    }
+  },
   "280911": {
     "names": {
       "enUS": "Spiked Collar"
@@ -3139,6 +4141,843 @@
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
+  },
+  "280912": {
+    "names": {
+      "enUS": "Robes of Conviction"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_ROBE",
+    "bind": 1,
+    "icon": 7699047,
+    "sellPrice": 34359,
+    "stackCount": 1,
+    "setID": 2104,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 15,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 100,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_DAMAGE_DONE": 12,
+      "SPELL_HEALING_DONE": 37,
+      "SPIRIT": 15,
+      "STAMINA": 20
+    }
+  },
+  "280913": {
+    "names": {
+      "enUS": "Handguards of Conviction"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7699044,
+    "sellPrice": 17240,
+    "stackCount": 1,
+    "setID": 2104,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 13,
+      "MANA_REGENERATION": 5,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 63,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_DAMAGE_DONE": 7,
+      "SPELL_HEALING_DONE": 22,
+      "SPIRIT": 12,
+      "STAMINA": 16
+    }
+  },
+  "280914": {
+    "names": {
+      "enUS": "Boots of Conviction"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7699041,
+    "sellPrice": 25955,
+    "stackCount": 1,
+    "setID": 2104,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 23,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 69,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_DAMAGE_DONE": 9,
+      "SPELL_HEALING_DONE": 26,
+      "STAMINA": 16
+    }
+  },
+  "280915": {
+    "names": {
+      "enUS": "Leggings of Conviction"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7699046,
+    "sellPrice": 34731,
+    "stackCount": 1,
+    "setID": 2104,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 17,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 88,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_DAMAGE_DONE": 12,
+      "SPELL_HEALING_DONE": 35,
+      "SPIRIT": 21,
+      "STAMINA": 20
+    }
+  },
+  "280917": {
+    "names": {
+      "enUS": "Pauldrons of Conviction"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7699049,
+    "sellPrice": 26234,
+    "stackCount": 1,
+    "setID": 2104,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 12,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 75,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_DAMAGE_DONE": 12,
+      "SPELL_HEALING_DONE": 35,
+      "SPIRIT": 14,
+      "STAMINA": 16
+    }
+  },
+  "280918": {
+    "names": {
+      "enUS": "Halo of Conviction"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7699045,
+    "sellPrice": 26328,
+    "stackCount": 1,
+    "setID": 2104,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 81,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_DAMAGE_DONE": 13,
+      "SPELL_HEALING_DONE": 40,
+      "SPIRIT": 14,
+      "STAMINA": 21
+    }
+  },
+  "280919": {
+    "names": {
+      "enUS": "Garb of Conviction"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_ROBE",
+    "bind": 1,
+    "icon": 7699047,
+    "sellPrice": 32737,
+    "stackCount": 1,
+    "setID": 2105,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 17,
+      "INTELLECT": 16,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 100,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 23,
+      "STAMINA": 21
+    }
+  },
+  "280920": {
+    "names": {
+      "enUS": "Gloves of Conviction"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7699044,
+    "sellPrice": 16431,
+    "stackCount": 1,
+    "setID": 2105,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 12,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 63,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_PENETRATION": 6,
+      "SPELL_POWER": 12,
+      "STAMINA": 16
+    }
+  },
+  "280921": {
+    "names": {
+      "enUS": "Treads of Conviction"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7699041,
+    "sellPrice": 24738,
+    "stackCount": 1,
+    "setID": 2105,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 10,
+      "INTELLECT": 13,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 69,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 14,
+      "SPIRIT": 12,
+      "STAMINA": 16
+    }
+  },
+  "280922": {
+    "names": {
+      "enUS": "Pants of Conviction"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7699046,
+    "sellPrice": 33110,
+    "stackCount": 1,
+    "setID": 2105,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 88,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 16,
+      "SPIRIT": 11,
+      "STAMINA": 21
+    }
+  },
+  "280923": {
+    "names": {
+      "enUS": "Mantle of Conviction"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7699049,
+    "sellPrice": 24926,
+    "stackCount": 1,
+    "setID": 2105,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 10,
+      "INTELLECT": 18,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 75,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 14,
+      "STAMINA": 16
+    }
+  },
+  "280924": {
+    "names": {
+      "enUS": "Crown of Conviction"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7699045,
+    "sellPrice": 25020,
+    "stackCount": 1,
+    "setID": 2105,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 12,
+      "INTELLECT": 17,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 81,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 27,
+      "STAMINA": 20
+    }
+  },
+  "280925": {
+    "names": {
+      "enUS": "Justice Gauntlets"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7699055,
+    "sellPrice": 29464,
+    "stackCount": 1,
+    "setID": 2106,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 10,
+      "INTELLECT": 12,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 461,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 14,
+      "STAMINA": 16,
+      "STRENGTH": 13
+    }
+  },
+  "280926": {
+    "names": {
+      "enUS": "Justice Greaves"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7699051,
+    "sellPrice": 44026,
+    "stackCount": 1,
+    "setID": 2106,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 10,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 507,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 13,
+      "STAMINA": 11,
+      "STRENGTH": 16
+    }
+  },
+  "280927": {
+    "names": {
+      "enUS": "Justice Leggings"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7699057,
+    "sellPrice": 59032,
+    "stackCount": 1,
+    "setID": 2106,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 19,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 646,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 9,
+      "STAMINA": 20,
+      "STRENGTH": 19
+    }
+  },
+  "280928": {
+    "names": {
+      "enUS": "Justice Breastplate"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7699054,
+    "sellPrice": 59246,
+    "stackCount": 1,
+    "setID": 2106,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "EXPERTISE_RATING": 15,
+      "INTELLECT": 16,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 738,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 14,
+      "STAMINA": 20,
+      "STRENGTH": 17
+    }
+  },
+  "280929": {
+    "names": {
+      "enUS": "Justice Spaulders"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7699058,
+    "sellPrice": 44514,
+    "stackCount": 1,
+    "setID": 2106,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 10,
+      "INTELLECT": 12,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 553,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 11,
+      "STAMINA": 12,
+      "STRENGTH": 16
+    }
+  },
+  "280930": {
+    "names": {
+      "enUS": "Justice Crown"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7699056,
+    "sellPrice": 44678,
+    "stackCount": 1,
+    "setID": 2106,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 599,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 19,
+      "STAMINA": 17,
+      "STRENGTH": 21
+    }
+  },
+  "280931": {
+    "names": {
+      "enUS": "Justice Gloves"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7699055,
+    "sellPrice": 30123,
+    "stackCount": 1,
+    "setID": 2107,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 23,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 461,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_DAMAGE_DONE": 9,
+      "SPELL_HEALING_DONE": 26,
+      "STAMINA": 16
+    }
+  },
+  "280932": {
+    "names": {
+      "enUS": "Justice Treads"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7699051,
+    "sellPrice": 45002,
+    "stackCount": 1,
+    "setID": 2107,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 12,
+      "MANA_REGENERATION": 5,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 507,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_DAMAGE_DONE": 7,
+      "SPELL_HEALING_DONE": 20,
+      "STAMINA": 16
+    }
+  },
+  "280933": {
+    "names": {
+      "enUS": "Justice Legplates"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7699057,
+    "sellPrice": 60336,
+    "stackCount": 1,
+    "setID": 2107,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 17,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 646,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_DAMAGE_DONE": 11,
+      "SPELL_HEALING_DONE": 33,
+      "SPIRIT": 15,
+      "STAMINA": 20
+    }
+  },
+  "280934": {
+    "names": {
+      "enUS": "Justice Tunic"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7699054,
+    "sellPrice": 60555,
+    "stackCount": 1,
+    "setID": 2107,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 21,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 738,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_DAMAGE_DONE": 12,
+      "SPELL_HEALING_DONE": 35,
+      "STAMINA": 20
+    }
+  },
+  "280935": {
+    "names": {
+      "enUS": "Justice Epaulets"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7699058,
+    "sellPrice": 42229,
+    "stackCount": 1,
+    "setID": 2107,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 11,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 553,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_DAMAGE_DONE": 7,
+      "SPELL_HEALING_DONE": 22,
+      "SPIRIT": 10,
+      "STAMINA": 16
+    }
+  },
+  "280936": {
+    "names": {
+      "enUS": "Justice Headpiece"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7699056,
+    "sellPrice": 42389,
+    "stackCount": 1,
+    "setID": 2107,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 599,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_DAMAGE_DONE": 13,
+      "SPELL_HEALING_DONE": 40,
+      "SPIRIT": 14,
+      "STAMINA": 21
+    }
+  },
+  "280937": {
+    "names": {
+      "enUS": "Justice Greathelm"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7699056,
+    "sellPrice": 42553,
+    "stackCount": 1,
+    "setID": 2108,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "BLOCK_RATING": 10,
+      "DEFENSE_SKILL_RATING": 7,
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 599,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 20,
+      "STAMINA": 27
+    }
+  },
+  "280938": {
+    "names": {
+      "enUS": "Justice Handguards"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7699055,
+    "sellPrice": 28695,
+    "stackCount": 1,
+    "setID": 2108,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 5,
+      "INTELLECT": 14,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 461,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 20,
+      "STAMINA": 19
+    }
+  },
+  "280939": {
+    "names": {
+      "enUS": "Justice Sabatons"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7699051,
+    "sellPrice": 42881,
+    "stackCount": 1,
+    "setID": 2108,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 5,
+      "EXPERTISE_RATING": 8,
+      "INTELLECT": 15,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 507,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 11,
+      "STAMINA": 21
+    }
+  },
+  "280940": {
+    "names": {
+      "enUS": "Justice Legguards"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7699057,
+    "sellPrice": 57498,
+    "stackCount": 1,
+    "setID": 2108,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 7,
+      "HIT_RATING": 13,
+      "INTELLECT": 22,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 646,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 12,
+      "STAMINA": 25
+    }
+  },
+  "280941": {
+    "names": {
+      "enUS": "Justice Chestguard"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7699054,
+    "sellPrice": 57717,
+    "stackCount": 1,
+    "setID": 2108,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "BLOCK_RATING": 10,
+      "DEFENSE_SKILL_RATING": 7,
+      "INTELLECT": 19,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 738,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 15,
+      "STAMINA": 27
+    }
+  },
+  "280942": {
+    "names": {
+      "enUS": "Justice Pauldrons"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7699058,
+    "sellPrice": 43369,
+    "stackCount": 1,
+    "setID": 2108,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "BLOCK_VALUE": 12,
+      "DEFENSE_SKILL_RATING": 5,
+      "INTELLECT": 15,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 553,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 11,
+      "STAMINA": 21
+    }
   },
   "280943": {
     "names": {
@@ -3652,6 +5491,664 @@
       "SPELL_PENETRATION": 5,
       "SPELL_POWER": 23,
       "STAMINA": 21
+    }
+  },
+  "280965": {
+    "names": {
+      "enUS": "Grovekeeper Handguards"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7699545,
+    "sellPrice": 21089,
+    "stackCount": 1,
+    "setID": 2112,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 16,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 123,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_DAMAGE_DONE": 5,
+      "SPELL_HEALING_DONE": 15,
+      "SPIRIT": 8,
+      "STAMINA": 16
+    }
+  },
+  "280967": {
+    "names": {
+      "enUS": "Grovekeeper Boots"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7699542,
+    "sellPrice": 31699,
+    "stackCount": 1,
+    "setID": 2112,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 23,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 136,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_DAMAGE_DONE": 9,
+      "SPELL_HEALING_DONE": 26,
+      "STAMINA": 16
+    }
+  },
+  "280971": {
+    "names": {
+      "enUS": "Grovekeeper Legguards"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7699562,
+    "sellPrice": 43897,
+    "stackCount": 1,
+    "setID": 2112,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 173,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_DAMAGE_DONE": 12,
+      "SPELL_HEALING_DONE": 35,
+      "SPIRIT": 17,
+      "STAMINA": 21
+    }
+  },
+  "280974": {
+    "names": {
+      "enUS": "Grovekeeper Chestguard"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7699563,
+    "sellPrice": 44362,
+    "stackCount": 1,
+    "setID": 2112,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 197,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_DAMAGE_DONE": 12,
+      "SPELL_HEALING_DONE": 35,
+      "SPIRIT": 17,
+      "STAMINA": 21
+    }
+  },
+  "280976": {
+    "names": {
+      "enUS": "Grovekeeper Pauldrons"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7699585,
+    "sellPrice": 30410,
+    "stackCount": 1,
+    "setID": 2112,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 13,
+      "MANA_REGENERATION": 4,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 148,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_DAMAGE_DONE": 9,
+      "SPELL_HEALING_DONE": 26,
+      "SPIRIT": 12,
+      "STAMINA": 16
+    }
+  },
+  "280977": {
+    "names": {
+      "enUS": "Grovekeeper Cover"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7699561,
+    "sellPrice": 30525,
+    "stackCount": 1,
+    "setID": 2112,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 17,
+      "MANA_REGENERATION": 5,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 160,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_DAMAGE_DONE": 11,
+      "SPELL_HEALING_DONE": 33,
+      "SPIRIT": 16,
+      "STAMINA": 20
+    }
+  },
+  "280986": {
+    "names": {
+      "enUS": "Grovekeeper Headdress"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7699561,
+    "sellPrice": 32422,
+    "stackCount": 1,
+    "setID": 2113,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 11,
+      "DODGE_RATING": 12,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 160,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 24,
+      "STRENGTH": 18
+    }
+  },
+  "280987": {
+    "names": {
+      "enUS": "Grovekeeper Spaulders"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7699585,
+    "sellPrice": 32539,
+    "stackCount": 1,
+    "setID": 2113,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 9,
+      "DEFENSE_SKILL_RATING": 8,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 148,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 24,
+      "STRENGTH": 14
+    }
+  },
+  "280988": {
+    "names": {
+      "enUS": "Grovekeeper Armor"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7699563,
+    "sellPrice": 43427,
+    "stackCount": 1,
+    "setID": 2113,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 11,
+      "DEFENSE_SKILL_RATING": 8,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 197,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 27,
+      "STRENGTH": 17
+    }
+  },
+  "280989": {
+    "names": {
+      "enUS": "Grovekeeper Leggings"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7699562,
+    "sellPrice": 43579,
+    "stackCount": 1,
+    "setID": 2113,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 16,
+      "DEFENSE_SKILL_RATING": 8,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 173,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 24,
+      "STRENGTH": 20
+    }
+  },
+  "280990": {
+    "names": {
+      "enUS": "Grovekeeper Treads"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7699542,
+    "sellPrice": 32889,
+    "stackCount": 1,
+    "setID": 2113,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 8,
+      "HIT_RATING": 8,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 136,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 20,
+      "STRENGTH": 16
+    }
+  },
+  "280991": {
+    "names": {
+      "enUS": "Grovekeeper Gauntlets"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7699545,
+    "sellPrice": 22122,
+    "stackCount": 1,
+    "setID": 2113,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 8,
+      "EXPERTISE_RATING": 10,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 123,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 20,
+      "STRENGTH": 16
+    }
+  },
+  "280992": {
+    "names": {
+      "enUS": "Grovekeeper Antlers"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7699561,
+    "sellPrice": 33122,
+    "stackCount": 1,
+    "setID": 2115,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 14,
+      "INTELLECT": 19,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 160,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 20,
+      "STRENGTH": 21
+    }
+  },
+  "280993": {
+    "names": {
+      "enUS": "Grovekeeper Mantle"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7699585,
+    "sellPrice": 33240,
+    "stackCount": 1,
+    "setID": 2115,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 9,
+      "INTELLECT": 13,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 148,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 20,
+      "STRENGTH": 16
+    }
+  },
+  "280994": {
+    "names": {
+      "enUS": "Grovekeeper Leathers"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7699563,
+    "sellPrice": 44358,
+    "stackCount": 1,
+    "setID": 2115,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 20,
+      "INTELLECT": 14,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 197,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 21,
+      "STRENGTH": 19
+    }
+  },
+  "280995": {
+    "names": {
+      "enUS": "Grovekeeper Kilt"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7699562,
+    "sellPrice": 40278,
+    "stackCount": 1,
+    "setID": 2115,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 15,
+      "INTELLECT": 17,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 173,
+      "RESISTANCE3_NAME": 10,
+      "STAMINA": 22,
+      "STRENGTH": 20
+    }
+  },
+  "280996": {
+    "names": {
+      "enUS": "Grovekeeper Sandals"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7699542,
+    "sellPrice": 30404,
+    "stackCount": 1,
+    "setID": 2115,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 20,
+      "INTELLECT": 8,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 136,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 16,
+      "STRENGTH": 12
+    }
+  },
+  "280997": {
+    "names": {
+      "enUS": "Grovekeeper Mitts"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7699545,
+    "sellPrice": 20456,
+    "stackCount": 1,
+    "setID": 2115,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 16,
+      "INTELLECT": 12,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 123,
+      "RESISTANCE3_NAME": 7,
+      "STAMINA": 16,
+      "STRENGTH": 13
+    }
+  },
+  "280998": {
+    "names": {
+      "enUS": "Grovekeeper Cowl"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7699561,
+    "sellPrice": 30639,
+    "stackCount": 1,
+    "setID": 2114,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 10,
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 160,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 18,
+      "SPIRIT": 13,
+      "STAMINA": 23
+    }
+  },
+  "280999": {
+    "names": {
+      "enUS": "Grovekeeper Shoulderpads"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7699585,
+    "sellPrice": 30757,
+    "stackCount": 1,
+    "setID": 2114,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 17,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 148,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_PENETRATION": 5,
+      "SPELL_POWER": 14,
+      "STAMINA": 16
+    }
+  },
+  "281000": {
+    "names": {
+      "enUS": "Grovekeeper Vest"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7699563,
+    "sellPrice": 42174,
+    "stackCount": 1,
+    "setID": 2114,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 12,
+      "INTELLECT": 17,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 197,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 18,
+      "SPIRIT": 16,
+      "STAMINA": 20
+    }
+  },
+  "281001": {
+    "names": {
+      "enUS": "Grovekeeper Trousers"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7699562,
+    "sellPrice": 42331,
+    "stackCount": 1,
+    "setID": 2114,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 173,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 22,
+      "SPIRIT": 14,
+      "STAMINA": 21
+    }
+  },
+  "281002": {
+    "names": {
+      "enUS": "Grovekeeper Stompers"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7699542,
+    "sellPrice": 31951,
+    "stackCount": 1,
+    "setID": 2114,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 10,
+      "INTELLECT": 13,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 136,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 14,
+      "SPIRIT": 12,
+      "STAMINA": 16
+    }
+  },
+  "281003": {
+    "names": {
+      "enUS": "Grovekeeper Grips"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7699545,
+    "sellPrice": 21492,
+    "stackCount": 1,
+    "setID": 2114,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 16,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 123,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 22,
+      "STAMINA": 16
     }
   },
   "281014": {

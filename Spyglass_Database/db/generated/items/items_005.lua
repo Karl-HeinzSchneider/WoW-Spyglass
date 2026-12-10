@@ -3,6 +3,10 @@ local Data = Spyglass.Data
 
 -- { quality, itemLevel, reqLevel, classID, subclassID, slot, bind, icon, stats, sellPrice, stackCount, setID, expansionID, craftingReagent }; see Data.ITEM.
 Data:AddItems({
+    [13481] = { 2, 55, 0, 9, 6, "INVTYPE_NON_EQUIP_IGNORE", 0, 134942, nil, 3750, 1, 0, 0, false },
+    [13482] = { 2, 55, 0, 9, 6, "INVTYPE_NON_EQUIP_IGNORE", 1, 134942, nil, 0, 1, 0, 0, false },
+    [13483] = { 2, 55, 0, 9, 6, "INVTYPE_NON_EQUIP_IGNORE", 1, 134942, nil, 0, 1, 0, 0, false },
+    [13484] = { 2, 55, 0, 9, 6, "INVTYPE_NON_EQUIP_IGNORE", 1, 134942, nil, 3000, 1, 0, 0, false },
     [13485] = { 2, 55, 0, 9, 6, "INVTYPE_NON_EQUIP_IGNORE", 1, 134942, nil, 0, 1, 0, 0, false },
     [13486] = { 2, 55, 0, 9, 6, "INVTYPE_NON_EQUIP_IGNORE", 0, 134942, nil, 3750, 1, 0, 0, false },
     [13487] = { 2, 55, 0, 9, 6, "INVTYPE_NON_EQUIP_IGNORE", 0, 134942, nil, 3750, 1, 0, 0, false },
@@ -2499,8 +2503,4 @@ Data:AddItems({
     [16496] = { 3, 63, 58, 4, 2, "INVTYPE_HAND", 1, 132959, { AGILITY = 12, RESISTANCE0_NAME = 110, STAMINA = 12, STRENGTH = 12 }, 6853, 1, 0, 0, false },
     [16497] = { 3, 63, 58, 4, 2, "INVTYPE_WRIST", 1, 132606, { AGILITY = 7, RESISTANCE0_NAME = 77, STAMINA = 17 }, 6880, 1, 0, 0, false },
     [16498] = { 3, 63, 58, 4, 2, "INVTYPE_FEET", 1, 132539, { AGILITY = 11, RESISTANCE0_NAME = 121, STAMINA = 18 }, 10360, 1, 347, 0, false },
-    [16499] = { 3, 63, 58, 4, 2, "INVTYPE_HAND", 1, 132949, { AGILITY = 10, ATTACK_POWER = 32, RESISTANCE0_NAME = 110, STAMINA = 15 }, 6932, 1, 347, 0, false },
-    [16500] = { 3, 60, 55, 4, 2, "INVTYPE_WAIST", 1, 132495, { AGILITY = 15, RESISTANCE0_NAME = 95, STAMINA = 14, STRENGTH = 9 }, 6011, 1, 0, 0, false },
-    [16501] = { 3, 63, 58, 4, 2, "INVTYPE_SHOULDER", 1, 135038, { AGILITY = 10, INTELLECT = 6, RESISTANCE0_NAME = 132, SPELL_POWER = 8, SPIRIT = 10, STAMINA = 10, STRENGTH = 10 }, 10479, 1, 0, 0, false },
-    [16502] = { 3, 63, 58, 4, 2, "INVTYPE_LEGS", 1, 134586, { AGILITY = 12, ATTACK_POWER = 18, DODGE_RATING = 12, INTELLECT = 9, RESISTANCE0_NAME = 154, SPIRIT = 12, STAMINA = 12, STRENGTH = 12 }, 14025, 1, 0, 0, false },
 })

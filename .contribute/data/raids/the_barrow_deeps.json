@@ -10,19 +10,86 @@
       "id": 3491,
       "name": "Chillhowl",
       "npc": 259867,
-      "loot": []
+      "loot": [
+        {
+          "item": 278555,
+          "name": "Deepscar Knucklebreaker"
+        },
+        {
+          "item": 278657,
+          "name": "Deepwell Armguards"
+        },
+        {
+          "item": 279493,
+          "name": "Chillhowl's Dominion"
+        },
+        {
+          "item": 278611,
+          "name": "Legguards of Bitter Cold"
+        }
+      ]
     },
     {
       "id": 3486,
       "name": "Elder Tangleclaw",
       "npc": 259904,
-      "loot": []
+      "loot": [
+        {
+          "item": 278668,
+          "name": "The Tangleclaw"
+        },
+        {
+          "item": 278669,
+          "name": "Blackmaw Chopper"
+        },
+        {
+          "item": 278958,
+          "name": "Greatbear Legguards"
+        },
+        {
+          "item": 278960,
+          "name": "Crown of the Blackmaw"
+        },
+        {
+          "item": 278962,
+          "name": "Omenfur Pelt"
+        },
+        {
+          "item": 278963,
+          "name": "Totem of Elders"
+        }
+      ]
     },
     {
       "id": 3489,
       "name": "Khalith the Dreadspinner",
       "npc": 259902,
-      "loot": []
+      "loot": [
+        {
+          "item": 278664,
+          "name": "Gallowsbough"
+        },
+        {
+          "item": 278934,
+          "name": "Dreadspun Legwraps"
+        },
+        {
+          "item": 278936,
+          "name": "Mask of the Dreadmother"
+        },
+        {
+          "item": 278938,
+          "name": "Venomclasp Gauntlets"
+        },
+        {
+          "item": 278939,
+          "name": "The Hanging Thread"
+        },
+        {
+          "item": 278942,
+          "name": "Gravesilk Mantle"
+        }
+      ]
     },
     {
       "id": 3483,
@@ -34,7 +101,24 @@
       "id": 3484,
       "name": "Amethrax",
       "npc": 259907,
-      "loot": []
+      "loot": [
+        {
+          "item": 278918,
+          "name": "Gemcutter's Grips"
+        },
+        {
+          "item": 278914,
+          "name": "Crystalheart Skullcap"
+        },
+        {
+          "item": 278920,
+          "name": "Talusguard Legplates"
+        },
+        {
+          "item": 278921,
+          "name": "Ring of Violet Diamonds"
+        }
+      ]
     },
     {
       "id": 3487,
@@ -55,5 +139,10 @@
       "loot": []
     }
   ],
-  "trash": []
+  "trash": [
+    {
+      "item": 278992,
+      "name": "Barrow Bastion"
+    }
+  ]
 }
