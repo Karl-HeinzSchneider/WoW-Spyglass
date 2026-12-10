@@ -1,36 +1,22 @@
 # Spyglass
 
-Modern loot and collection browser for World of Warcraft Forever.
+Loot and collection browser for World of Warcraft Forever.
 
-[![Main window](screenshots/v1/main%20window.png)](screenshots/v1/main%20window.png)
+![Spyglass main window](screenshots/v1/main%20window.png)
 
 ## Features
 
-<!-- TODO -->
+- Browse dungeon and raid loot, quest chains, crafting recipes, and collections.
+- Filter gear by class. The `Spyglass_Database` companion adds a searchable item database.
+- Save browser tabs between sessions and import or export custom item lists, including Favorites.
+
+See screenshots of [dungeon loot](screenshots/v1/dungeon_all%20bosses.png), [quest rewards](screenshots/v1/quests_followup2.png), [crafting](screenshots/v1/crafting.png), and [item filters](screenshots/v1/ItemDB_filter.png).
 
 ## Installation
 
-Download from [curseforge](https://www.curseforge.com/wow/addons/spyglass-loot/), [wago.io](https://addons.wago.io/addons/spyglass) or directly from the GitHub releases, and put it into `..\World of Warcraft\_classic_beta_\Interface\AddOns`
+Download from [CurseForge](https://www.curseforge.com/wow/addons/spyglass-loot/), [Wago](https://addons.wago.io/addons/spyglass), or [GitHub Releases](https://github.com/Karl-HeinzSchneider/WoW-Spyglass/releases). Extract the addon folders into `World of Warcraft/_classic_beta_/Interface/AddOns`, then type `/sg` in-game.
 
-## Screenshots
-
-| Dungeon                                                                                        | All bosses                                                                                                    |
-| ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| [![Dungeon](screenshots/v1/dungeon.png)](screenshots/v1/dungeon.png)                           | [![All bosses](screenshots/v1/dungeon_all%20bosses.png)](screenshots/v1/dungeon_all%20bosses.png)             |
-| **Dungeon quests**                                                                             |                                                                                                               |
-| [![Dungeon quests](screenshots/v1/dungeon_uc.png)](screenshots/v1/dungeon_uc.png)              |                                                                                                               |
-| **Quests**                                                                                     | **Crafting**                                                                                                  |
-| [![Quests](screenshots/v1/Quest.png)](screenshots/v1/Quest.png)                                | [![Crafting](screenshots/v1/crafting.png)](screenshots/v1/crafting.png)                                       |
-| **Quest follow-ups**                                                                           | **Quest rewards**                                                                                             |
-| [![Quest follow-ups](screenshots/v1/quests_followup.png)](screenshots/v1/quests_followup.png)  | [![Quest rewards](screenshots/v1/quests_followup2.png)](screenshots/v1/quests_followup2.png)                  |
-| **Item database filters**                                                                      | **Filtered item list**                                                                                        |
-| [![Item database filters](screenshots/v1/ItemDB_filter.png)](screenshots/v1/ItemDB_filter.png) | [![Filtered item list](screenshots/v1/itemDB_filtered%20list.png)](screenshots/v1/itemDB_filtered%20list.png) |
-| **Favorites**                                                                                  | **Favorites export**                                                                                          |
-| [![Favorites](screenshots/v1/favorite4s.png)](screenshots/v1/favorite4s.png)                   | [![Favorites export](screenshots/v1/favorites_export.png)](screenshots/v1/favorites_export.png)               |
-
-## Contributing
-
-See [docs/contributing.md](docs/contributing.md).
+See the [contributor guide](docs/contributing.md) for development and data submissions.
 
 ## License
 
