@@ -57436,6 +57436,31 @@
       "STAMINA": 10
     }
   },
+  "278393": {
+    "names": {
+      "enUS": "Primeval Beast Girdle"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_WAIST",
+    "bind": 1,
+    "icon": 132501,
+    "sellPrice": 30221,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 7,
+      "HOLY_DAMAGE_DONE": 34,
+      "INTELLECT": 10,
+      "RESISTANCE0_NAME": 415,
+      "STAMINA": 17
+    }
+  },
   "278394": {
     "names": {
       "enUS": "Drake Root Pauldrons"
@@ -57604,6 +57629,31 @@
       "RESISTANCE0_NAME": 173,
       "SPELL_DAMAGE_DONE": 21,
       "SPELL_HEALING_DONE": 62
+    }
+  },
+  "278409": {
+    "names": {
+      "enUS": "Ashleaf Treads"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 132541,
+    "sellPrice": 31807,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 7,
+      "HIT_RATING": 11,
+      "RESISTANCE0_NAME": 136,
+      "STAMINA": 25,
+      "STRENGTH": 15
     }
   },
   "278410": {
@@ -58328,6 +58378,31 @@
       "STAMINA": 15
     }
   },
+  "278443": {
+    "names": {
+      "enUS": "Leggings of Ancient Council"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 134658,
+    "sellPrice": 49624,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 21,
+      "INTELLECT": 14,
+      "RESISTANCE0_NAME": 364,
+      "SPELL_POWER": 23,
+      "STAMINA": 24
+    }
+  },
   "278444": {
     "names": {
       "enUS": "Boots of Emerald Lightning"
@@ -58376,6 +58451,31 @@
       "RESISTANCE0_NAME": 323,
       "STAMINA": 18,
       "STRENGTH": 9
+    }
+  },
+  "278447": {
+    "names": {
+      "enUS": "Sacred Glade Talwar"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 7,
+    "slot": "INVTYPE_WEAPON",
+    "bind": 1,
+    "icon": 135347,
+    "sellPrice": 86195,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 9,
+      "DAMAGE_PER_SECOND": 47.05,
+      "STAMINA": 5,
+      "STRENGTH": 8,
+      "SWORDS": 1
     }
   },
   "278448": {
@@ -58560,6 +58660,30 @@
       "STAMINA": 21
     }
   },
+  "278456": {
+    "names": {
+      "enUS": "Rootbinder's Boots"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 132561,
+    "sellPrice": 30276,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 10,
+      "RESISTANCE0_NAME": 136,
+      "SPIRIT": 10,
+      "STAMINA": 20
+    }
+  },
   "278458": {
     "names": {
       "enUS": "Bracers of Natural Order"
@@ -58584,6 +58708,24 @@
       "STAMINA": 12,
       "STRENGTH": 15
     }
+  },
+  "278460": {
+    "names": {
+      "enUS": "Idol of the Wild Court"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 8,
+    "slot": "INVTYPE_RELIC",
+    "bind": 1,
+    "icon": 134914,
+    "sellPrice": 25203,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
   },
   "278461": {
     "names": {
@@ -58825,6 +58967,31 @@
       "RESISTANCE3_NAME": 20
     }
   },
+  "278477": {
+    "names": {
+      "enUS": "Sorlandris, Branch of a Thousand Shapes"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 10,
+    "slot": "INVTYPE_2HWEAPON",
+    "bind": 1,
+    "icon": 7957678,
+    "sellPrice": 103829,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 24,
+      "DAMAGE_PER_SECOND": 61.3,
+      "INTELLECT": 15,
+      "STAMINA": 18,
+      "STRENGTH": 15
+    }
+  },
   "278480": {
     "names": {
       "enUS": "Foreststalker Treads"
@@ -58847,6 +59014,31 @@
       "CRIT_RATING": 14,
       "RESISTANCE0_NAME": 136,
       "STAMINA": 20
+    }
+  },
+  "278481": {
+    "names": {
+      "enUS": "Final Bloom Spaulders"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 133827,
+    "sellPrice": 38106,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "MANA_REGENERATION": 4,
+      "RESISTANCE0_NAME": 312,
+      "SPELL_DAMAGE_DONE": 18,
+      "SPELL_HEALING_DONE": 53,
+      "STAMINA": 19
     }
   },
   "278486": {
@@ -58991,6 +59183,31 @@
     "stats": {
       "ATTACK_POWER_VS_UNDEAD": 42,
       "SPELL_DAMAGE_VS_UNDEAD": 23
+    }
+  },
+  "278505": {
+    "names": {
+      "enUS": "Shackles of Lost Sisters"
+    },
+    "quality": 4,
+    "itemLevel": 75,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_WRIST",
+    "bind": 1,
+    "icon": 132610,
+    "sellPrice": 27868,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "RESISTANCE0_NAME": 50,
+      "SPELL_DAMAGE_DONE": 14,
+      "SPELL_HEALING_DONE": 42,
+      "SPIRIT": 13,
+      "STAMINA": 15
     }
   },
   "278506": {
@@ -59260,6 +59477,32 @@
       "SPELL_POWER": 26,
       "SPIRIT": 10,
       "STAMINA": 17
+    }
+  },
+  "278522": {
+    "names": {
+      "enUS": "Footpads of the Sisterhood"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 132542,
+    "sellPrice": 31807,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 11,
+      "RESISTANCE0_NAME": 136,
+      "SPELL_DAMAGE_DONE": 11,
+      "SPELL_HEALING_DONE": 33,
+      "SPIRIT": 21,
+      "STAMINA": 15
     }
   },
   "278524": {
@@ -63695,6 +63938,55 @@
       "RESISTANCE0_NAME": 738,
       "STAMINA": 27,
       "STRENGTH": 24
+    }
+  },
+  "279487": {
+    "names": {
+      "enUS": "Shoulders of the First Priestess"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 135033,
+    "sellPrice": 26135,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "RESISTANCE0_NAME": 75,
+      "SPELL_DAMAGE_DONE": 12,
+      "SPELL_HEALING_DONE": 35,
+      "SPIRIT": 24,
+      "STAMINA": 16
+    }
+  },
+  "279488": {
+    "names": {
+      "enUS": "Nightsaber Leggings"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 134602,
+    "sellPrice": 43715,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 27,
+      "HIT_RATING": 10,
+      "RESISTANCE0_NAME": 173,
+      "STAMINA": 28
     }
   },
   "279489": {

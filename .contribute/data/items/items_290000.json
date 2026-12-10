@@ -39,6 +39,29 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "291869": {
+    "names": {
+      "enUS": "Wild God's Blessing"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_TRINKET",
+    "bind": 1,
+    "icon": 666950,
+    "sellPrice": 33160,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "NATURE_RESISTANCE": 20,
+      "RESISTANCE3_NAME": 20,
+      "SPELL_DAMAGE_VS_BEAST": 47
+    }
+  },
   "291874": {
     "names": {
       "enUS": "Ruined Herb Seeds"
