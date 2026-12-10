@@ -150,7 +150,7 @@ the window.
   (`SidePanelTabButtonMixin`, `PortraitFrameMixin`, `PagingControlsMixin`, …) and Classic-only API
   namespaces the annotations lack (`C_SkillInfo`), limited to the methods we use, because the
   full ones are only in Ketho's opt-in FrameXML annotations. Extend a stub (verified against
-  `BlizzardInterfaceCode`) when using a new method.
+  the `../_data/wow_forever/` client export) when using a new method.
 
 ### Other
 

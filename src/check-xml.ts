@@ -4,15 +4,13 @@ import { spawnSync } from "node:child_process";
 import { requireAddons } from "./addons.js";
 import { ROOT } from "./config.js";
 
+// Linked worktrees share the client export next to the original checkout.
 const commonDir = spawnSync("git", ["rev-parse", "--path-format=absolute", "--git-common-dir"], {
   cwd: ROOT,
   encoding: "utf-8",
 });
 const checkout = commonDir.status === 0 ? dirname(commonDir.stdout.trim()) : ROOT;
-const schema = resolve(
-  checkout,
-  "../InterfaceExport/_files/wow_forever/Interface/AddOns/Blizzard_SharedXML/UI.xsd",
-);
+const schema = resolve(checkout, "../_data/wow_forever/Interface/AddOns/Blizzard_SharedXML/UI.xsd");
 if (!existsSync(schema)) {
   console.log(`XML validation skipped: Forever interface export schema not found at ${schema}`);
   process.exit(0);
@@ -28,7 +26,7 @@ const script = [
   "for path in files:",
   "    doc = etree.parse(str(path))",
   "    if not schema.validate(doc): failed.append(f'{path}: {schema.error_log.last_error}')",
-  "print(f'XML schema OK ({len(files)} files)' if not failed else '\\n'.join(failed))",
+  "print(f'XML schema OK ({len(files)} files) with {sys.argv[1]}' if not failed else '\\n'.join(failed))",
   "raise SystemExit(1 if failed else 0)",
 ].join("\n");
 

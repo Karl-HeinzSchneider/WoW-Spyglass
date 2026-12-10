@@ -4,7 +4,7 @@
 -- definitions live in the ketho.wow-api FrameXML annotations, which are opt-in
 -- (`wowAPI.luals.frameXML`) and heavy; these minimal declarations keep diagnostics clean without
 -- them. LuaLS merges same-named classes, so nothing breaks when they are enabled.
--- Signatures verified against BlizzardInterfaceCode (Blizzard_SharedXML, Blizzard_PagedContent).
+-- Signatures verified against the WoW Forever client export (Blizzard_SharedXML, Blizzard_PagedContent).
 -- Extend a class here when using a new method of it.
 
 ---@class BaseLayoutMixin
