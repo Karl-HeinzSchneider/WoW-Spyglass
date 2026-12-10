@@ -56053,6 +56053,31 @@
       "STAMINA": 21
     }
   },
+  "278254": {
+    "names": {
+      "enUS": "Footwraps of the Fallen Watch"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 132576,
+    "sellPrice": 25200,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "RESISTANCE0_NAME": 69,
+      "SPELL_DAMAGE_VS_UNDEAD": 19,
+      "SPELL_POWER": 19,
+      "SPIRIT": 14,
+      "STAMINA": 20
+    }
+  },
   "278255": {
     "names": {
       "enUS": "Echoesworn Brigandine"
@@ -56895,6 +56920,32 @@
       "STRENGTH": 18
     }
   },
+  "278317": {
+    "names": {
+      "enUS": "Shroud of Vitality"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_CLOAK",
+    "bind": 1,
+    "icon": 7699544,
+    "sellPrice": 26142,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 7,
+      "RESISTANCE0_NAME": 50,
+      "SPELL_DAMAGE_DONE": 12,
+      "SPELL_HEALING_DONE": 35,
+      "SPIRIT": 14,
+      "STAMINA": 8
+    }
+  },
   "278319": {
     "names": {
       "enUS": "Leggings of the White Summit"
@@ -56919,6 +56970,32 @@
       "RESISTANCE4_NAME": 17,
       "STAMINA": 27,
       "STRENGTH": 22
+    }
+  },
+  "278321": {
+    "names": {
+      "enUS": "Snowdrift Bindings"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_WRIST",
+    "bind": 1,
+    "icon": 132617,
+    "sellPrice": 26516,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 7,
+      "INTELLECT": 12,
+      "RESISTANCE0_NAME": 182,
+      "SPELL_DAMAGE_DONE": 6,
+      "SPELL_HEALING_DONE": 18,
+      "STAMINA": 18
     }
   },
   "278323": {
