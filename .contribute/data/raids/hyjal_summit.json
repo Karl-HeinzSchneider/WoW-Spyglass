@@ -68,6 +68,26 @@
         {
           "item": 278496,
           "name": "Starbreaker Gauntlets"
+        },
+        {
+          "item": 18202,
+          "name": "Eskhandar's Left Claw"
+        },
+        {
+          "item": 278213,
+          "name": "Stormroot Bindings"
+        },
+        {
+          "item": 278214,
+          "name": "Rootbreaker Boots"
+        },
+        {
+          "item": 278215,
+          "name": "Drape of the Black Thorn"
+        },
+        {
+          "item": 278513,
+          "name": "Belt of Fallen Kingdoms"
         }
       ]
     },
@@ -141,6 +161,10 @@
         {
           "item": 279486,
           "name": "Dynastic Breastplate"
+        },
+        {
+          "item": 278217,
+          "name": "Wyr'raendor, the Rotcleaver"
         }
       ]
     },
@@ -185,6 +209,34 @@
         {
           "item": 278268,
           "name": "Girdle of Living Granite"
+        },
+        {
+          "item": 278218,
+          "name": "Rumination"
+        },
+        {
+          "item": 278254,
+          "name": "Footwraps of the Fallen Watch"
+        },
+        {
+          "item": 278255,
+          "name": "Echoesworn Brigandine"
+        },
+        {
+          "item": 278256,
+          "name": "Belt of Endless Marches"
+        },
+        {
+          "item": 278257,
+          "name": "Spiritbound Wristguards"
+        },
+        {
+          "item": 278258,
+          "name": "Greathelm of the Colossus"
+        },
+        {
+          "item": 279489,
+          "name": "Starcaller Cord"
         }
       ]
     },
@@ -226,6 +278,34 @@
         {
           "item": 278546,
           "name": "Shockseed Amulet"
+        },
+        {
+          "item": 18203,
+          "name": "Eskhandar's Right Claw"
+        },
+        {
+          "item": 278272,
+          "name": "Belt of Restorative Gales"
+        },
+        {
+          "item": 278273,
+          "name": "Roostkeeper's Visage"
+        },
+        {
+          "item": 278274,
+          "name": "Summitrider Footpads"
+        },
+        {
+          "item": 278294,
+          "name": "Dusksong Dungarees"
+        },
+        {
+          "item": 278295,
+          "name": "Girdle of Soothing Winds"
+        },
+        {
+          "item": 278296,
+          "name": "Aerieguard Breastplate"
         }
       ]
     },
@@ -295,6 +375,18 @@
         {
           "item": 278426,
           "name": "Gloomrunner's Ring"
+        },
+        {
+          "item": 278503,
+          "name": "Boots of Hidden Tracks"
+        },
+        {
+          "item": 278508,
+          "name": "Last Seer's Handwraps"
+        },
+        {
+          "item": 278510,
+          "name": "Thunderwake Handguards"
         }
       ]
     },
@@ -409,6 +501,10 @@
         {
           "item": 278229,
           "name": "Soulrip Staff"
+        },
+        {
+          "item": 278453,
+          "name": "Whisperchain Amulet"
         }
       ]
     },
@@ -523,6 +619,14 @@
         {
           "item": 278319,
           "name": "Leggings of the White Summit"
+        },
+        {
+          "item": 278320,
+          "name": "Waistband of Ala'ro"
+        },
+        {
+          "item": 278542,
+          "name": "Dreamsap Wristguards"
         }
       ]
     },
@@ -560,6 +664,10 @@
         {
           "item": 278412,
           "name": "Cloak of the Unerring"
+        },
+        {
+          "item": 278389,
+          "name": "Wildweave Pants"
         }
       ]
     },
@@ -612,6 +720,10 @@
         {
           "item": 278475,
           "name": "Gorget of Remorse"
+        },
+        {
+          "item": 278464,
+          "name": "Gloves of Bitter Service"
         }
       ]
     },
@@ -633,6 +745,10 @@
         {
           "item": 279026,
           "name": "Corrupted Chestguard of the Harbinger"
+        },
+        {
+          "item": 280213,
+          "name": "Darkened Apotheosis Signet"
         }
       ]
     }

@@ -23,5 +23,4 @@ Data:AddBossLoot(1084, { -- Onyxia
     { 18813 }, -- Ring of Binding
     { 228162 }, -- Deceit
     { 228165 }, -- Dragonslayer's Javelin
-    { 228759 }, -- #228759
 })
