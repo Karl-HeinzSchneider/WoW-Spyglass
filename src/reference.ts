@@ -1,4 +1,5 @@
 import { type Config, FALLBACK_LOCALE } from "./config.js";
+import type { CuratedFile } from "./curated.js";
 import { type ScannedItem, loadScannedItems } from "./items.js";
 import { type Recipe, type SkillLine, type TradeSkillCategory, linkRecipeItems, loadRecipes } from "./recipes.js";
 import { fetchTable, int } from "./wago.js";
@@ -87,7 +88,7 @@ const ENCOUNTER_DIFFICULTIES = [0, 1, 201];
 
 export async function loadReference(
   config: Config,
-  { includeTranslations = true }: { includeTranslations?: boolean } = {},
+  { curated, includeTranslations = true }: { curated: CuratedFile[]; includeTranslations?: boolean },
 ): Promise<Reference> {
   const { build } = config;
   const locales = includeTranslations ? config.locales : [FALLBACK_LOCALE];
@@ -124,6 +125,18 @@ export async function loadReference(
     encounters.set(id, { id, mapID, order: int(row.OrderIndex) });
   }
 
+  // Completion achievements can supply encounter IDs for raids whose DungeonEncounter rows are absent.
+  const raidMaps = new Set(maps.filter((row) => row.InstanceType === "2").map((row) => int(row.ID)));
+  const achievementNames = new Map<number, string>();
+  for (const { folder, data } of curated) {
+    if (folder !== "raid" || !data.achievement || !raidMaps.has(data.map) || difficulties.has(data.map)) continue;
+    for (const [order, boss] of (data.encounters ?? []).entries()) {
+      if (!Number.isInteger(boss.id) || boss.id <= 0 || !boss.name || encounters.has(boss.id)) continue;
+      encounters.set(boss.id, { id: boss.id, mapID: data.map, order });
+      achievementNames.set(boss.id, boss.name);
+    }
+  }
+
   const excluded = new Set(config.excludeMaps);
   const instances = new Map<number, Instance>();
   for (const row of maps) {
@@ -154,6 +167,9 @@ export async function loadReference(
     for (const row of lEnc) {
       const id = int(row.ID);
       if (encounters.has(id) && row.Name_lang) table.encounters.set(id, row.Name_lang);
+    }
+    if (locale === FALLBACK_LOCALE) {
+      for (const [id, name] of achievementNames) table.encounters.set(id, name);
     }
     names.set(locale, table);
   }

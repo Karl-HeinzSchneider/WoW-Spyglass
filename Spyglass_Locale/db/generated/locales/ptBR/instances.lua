@@ -43,10 +43,12 @@ Data:AddNames("ptBR", "instances", {
     [2959] = "Dalaran",
     [2970] = "A Cidade Afogada",
     [2974] = "Gruta Bocanera",
+    [2981] = "Pico Hyjal",
     [2994] = "Prisão de Alcaz",
     [2998] = "Sítio de Escavação: Pantanal",
     [2999] = "Ruínas de Lordaeron",
     [3001] = "O Terraço do Moldador",
     [3039] = "Fortaleza de Krol'Dok",
+    [3052] = "Profundezas Tumulares",
     [3065] = "Salão dos Thanes",
 })

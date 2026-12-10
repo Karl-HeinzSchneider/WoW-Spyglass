@@ -917,6 +917,30 @@ Data:AddBoss(-250034, { instanceID = 2974, level = 55, rare = true }) -- Tunnelw
 Data:AddBoss(-269151, { instanceID = 2974, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\sabella_no_eyes.blp", displayID = 6829, rare = true }) -- Sabella No-Eyes
 Data:AddBoss(-247412, { instanceID = 2974, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\mopes.blp", displayID = 130499, rare = true }) -- Mopes
 
+-- Hyjal Summit
+Data:AddInstance(2981, {
+    type = "raid",
+    expansionID = 0,
+    minLevel = 60,
+    icon = "Interface\\Icons\\Achievement_Dungeon_ClassicRaider",
+    background = 7963778,
+    backgroundCoords = { 0, 1, 0.158, 0.842 },
+    bosses = { -249790, -250076, 3339, 3340, -250070, 3345, -250077, -249787, 3342, -250074, 3347, 3348, -250079 },
+})
+Data:AddBoss(-249790, { instanceID = 2981 }) -- Bandalar
+Data:AddBoss(-250076, { instanceID = 2981 }) -- Ancient of Decay
+Data:AddBoss(3339, { instanceID = 2981, order = 2 }) -- Time-Lost Battalion
+Data:AddBoss(3340, { instanceID = 2981, order = 3 }) -- Sylvestris Dusksong
+Data:AddBoss(-250070, { instanceID = 2981 }) -- Old Gloomlurker
+Data:AddBoss(3345, { instanceID = 2981, order = 5 }) -- Gharalis the Abyssal
+Data:AddBoss(-250077, { instanceID = 2981 }) -- Kathris the Haunted
+Data:AddBoss(-249787, { instanceID = 2981 }) -- Anara Chillwind
+Data:AddBoss(3342, { instanceID = 2981, order = 8 }) -- Elder Minderel
+Data:AddBoss(-250074, { instanceID = 2981 }) -- Tracker Stillwind
+Data:AddBoss(3347, { instanceID = 2981, order = 10 }) -- Council of Thorns
+Data:AddBoss(3348, { instanceID = 2981, order = 11 }) -- Nythus the Dreambound
+Data:AddBoss(-250079, { instanceID = 2981 }) -- The Wild King
+
 -- Alcaz Prison
 Data:AddInstance(2994, {
     type = "dungeon",
@@ -1021,6 +1045,25 @@ Data:AddBoss(3452, { instanceID = 3039, order = 1500, portrait = "Interface\\Add
 Data:AddBoss(3453, { instanceID = 3039, order = 4000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\handler_ashka.blp", displayID = 141443, level = 43 }) -- Handler Ashka
 Data:AddBoss(-264773, { instanceID = 3039, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\bossman_toof.blp", displayID = 14424, level = 42 }) -- Bossman Toof
 Data:AddBoss(-262716, { instanceID = 3039, level = 41 }) -- Kroog
+
+-- The Barrow Deeps
+Data:AddInstance(3052, {
+    type = "raid",
+    expansionID = 0,
+    minLevel = 60,
+    icon = "Interface\\Icons\\Achievement_Dungeon_ClassicRaider",
+    background = 7963774,
+    backgroundCoords = { 0, 1, 0.158, 0.842 },
+    bosses = { 3491, 3486, 3489, 3483, 3484, 3487, 3485, 3490 },
+})
+Data:AddBoss(3491, { instanceID = 3052, order = 0 }) -- Chillhowl
+Data:AddBoss(3486, { instanceID = 3052, order = 1 }) -- Elder Tangleclaw
+Data:AddBoss(3489, { instanceID = 3052, order = 2 }) -- Khalith the Dreadspinner
+Data:AddBoss(3483, { instanceID = 3052, order = 3 }) -- Well of Sorrow
+Data:AddBoss(3484, { instanceID = 3052, order = 4 }) -- Amethrax
+Data:AddBoss(3487, { instanceID = 3052, order = 5 }) -- Del'lynar Songwood
+Data:AddBoss(3485, { instanceID = 3052, order = 6 }) -- Ravus and Darlissa
+Data:AddBoss(3490, { instanceID = 3052, order = 7 }) -- Sonya Darkhallow
 
 -- The Hall of Thanes
 Data:AddInstance(3065, {

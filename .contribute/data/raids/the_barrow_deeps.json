@@ -1,0 +1,59 @@
+{
+  "map": 3052,
+  "name": "The Barrow Deeps",
+  "achievement": 62035,
+  "minLevel": 60,
+  "background": 7963774,
+  "backgroundCoords": [0, 1, 0.158, 0.842],
+  "encounters": [
+    {
+      "id": 3491,
+      "name": "Chillhowl",
+      "npc": 259867,
+      "loot": []
+    },
+    {
+      "id": 3486,
+      "name": "Elder Tangleclaw",
+      "npc": 259904,
+      "loot": []
+    },
+    {
+      "id": 3489,
+      "name": "Khalith the Dreadspinner",
+      "npc": 259902,
+      "loot": []
+    },
+    {
+      "id": 3483,
+      "name": "Well of Sorrow",
+      "npc": 259866,
+      "loot": []
+    },
+    {
+      "id": 3484,
+      "name": "Amethrax",
+      "npc": 259907,
+      "loot": []
+    },
+    {
+      "id": 3487,
+      "name": "Del'lynar Songwood",
+      "npc": 259911,
+      "loot": []
+    },
+    {
+      "id": 3485,
+      "name": "Ravus and Darlissa",
+      "npc": 259905,
+      "loot": []
+    },
+    {
+      "id": 3490,
+      "name": "Sonya Darkhallow",
+      "npc": 259912,
+      "loot": []
+    }
+  ],
+  "trash": []
+}

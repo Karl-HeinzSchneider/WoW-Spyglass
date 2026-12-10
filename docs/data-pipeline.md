@@ -29,6 +29,12 @@ the other ids are unknown to the tooling. Curated encounter ids absent from the 
 are reported as `INFO` because they may belong to another WoW version; they do not block validation
 or generation.
 
+For a raid with a `Map` row and no `DungeonEncounter` rows, the curated raid file can record
+its completion achievement ID in `achievement`. The loader uses the positive IDs and English
+names from that roster for generation, validation and loot import. NPC-only criteria use the
+existing negative NPC ID convention. Reconcile those entries with the live encounter IDs when
+the client ships the raid's encounter rows.
+
 wago.tools tables are downloaded as CSV and cached in `.cache/<build>/` (`src/wago.ts`).
 If a required download returns HTTP 5xx, the CLI prints an informational message that
 wago.tools may be undergoing maintenance and asks you to try again later, without a stack

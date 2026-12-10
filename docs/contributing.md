@@ -352,8 +352,10 @@ Deeps and Shadowfang Keep) is referenced by each dungeon but defined once under
 The Dungeons and Raids modules list their instances explicitly, one
 `SG.InstanceFolder(<id>)` line each in `Spyglass/modules/dungeons/dungeons.lua` and
 `Spyglass/modules/raids/raids.lua`, commented out until the instance has curated loot.
-Uncomment (or add) the line when you add the first drops; a split dungeon's parts are listed by
-their own `id`.
+Uncomment (or add) the line when you add the first drops or publish a complete raid roster.
+A split dungeon's parts are listed by their own `id`. The Barrow Deeps and Hyjal Summit use
+their completion achievements (62035 and 62034) for the initial boss rosters. Their loot rows
+can be filled as drops are verified.
 
 ## Item lists: `crafting/`, `pvp/`, `collections/`, `reputation/`
 

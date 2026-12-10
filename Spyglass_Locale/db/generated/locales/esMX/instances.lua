@@ -43,10 +43,12 @@ Data:AddNames("esMX", "instances", {
     [2959] = "Ciudad de Dalaran",
     [2970] = "La Ciudad Anegada",
     [2974] = "Bastión Faucenegra",
+    [2981] = "La Cima Hyjal",
     [2994] = "Prisión de Alcaz",
     [2998] = "Sitio de Excavación: Los Humedales",
     [2999] = "Ruinas de Lordaeron",
     [3001] = "El Bancal del Creador",
     [3039] = "Bastión de Krol'dok",
+    [3052] = "Las Cavernas del Túmulo",
     [3065] = "El Salón de Señores Feudales",
 })
