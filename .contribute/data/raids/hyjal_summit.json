@@ -9,6 +9,8 @@
     {
       "id": -249790,
       "name": "Bandalar",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\bandalar.blp",
+      "displayID": 136071,
       "npc": 249790,
       "loot": [
         {
@@ -72,6 +74,8 @@
     {
       "id": -250076,
       "name": "Ancient of Decay",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\ancient_of_decay.blp",
+      "displayID": 137771,
       "npc": 250076,
       "loot": [
         {
@@ -143,6 +147,8 @@
     {
       "id": 3339,
       "name": "Time-Lost Battalion",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\time_lost_battalion.blp",
+      "displayID": 136165,
       "loot": [
         {
           "item": 278264,
@@ -185,6 +191,8 @@
     {
       "id": 3340,
       "name": "Sylvestris Dusksong",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\sylvestris_dusksong.blp",
+      "displayID": 140306,
       "npc": 257638,
       "loot": [
         {
@@ -224,6 +232,8 @@
     {
       "id": -250070,
       "name": "Old Gloomlurker",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\old_gloomlurker.blp",
+      "displayID": 140148,
       "npc": 250070,
       "loot": [
         {
@@ -291,6 +301,8 @@
     {
       "id": 3345,
       "name": "Gharalis the Abyssal",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\gharalis_the_abyssal.blp",
+      "displayID": 138177,
       "npc": 250075,
       "loot": [
         {
@@ -366,6 +378,8 @@
     {
       "id": -250077,
       "name": "Kathris the Haunted",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\kathris_the_haunted.blp",
+      "displayID": 136184,
       "npc": 250077,
       "loot": [
         {
@@ -401,6 +415,8 @@
     {
       "id": -249787,
       "name": "Anara Chillwind",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\anara_chillwind.blp",
+      "displayID": 136065,
       "npc": 249787,
       "loot": [
         {
@@ -472,6 +488,8 @@
     {
       "id": 3342,
       "name": "Elder Minderel",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\elder_minderel.blp",
+      "displayID": 138023,
       "npc": 253861,
       "loot": [
         {
@@ -511,6 +529,8 @@
     {
       "id": -250074,
       "name": "Tracker Stillwind",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\tracker_stillwind.blp",
+      "displayID": 136167,
       "npc": 250074,
       "loot": [
         {
@@ -557,6 +577,8 @@
     {
       "id": 3348,
       "name": "Nythus the Dreambound",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\nythus_the_dreambound.blp",
+      "displayID": 137726,
       "npc": 250078,
       "loot": [
         {
@@ -596,6 +618,8 @@
     {
       "id": -250079,
       "name": "The Wild King",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\the_wild_king.blp",
+      "displayID": 139553,
       "npc": 250079,
       "loot": [
         {

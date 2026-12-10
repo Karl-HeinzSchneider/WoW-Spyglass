@@ -9,6 +9,8 @@
     {
       "id": 3491,
       "name": "Chillhowl",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\chillhowl.blp",
+      "displayID": 141938,
       "npc": 259867,
       "loot": [
         {
@@ -40,6 +42,7 @@
     {
       "id": 3486,
       "name": "Elder Tangleclaw",
+      "displayID": 145087,
       "npc": 259904,
       "loot": [
         {
@@ -83,6 +86,8 @@
     {
       "id": 3489,
       "name": "Khalith the Dreadspinner",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\khalith_the_dreadspinner.blp",
+      "displayID": 144154,
       "npc": 259902,
       "loot": [
         {
@@ -118,6 +123,8 @@
     {
       "id": 3483,
       "name": "Well of Sorrow",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\well_of_sorrow.blp",
+      "displayID": 147133,
       "npc": 259866,
       "loot": [
         {
@@ -149,6 +156,8 @@
     {
       "id": 3484,
       "name": "Amethrax",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\amethrax.blp",
+      "displayID": 144670,
       "npc": 259907,
       "loot": [
         {
@@ -180,18 +189,24 @@
     {
       "id": 3487,
       "name": "Del'lynar Songwood",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\dellynar_songwood.blp",
+      "displayID": 142070,
       "npc": 259911,
       "loot": []
     },
     {
       "id": 3485,
       "name": "Ravus and Darlissa",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\ravus_and_darlissa.blp",
+      "displayID": 105317,
       "npc": 259905,
       "loot": []
     },
     {
       "id": 3490,
       "name": "Sonya Darkhallow",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\sonya_darkhallow.blp",
+      "displayID": 142071,
       "npc": 259912,
       "loot": []
     }
