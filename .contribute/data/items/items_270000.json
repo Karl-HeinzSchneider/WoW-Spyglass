@@ -56416,6 +56416,31 @@
       "SPIRIT": 9
     }
   },
+  "278274": {
+    "names": {
+      "enUS": "Summitrider Footpads"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 132564,
+    "sellPrice": 31578,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 18,
+      "INTELLECT": 14,
+      "RESISTANCE0_NAME": 136,
+      "SPIRIT": 10,
+      "STAMINA": 22
+    }
+  },
   "278275": {
     "names": {
       "enUS": "Cuirass of the Broken Oath"
@@ -56467,6 +56492,24 @@
       "STRENGTH": 22
     }
   },
+  "278278": {
+    "names": {
+      "enUS": "Libram of the Wild Sky"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 7,
+    "slot": "INVTYPE_RELIC",
+    "bind": 1,
+    "icon": 133734,
+    "sellPrice": 25569,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "278280": {
     "names": {
       "enUS": "Tempestwing Circlet"
@@ -56516,6 +56559,32 @@
       "RESISTANCE5_NAME": 17,
       "SHADOW_RESISTANCE": 17,
       "STAMINA": 20
+    }
+  },
+  "278295": {
+    "names": {
+      "enUS": "Girdle of Soothing Winds"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_WAIST",
+    "bind": 1,
+    "icon": 132506,
+    "sellPrice": 25287,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 24,
+      "RESISTANCE0_NAME": 234,
+      "SPELL_DAMAGE_DONE": 5,
+      "SPELL_HEALING_DONE": 15,
+      "STAMINA": 15
     }
   },
   "278297": {
@@ -58427,6 +58496,31 @@
       "RESISTANCE0_NAME": 553,
       "SPELL_POWER": 18,
       "STAMINA": 13,
+      "STRENGTH": 21
+    }
+  },
+  "278537": {
+    "names": {
+      "enUS": "Great-Horn Gauntlets"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 132965,
+    "sellPrice": 29226,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "ATTACK_POWER_VS_BEAST": 21,
+      "HIT_RATING": 10,
+      "RESISTANCE0_NAME": 461,
+      "STAMINA": 21,
       "STRENGTH": 21
     }
   },
@@ -62863,6 +62957,31 @@
       "RESISTANCE0_NAME": 529,
       "STAMINA": 12,
       "STRENGTH": 24
+    }
+  },
+  "279494": {
+    "names": {
+      "enUS": "Vambraces of Echoing Stone"
+    },
+    "quality": 4,
+    "itemLevel": 75,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_WRIST",
+    "bind": 1,
+    "icon": 132603,
+    "sellPrice": 40590,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 12,
+      "RESISTANCE0_NAME": 208,
+      "SPELL_POWER": 16,
+      "STAMINA": 11
     }
   },
   "279496": {
