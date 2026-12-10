@@ -56972,6 +56972,31 @@
       "STRENGTH": 22
     }
   },
+  "278320": {
+    "names": {
+      "enUS": "Waistband of Ala'ro"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_WAIST",
+    "bind": 1,
+    "icon": 132520,
+    "sellPrice": 26422,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 10,
+      "INTELLECT": 14,
+      "RESISTANCE0_NAME": 234,
+      "SPELL_POWER": 20,
+      "STAMINA": 18
+    }
+  },
   "278321": {
     "names": {
       "enUS": "Snowdrift Bindings"
@@ -58570,6 +58595,30 @@
       "SPELL_DAMAGE_DONE": 6,
       "SPELL_HEALING_DONE": 18,
       "STAMINA": 12
+    }
+  },
+  "278546": {
+    "names": {
+      "enUS": "Shockseed Amulet"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_NECK",
+    "bind": 1,
+    "icon": 133303,
+    "sellPrice": 35229,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 10,
+      "SPELL_PENETRATION": 3,
+      "STAMINA": 13
     }
   },
   "278547": {
