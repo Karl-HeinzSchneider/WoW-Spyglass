@@ -28,6 +28,10 @@ Data:AddBossLoot(3489, { -- Khalith the Dreadspinner
     { 278942 }, -- Gravesilk Mantle
 })
 
+Data:AddBossLoot(3483, { -- Well of Sorrow
+    { 278932 }, -- Undertow Legplates
+})
+
 Data:AddBossLoot(3484, { -- Amethrax
     { 278918 }, -- Gemcutter's Grips
     { 278914 }, -- Crystalheart Skullcap

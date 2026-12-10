@@ -16,4 +16,5 @@ Data:AddBossLoot(1084, { -- Onyxia
     { 278550 }, -- Regent's Veil
     { 278551 }, -- Matron's Call
     { 278552 }, -- Grips of Influence
+    { 228166 }, -- Key to the Kingdom
 })
