@@ -22610,6 +22610,31 @@
       "STAMINA": 7
     }
   },
+  "228165": {
+    "names": {
+      "enUS": "Dragonslayer's Javelin"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 16,
+    "slot": "INVTYPE_THROWN",
+    "bind": 1,
+    "icon": 135130,
+    "sellPrice": 63484,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "ATTACK_POWER": 12,
+      "ATTACK_POWER_VS_DRAGONKIN": 12,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 42.5,
+      "STAMINA": 8
+    }
+  },
   "228166": {
     "names": {
       "enUS": "Key to the Kingdom"

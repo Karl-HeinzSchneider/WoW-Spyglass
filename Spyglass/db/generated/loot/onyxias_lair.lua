@@ -8,7 +8,7 @@ Data:AddBossLoot(1084, { -- Onyxia
     { 279031 }, -- Corrupted Helm of the Warden
     { 279032 }, -- Corrupted Helm of the Sentinel
     { 279033 }, -- Corrupted Helm of the Harbinger
-    { 17064 }, -- #17064
-    { 17068 }, -- #17068
-    { 17075 }, -- #17075
+    { 17064 }, -- Shard of the Scale
+    { 17068 }, -- Deathbringer
+    { 17075 }, -- Vis'kag the Bloodletter
 })

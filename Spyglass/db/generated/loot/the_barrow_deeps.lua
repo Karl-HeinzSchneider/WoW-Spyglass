@@ -9,7 +9,7 @@ Data:AddBossLoot(3491, { -- Chillhowl
 })
 
 Data:AddBossLoot(3484, { -- Amethrax
-    { 278918 }, -- #278918
+    { 278918 }, -- Gemcutter's Grips
 })
 
 Data:AddTrashLoot(3052, {

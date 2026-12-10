@@ -43,20 +43,20 @@ Data:AddBossLoot(3345, { -- Gharalis the Abyssal
     { 278430 }, -- Rothide Handguards
     { 278432 }, -- Helm of the Empty Vessel
     { 278433 }, -- Loop of Lingering Echoes
-    { 278434 }, -- #278434
-    { 278435 }, -- #278435
-    { 278436 }, -- #278436
-    { 278438 }, -- #278438
+    { 278434 }, -- Specterskin Bracers
+    { 278435 }, -- Bands of the Abyss
+    { 278436 }, -- Leggings of Borrowed Flesh
+    { 278438 }, -- Soulwake Gauntlets
     { 278439 }, -- Monolith Sabatons
     { 278440 }, -- Totem of The Undergrove
-    { 280206 }, -- #280206
+    { 280206 }, -- Abysswalker Greathammer
 })
 
 Data:AddBossLoot(-250077, { -- Kathris the Haunted
     { 279028 }, -- Corrupted Pauldrons of the Warden
     { 279029 }, -- Corrupted Pauldrons of the Sentinel
     { 279030 }, -- Corrupted Pauldrons of the Harbinger
-    { 278450 }, -- #278450
+    { 278450 }, -- Phantomspeaker Mask
     { 278463 }, -- #278463
 })
 
@@ -65,9 +65,9 @@ Data:AddBossLoot(-249787, { -- Anara Chillwind
     { 278302 }, -- Crown of the Crescent Hunt
     { 278305 }, -- Wand of Pale Light
     { 278301 }, -- #278301
-    { 278304 }, -- #278304
-    { 278306 }, -- #278306
-    { 278309 }, -- #278309
+    { 278304 }, -- Prism of Duality
+    { 278306 }, -- Moonstep Slippers
+    { 278309 }, -- Starfall Leggings
 })
 
 Data:AddBossLoot(-250074, { -- Tracker Stillwind
