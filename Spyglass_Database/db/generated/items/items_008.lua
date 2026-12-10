@@ -1194,6 +1194,8 @@ Data:AddItems({
     [228140] = { 1, 60, 0, 5, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 133733, nil, 0, 1, 0, 0, false },
     [228141] = { 1, 60, 0, 5, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 133738, nil, 0, 1, 0, 0, false },
     [228144] = { 1, 50, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 134331, nil, 0, 1, 0, 0, false },
+    [228162] = { 4, 65, 60, 2, 15, "INVTYPE_WEAPONMAINHAND", 1, 135311, { DAMAGE_PER_SECOND = 47.19, DODGE_RATING = 12, STAMINA = 7 }, 88726, 1, 0, 0, false },
+    [228166] = { 4, 65, 60, 2, 10, "INVTYPE_2HWEAPON", 1, 237379, { DAMAGE_PER_SECOND = 45.61, INTELLECT = 20, SPELL_PENETRATION = 5, SPELL_POWER = 94, SPIRIT = 17, STAMINA = 27 }, 101871, 1, 0, 0, false },
     [228175] = { 3, 60, 55, 4, 7, "INVTYPE_RELIC", 1, 134916, nil, 0, 1, 0, 0, false },
     [228176] = { 3, 65, 60, 4, 9, "INVTYPE_RELIC", 1, 134920, nil, 0, 1, 0, 0, false },
     [228189] = { 3, 1, 0, 13, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 133015, nil, 0, 1, 0, 0, false },
@@ -2501,6 +2503,4 @@ Data:AddItems({
     [250621] = { 3, 15, 10, 4, 3, "INVTYPE_FEET", 1, 132582, { RESISTANCE0_NAME = 109, SPELL_POWER = 5, STAMINA = 4 }, 191, 1, 0, 0, false },
     [250725] = { 1, 60, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 132594, nil, 0, 1, 0, 0, false },
     [250744] = { 1, 60, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 134196, nil, 0, 15, 0, 0, false },
-    [250773] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 959842, nil, 0, 10, 0, 0, false },
-    [250775] = { 1, 60, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 133243, nil, 0, 5, 0, 0, false },
 })

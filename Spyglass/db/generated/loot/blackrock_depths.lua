@@ -10,6 +10,64 @@ Data:AddBossLoot(227, { -- High Interrogator Gerstahn
     { 22240, 0.229 }, -- Greaves of Withering Despair
 })
 
+Data:AddBossLoot(-9027, { -- Gorosh the Dervish
+    { 11726, 0.103 }, -- Savage Gladiator Chain
+    { 22257, 0.345 }, -- Bloodclot Band
+    { 22266, 0.328 }, -- Flarethorn
+    { 22271, 0.207 }, -- Leggings of Frenzied Magic
+})
+
+Data:AddBossLoot(-9028, { -- Grizzle
+    { 11702, 0.183 }, -- Grizzle's Skinner
+    { 11703, 0.19 }, -- Stonewall Girdle
+    { 11722, 0.23 }, -- Dregmetal Spaulders
+    { 22270, 0.175 }, -- Entrenching Boots
+    { 11610, 0.96 }, -- Plans: Dark Iron Pulverizer
+    { 277117, 0.19 }, -- Savage Gladiator Shoulders
+})
+
+Data:AddBossLoot(-9029, { -- Eviscerator
+    { 11679, 0.286 }, -- Rubicund Armguards
+    { 11685, 0.257 }, -- Splinthide Shoulders
+    { 11686, 0.219 }, -- Girdle of Beastial Fury
+    { 11730, 0.229 }, -- Savage Gladiator Grips
+})
+
+Data:AddBossLoot(-9030, { -- Ok'thor the Breaker
+    { 11662, 0.271 }, -- Ban'thok Sash
+    { 11665, 0.206 }, -- Ogreseer Fists
+    { 11824, 0.28 }, -- Cyclopean Band
+    { 11728, 0.243 }, -- Savage Gladiator Leggings
+})
+
+Data:AddBossLoot(-9031, { -- Anub'shiah
+    { 11675, 0.227 }, -- Shadefiend Boots
+    { 11677, 0.159 }, -- Graverot Cape
+    { 11678, 0.261 }, -- Carapace of Anub'shiah
+    { 11731, 0.352 }, -- Savage Gladiator Greaves
+})
+
+Data:AddBossLoot(-9032, { -- Hedrum the Creeper
+    { 11633, 0.294 }, -- Spiderfang Carapace
+    { 11634, 0.245 }, -- Silkweb Gloves
+    { 11635, 0.186 }, -- Hookfang Shanker
+    { 11729, 0.275 }, -- Savage Gladiator Helm
+})
+
+Data:AddBossLoot(-8923, { -- Panzor the Invincible
+    { 11787, 0.22 }, -- Shalehusk Boots
+    { 11786, 0.203 }, -- Stone of the Earth
+    { 11785, 0.22 }, -- Rock Golem Bulwark
+    { 22245, 0.322 }, -- Soot Encrusted Footwear
+})
+
+Data:AddBossLoot(-16059, { -- Theldren
+    { 22305 }, -- Ironweave Mantle
+    { 22330 }, -- Shroud of Arcane Mastery
+    { 22317 }, -- Lefty's Brass Knuckle
+    { 22318 }, -- Malgen's Long Bow
+})
+
 Data:AddBossLoot(228, { -- Lord Roccor
     { 11632, 0.217 }, -- Earthslag Shoulders
     { 11631, 0.262 }, -- Stoneshell Guard
@@ -159,64 +217,6 @@ Data:AddBossLoot(2790, { -- Emperor Dagran Thaurissan
     { 22204, 0.166 }, -- Wristguards of Renown
     { 22207, 0.182 }, -- Sash of the Grand Hunt
     { 11684, 0.012 }, -- Ironfoe
-})
-
-Data:AddBossLoot(-9027, { -- Gorosh the Dervish
-    { 11726, 0.103 }, -- Savage Gladiator Chain
-    { 22257, 0.345 }, -- Bloodclot Band
-    { 22266, 0.328 }, -- Flarethorn
-    { 22271, 0.207 }, -- Leggings of Frenzied Magic
-})
-
-Data:AddBossLoot(-9028, { -- Grizzle
-    { 11702, 0.183 }, -- Grizzle's Skinner
-    { 11703, 0.19 }, -- Stonewall Girdle
-    { 11722, 0.23 }, -- Dregmetal Spaulders
-    { 22270, 0.175 }, -- Entrenching Boots
-    { 11610, 0.96 }, -- Plans: Dark Iron Pulverizer
-    { 277117, 0.19 }, -- Savage Gladiator Shoulders
-})
-
-Data:AddBossLoot(-9029, { -- Eviscerator
-    { 11679, 0.286 }, -- Rubicund Armguards
-    { 11685, 0.257 }, -- Splinthide Shoulders
-    { 11686, 0.219 }, -- Girdle of Beastial Fury
-    { 11730, 0.229 }, -- Savage Gladiator Grips
-})
-
-Data:AddBossLoot(-9030, { -- Ok'thor the Breaker
-    { 11662, 0.271 }, -- Ban'thok Sash
-    { 11665, 0.206 }, -- Ogreseer Fists
-    { 11824, 0.28 }, -- Cyclopean Band
-    { 11728, 0.243 }, -- Savage Gladiator Leggings
-})
-
-Data:AddBossLoot(-9031, { -- Anub'shiah
-    { 11675, 0.227 }, -- Shadefiend Boots
-    { 11677, 0.159 }, -- Graverot Cape
-    { 11678, 0.261 }, -- Carapace of Anub'shiah
-    { 11731, 0.352 }, -- Savage Gladiator Greaves
-})
-
-Data:AddBossLoot(-9032, { -- Hedrum the Creeper
-    { 11633, 0.294 }, -- Spiderfang Carapace
-    { 11634, 0.245 }, -- Silkweb Gloves
-    { 11635, 0.186 }, -- Hookfang Shanker
-    { 11729, 0.275 }, -- Savage Gladiator Helm
-})
-
-Data:AddBossLoot(-8923, { -- Panzor the Invincible
-    { 11787, 0.22 }, -- Shalehusk Boots
-    { 11786, 0.203 }, -- Stone of the Earth
-    { 11785, 0.22 }, -- Rock Golem Bulwark
-    { 22245, 0.322 }, -- Soot Encrusted Footwear
-})
-
-Data:AddBossLoot(-16059, { -- Theldren
-    { 22305 }, -- Ironweave Mantle
-    { 22330 }, -- Shroud of Arcane Mastery
-    { 22317 }, -- Lefty's Brass Knuckle
-    { 22318 }, -- Malgen's Long Bow
 })
 
 Data:AddTrashLoot(230, {

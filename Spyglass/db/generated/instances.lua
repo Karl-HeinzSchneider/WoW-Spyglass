@@ -404,12 +404,21 @@ Data:AddInstance(230, {
     background = "Interface\\GLUES\\LOADINGSCREENS\\LoadScreenBlackrockDepths",
     backgroundCoords = { 0, 1, 0.305, 0.695 },
     entrance = { 1428, 29, 38 },
-    bosses = { 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 2791, 242, 243, 244, 2789, 2790, -9027, -9028, -9029, -9030, -9031, -9032, -8923, -16059, 3758 },
+    bosses = { 227, -9027, -9028, -9029, -9030, -9031, -9032, -8923, -16059, 228, 229, 230, 3758, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 2791, 242, 243, 244, 2789, 2790 },
 })
 Data:AddBoss(227, { instanceID = 230, order = 0, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-High Interrogator Gerstahn", level = 52 }) -- High Interrogator Gerstahn
+Data:AddBoss(-9027, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\gorosh_the_dervish.blp", displayID = 8760, level = 56 }) -- Gorosh the Dervish
+Data:AddBoss(-9028, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\grizzle.blp", displayID = 7873, level = 54 }) -- Grizzle
+Data:AddBoss(-9029, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\eviscerator.blp", displayID = 523, level = 54 }) -- Eviscerator
+Data:AddBoss(-9030, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\okthor_the_breaker.blp", displayID = 11538, level = 53 }) -- Ok'thor the Breaker
+Data:AddBoss(-9031, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\anubshiah.blp", displayID = 3004, level = 54 }) -- Anub'shiah
+Data:AddBoss(-9032, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\hedrum_the_creeper.blp", displayID = 8271, level = 53 }) -- Hedrum the Creeper
+Data:AddBoss(-8923, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\panzor_the_invincible.blp", displayID = 8270, level = 57 }) -- Panzor the Invincible
+Data:AddBoss(-16059, { instanceID = 230, level = 60, rare = true }) -- Theldren
 Data:AddBoss(228, { instanceID = 230, order = 1000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Lord Roccor", level = 51 }) -- Lord Roccor
 Data:AddBoss(229, { instanceID = 230, order = 2000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Houndmaster Grebmar", level = 52 }) -- Houndmaster Grebmar
 Data:AddBoss(230, { instanceID = 230, order = 3000 }) -- Ring of Law
+Data:AddBoss(3758, { instanceID = 230, order = 3500 }) -- Theldren
 Data:AddBoss(231, { instanceID = 230, order = 4000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Pyromancer Loregrain", level = 52 }) -- Pyromancer Loregrain
 Data:AddBoss(232, { instanceID = 230, order = 5000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Lord Incendius", level = 55 }) -- Lord Incendius
 Data:AddBoss(233, { instanceID = 230, order = 6000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Warder Stilgiss", level = 56 }) -- Warder Stilgiss
@@ -427,15 +436,6 @@ Data:AddBoss(243, { instanceID = 230, order = 16000, portrait = "Interface\\AddO
 Data:AddBoss(244, { instanceID = 230, order = 17000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Magmus", level = 57 }) -- Magmus
 Data:AddBoss(2789, { instanceID = 230, order = 18000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Princess Moira Bronzebeard", level = 58 }) -- Princess Moira Bronzebeard
 Data:AddBoss(2790, { instanceID = 230, order = 19000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Emperor Thaurissan", level = 59 }) -- Emperor Dagran Thaurissan
-Data:AddBoss(-9027, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\gorosh_the_dervish.blp", displayID = 8760, level = 56 }) -- Gorosh the Dervish
-Data:AddBoss(-9028, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\grizzle.blp", displayID = 7873, level = 54 }) -- Grizzle
-Data:AddBoss(-9029, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\eviscerator.blp", displayID = 523, level = 54 }) -- Eviscerator
-Data:AddBoss(-9030, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\okthor_the_breaker.blp", displayID = 11538, level = 53 }) -- Ok'thor the Breaker
-Data:AddBoss(-9031, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\anubshiah.blp", displayID = 3004, level = 54 }) -- Anub'shiah
-Data:AddBoss(-9032, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\hedrum_the_creeper.blp", displayID = 8271, level = 53 }) -- Hedrum the Creeper
-Data:AddBoss(-8923, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\panzor_the_invincible.blp", displayID = 8270, level = 57 }) -- Panzor the Invincible
-Data:AddBoss(-16059, { instanceID = 230, level = 60, rare = true }) -- Theldren
-Data:AddBoss(3758, { instanceID = 230, order = 3500 }) -- Theldren
 
 -- Onyxia's Lair
 Data:AddInstance(249, {
@@ -511,8 +511,9 @@ Data:AddInstance(329, {
     background = "Interface\\GLUES\\LOADINGSCREENS\\LoadScreenStrathome",
     backgroundCoords = { 0, 1, 0.305, 0.695 },
     entrance = { 1423, 31, 16 },
-    bosses = { 473, 474, 476, 475, 477, 478, 472, 479, 480, 481, 482, 483, 484, 2795, 2796, 2797, 2798, 2799, 2800, -16101, 3760 },
+    bosses = { -16101, 473, 474, 476, 475, 477, 478, 472, 479, 480, 481, 482, 483, 484, 2795, 2796, 2797, 2798, 2799, 2800, 3760 },
 })
+Data:AddBoss(-16101, { instanceID = 329 }) -- Jarien and Sothos
 Data:AddBoss(473, { instanceID = 329, order = 1000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Hearthsinger Forresten", level = 57 }) -- Hearthsinger Forresten
 Data:AddBoss(474, { instanceID = 329, order = 2000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Timmy the Cruel", level = 58 }) -- Timmy the Cruel
 Data:AddBoss(476, { instanceID = 329, order = 2500, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Commander Malor", level = 60 }) -- Malor the Zealous
@@ -532,7 +533,6 @@ Data:AddBoss(2797, { instanceID = 329, order = 15000 }) -- Ezra Grimm
 Data:AddBoss(2798, { instanceID = 329, order = 16000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-PostmasterMalown", level = 60 }) -- Postmaster Malown
 Data:AddBoss(2799, { instanceID = 329, order = 17000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\skul.blp", displayID = 2606, level = 58 }) -- Skul
 Data:AddBoss(2800, { instanceID = 329, order = 18000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\stonespine.blp", displayID = 7856, level = 60 }) -- Stonespine
-Data:AddBoss(-16101, { instanceID = 329 }) -- Jarien and Sothos
 Data:AddBoss(3760, { instanceID = 329, order = 19000 }) -- Jarien and Sothos
 
 -- Maraudon

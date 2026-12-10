@@ -22587,6 +22587,55 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "228162": {
+    "names": {
+      "enUS": "Deceit"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 15,
+    "slot": "INVTYPE_WEAPONMAINHAND",
+    "bind": 1,
+    "icon": 135311,
+    "sellPrice": 88726,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DAMAGE_PER_SECOND": 47.19,
+      "DODGE_RATING": 12,
+      "STAMINA": 7
+    }
+  },
+  "228166": {
+    "names": {
+      "enUS": "Key to the Kingdom"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 10,
+    "slot": "INVTYPE_2HWEAPON",
+    "bind": 1,
+    "icon": 237379,
+    "sellPrice": 101871,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DAMAGE_PER_SECOND": 45.61,
+      "INTELLECT": 20,
+      "SPELL_PENETRATION": 5,
+      "SPELL_POWER": 94,
+      "SPIRIT": 17,
+      "STAMINA": 27
+    }
+  },
   "228175": {
     "names": {
       "enUS": "Libram of Holy Alacrity"

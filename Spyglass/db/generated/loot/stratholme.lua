@@ -3,6 +3,14 @@ local Data = Spyglass.Data
 
 -- Stratholme (map 329)
 
+Data:AddBossLoot(-16101, { -- Jarien and Sothos
+    { 22301 }, -- Ironweave Robe
+    { 22327 }, -- Amulet of the Redeemed
+    { 22328 }, -- Legplates of Vigilance
+    { 22329 }, -- Scepter of Interminable Focus
+    { 22334 }, -- Band of Mending
+})
+
 Data:AddBossLoot(473, { -- Hearthsinger Forresten
     { 16682, 0.18 }, -- Magister's Boots
     { 13378, 0.192 }, -- Songbird Blouse
@@ -203,14 +211,6 @@ Data:AddBossLoot(2800, { -- Stonespine
     { 13399, 0.306 }, -- Gargoyle Shredder Talons
     { 13397, 0.388 }, -- Stoneskin Gargoyle Cape
     { 13954, 0.265 }, -- Verdant Footpads
-})
-
-Data:AddBossLoot(-16101, { -- Jarien and Sothos
-    { 22301 }, -- Ironweave Robe
-    { 22327 }, -- Amulet of the Redeemed
-    { 22328 }, -- Legplates of Vigilance
-    { 22329 }, -- Scepter of Interminable Focus
-    { 22334 }, -- Band of Mending
 })
 
 Data:AddTrashLoot(329, {

@@ -2501,6 +2501,24 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "280579": {
+    "names": {
+      "enUS": "Gray Warden Saber Mount"
+    },
+    "quality": 4,
+    "itemLevel": 60,
+    "reqLevel": 60,
+    "classID": 15,
+    "subclassID": 5,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 3,
+    "icon": 7967614,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "280604": {
     "names": {
       "enUS": "Rage of the Storm"
@@ -3139,6 +3157,502 @@
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
+  },
+  "280944": {
+    "names": {
+      "enUS": "Spiritcaller Epaulets"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7672674,
+    "sellPrice": 37689,
+    "stackCount": 1,
+    "setID": 2109,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 16,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 312,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_DAMAGE_DONE": 9,
+      "SPELL_HEALING_DONE": 26,
+      "SPIRIT": 13,
+      "STAMINA": 16
+    }
+  },
+  "280945": {
+    "names": {
+      "enUS": "Spiritcaller Greaves"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7672667,
+    "sellPrice": 37831,
+    "stackCount": 1,
+    "setID": 2109,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 13,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 286,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_DAMAGE_DONE": 12,
+      "SPELL_HEALING_DONE": 37,
+      "SPIRIT": 12,
+      "STAMINA": 16
+    }
+  },
+  "280947": {
+    "names": {
+      "enUS": "Spiritcaller Pants"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7672673,
+    "sellPrice": 50589,
+    "stackCount": 1,
+    "setID": 2109,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 364,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_DAMAGE_DONE": 8,
+      "SPELL_HEALING_DONE": 24,
+      "SPIRIT": 14,
+      "STAMINA": 21
+    }
+  },
+  "280949": {
+    "names": {
+      "enUS": "Spiritcaller Gauntlets"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7672671,
+    "sellPrice": 25482,
+    "stackCount": 1,
+    "setID": 2109,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 23,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 260,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_DAMAGE_DONE": 9,
+      "SPELL_HEALING_DONE": 26,
+      "STAMINA": 16
+    }
+  },
+  "280950": {
+    "names": {
+      "enUS": "Spiritcaller Breastplate"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7672670,
+    "sellPrice": 51153,
+    "stackCount": 1,
+    "setID": 2109,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 416,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_DAMAGE_DONE": 12,
+      "SPELL_HEALING_DONE": 35,
+      "SPIRIT": 17,
+      "STAMINA": 21
+    }
+  },
+  "280951": {
+    "names": {
+      "enUS": "Spiritcaller Helmet"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7672672,
+    "sellPrice": 38673,
+    "stackCount": 1,
+    "setID": 2109,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 17,
+      "MANA_REGENERATION": 5,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 338,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_DAMAGE_DONE": 44,
+      "SPELL_HEALING_DONE": 33,
+      "SPIRIT": 16,
+      "STAMINA": 20
+    }
+  },
+  "280952": {
+    "names": {
+      "enUS": "Spiritcaller Grips"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7672671,
+    "sellPrice": 26434,
+    "stackCount": 1,
+    "setID": 2110,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 14,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 260,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 13,
+      "STAMINA": 16,
+      "STRENGTH": 16
+    }
+  },
+  "280953": {
+    "names": {
+      "enUS": "Spiritcaller Treads"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7672667,
+    "sellPrice": 39970,
+    "stackCount": 1,
+    "setID": 2110,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 13,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 286,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 14,
+      "STAMINA": 16,
+      "STRENGTH": 16
+    }
+  },
+  "280954": {
+    "names": {
+      "enUS": "Spiritcaller Leggings"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7672673,
+    "sellPrice": 53245,
+    "stackCount": 1,
+    "setID": 2110,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 13,
+      "INTELLECT": 16,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 364,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 12,
+      "STAMINA": 20,
+      "STRENGTH": 19
+    }
+  },
+  "280955": {
+    "names": {
+      "enUS": "Spiritcaller Armor"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7672670,
+    "sellPrice": 48344,
+    "stackCount": 1,
+    "setID": 2110,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 19,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 416,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 12,
+      "STAMINA": 25,
+      "STRENGTH": 20
+    }
+  },
+  "280956": {
+    "names": {
+      "enUS": "Spiritcaller Spaulders"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7672674,
+    "sellPrice": 36561,
+    "stackCount": 1,
+    "setID": 2110,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 11,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 312,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 13,
+      "STAMINA": 21,
+      "STRENGTH": 15
+    }
+  },
+  "280957": {
+    "names": {
+      "enUS": "Spiritcaller Crown"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7672672,
+    "sellPrice": 36702,
+    "stackCount": 1,
+    "setID": 2110,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 8,
+      "INTELLECT": 12,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 338,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 20,
+      "STAMINA": 21,
+      "STRENGTH": 20
+    }
+  },
+  "280958": {
+    "names": {
+      "enUS": "Spiritcaller Gloves"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 7672671,
+    "sellPrice": 24454,
+    "stackCount": 1,
+    "setID": 2111,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 10,
+      "INTELLECT": 13,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 260,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 14,
+      "SPIRIT": 12,
+      "STAMINA": 16
+    }
+  },
+  "280959": {
+    "names": {
+      "enUS": "Spiritcaller Boots"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 7672667,
+    "sellPrice": 36982,
+    "stackCount": 1,
+    "setID": 2111,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 12,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 286,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 27,
+      "STAMINA": 16
+    }
+  },
+  "280960": {
+    "names": {
+      "enUS": "Spiritcaller Kilt"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 7672673,
+    "sellPrice": 49279,
+    "stackCount": 1,
+    "setID": 2111,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 20,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 364,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_POWER": 29,
+      "STAMINA": 21
+    }
+  },
+  "280961": {
+    "names": {
+      "enUS": "Spiritcaller Embrace"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 7672670,
+    "sellPrice": 49467,
+    "stackCount": 1,
+    "setID": 2111,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 17,
+      "NATURE_DAMAGE_DONE": 23,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 416,
+      "RESISTANCE3_NAME": 10,
+      "SPIRIT": 12,
+      "STAMINA": 20
+    }
+  },
+  "280962": {
+    "names": {
+      "enUS": "Spiritcaller Mantle"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 7672674,
+    "sellPrice": 37402,
+    "stackCount": 1,
+    "setID": 2111,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 16,
+      "NATURE_RESISTANCE": 7,
+      "RESISTANCE0_NAME": 312,
+      "RESISTANCE3_NAME": 7,
+      "SPELL_POWER": 13,
+      "STAMINA": 16
+    }
+  },
+  "280963": {
+    "names": {
+      "enUS": "Spiritcaller Headdress"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7672672,
+    "sellPrice": 37544,
+    "stackCount": 1,
+    "setID": 2111,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 10,
+      "INTELLECT": 12,
+      "NATURE_RESISTANCE": 10,
+      "RESISTANCE0_NAME": 338,
+      "RESISTANCE3_NAME": 10,
+      "SPELL_PENETRATION": 5,
+      "SPELL_POWER": 23,
+      "STAMINA": 21
+    }
   },
   "281014": {
     "names": {
