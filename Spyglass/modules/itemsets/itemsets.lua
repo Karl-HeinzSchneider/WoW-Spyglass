@@ -99,6 +99,39 @@ local raidSets = {
     { "Warrior", 2103, "Battleplate of Glory", "Protection", { 280910, 280909, 280908, 280905, 280907, 280906 } },
 }
 
+-- Token IDs by slot, in raidSets order. Each row is Warden, Sentinel, Harbinger.
+local tokensBySlot = {
+    { 279031, 279032, 279033 }, -- Head
+    { 279028, 279029, 279030 }, -- Shoulders
+    { 279024, 279025, 279026 }, -- Chest
+    { 279034, 279035, 279036 }, -- Hands
+    { 279037, 279038, 279039 }, -- Legs
+    { 279040, 279041, 279042 }, -- Feet
+}
+local tokenGroupByClass = {
+    Druid = 1,
+    Hunter = 1,
+    Mage = 1,
+    Paladin = 2,
+    Priest = 2,
+    Rogue = 2,
+    Shaman = 3,
+    Warlock = 3,
+    Warrior = 3,
+}
+
+local tokenRewards = {}
+for _, set in ipairs(raidSets) do
+    local group = tokenGroupByClass[set[1]]
+    for slot, itemID in ipairs(set[5]) do
+        local tokenID = tokensBySlot[slot][group]
+        local rewards = tokenRewards[tokenID] or {}
+        rewards[#rewards + 1] = itemID
+        tokenRewards[tokenID] = rewards
+    end
+end
+Data:AddItemTokenRewards(tokenRewards)
+
 -- Item level 60 profession outputs in recipe order: legs, hands, shoulders, feet.
 local craftedSets = {
     [2098] = { 273904, 273905, 273906, 273907 },

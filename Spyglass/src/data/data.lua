@@ -555,6 +555,23 @@ function Data:GetItemName(itemID)
     return ("Item #%d"):format(itemID), false
 end
 
+---@type table<integer, integer[]>
+local itemTokenRewards = {}
+
+---@param rows table<integer, integer[]>
+function Data:AddItemTokenRewards(rows)
+    for tokenID, rewards in pairs(rows) do
+        itemTokenRewards[tokenID] = rewards
+    end
+    invalidate()
+end
+
+---@param tokenID integer
+---@return integer[]?
+function Data:GetItemTokenRewards(tokenID)
+    return itemTokenRewards[tokenID]
+end
+
 ---@param bossID integer
 ---@return string
 function Data:GetBossName(bossID)
