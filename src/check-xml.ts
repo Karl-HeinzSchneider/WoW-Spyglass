@@ -1,21 +1,20 @@
 import { existsSync } from "node:fs";
-import { resolve } from "node:path";
+import { dirname, resolve } from "node:path";
 import { spawnSync } from "node:child_process";
 import { requireAddons } from "./addons.js";
 import { ROOT } from "./config.js";
 
+const commonDir = spawnSync("git", ["rev-parse", "--path-format=absolute", "--git-common-dir"], {
+  cwd: ROOT,
+  encoding: "utf-8",
+});
+const checkout = commonDir.status === 0 ? dirname(commonDir.stdout.trim()) : ROOT;
 const schema = resolve(
-  ROOT,
-  "..",
-  "_data",
-  "BlizzardInterfaceCode",
-  "Interface",
-  "AddOns",
-  "Blizzard_SharedXML",
-  "UI.xsd",
+  checkout,
+  "../InterfaceExport/_files/wow_forever/Interface/AddOns/Blizzard_SharedXML/UI.xsd",
 );
 if (!existsSync(schema)) {
-  console.log("XML validation skipped: ../_data/BlizzardInterfaceCode is not installed");
+  console.log(`XML validation skipped: Forever interface export schema not found at ${schema}`);
   process.exit(0);
 }
 
