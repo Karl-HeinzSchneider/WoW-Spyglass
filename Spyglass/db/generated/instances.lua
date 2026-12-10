@@ -923,6 +923,8 @@ Data:AddInstance(2981, {
     expansionID = 0,
     minLevel = 60,
     icon = "Interface\\Icons\\Achievement_Dungeon_ClassicRaider",
+    background = 7963778,
+    backgroundCoords = { 0, 1, 0.158, 0.842 },
     bosses = { -249790, -250076, 3339, 3340, -250070, 3345, -250077, -249787, 3342, -250074, 3347, 3348, -250079 },
 })
 Data:AddBoss(-249790, { instanceID = 2981 }) -- Bandalar
@@ -1050,6 +1052,8 @@ Data:AddInstance(3052, {
     expansionID = 0,
     minLevel = 60,
     icon = "Interface\\Icons\\Achievement_Dungeon_ClassicRaider",
+    background = 7963774,
+    backgroundCoords = { 0, 1, 0.158, 0.842 },
     bosses = { 3491, 3486, 3489, 3483, 3484, 3487, 3485, 3490 },
 })
 Data:AddBoss(3491, { instanceID = 3052, order = 0 }) -- Chillhowl

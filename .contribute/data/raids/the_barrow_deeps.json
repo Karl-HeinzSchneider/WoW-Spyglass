@@ -3,6 +3,8 @@
   "name": "The Barrow Deeps",
   "achievement": 62035,
   "minLevel": 60,
+  "background": 7963774,
+  "backgroundCoords": [0, 1, 0.158, 0.842],
   "encounters": [
     {
       "id": 3491,

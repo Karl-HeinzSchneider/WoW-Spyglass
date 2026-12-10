@@ -3,6 +3,8 @@
   "name": "Hyjal Summit",
   "achievement": 62034,
   "minLevel": 60,
+  "background": 7963778,
+  "backgroundCoords": [0, 1, 0.158, 0.842],
   "encounters": [
     {
       "id": -249790,
