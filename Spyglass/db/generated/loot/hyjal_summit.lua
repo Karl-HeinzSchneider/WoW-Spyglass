@@ -105,6 +105,6 @@ Data:AddBossLoot(-250074, { -- Tracker Stillwind
     { 279040 }, -- Corrupted Boots of the Warden
     { 279041 }, -- Corrupted Boots of the Sentinel
     { 279042 }, -- Corrupted Boots of the Harbinger
-    { 278224 }, -- #278224
+    { 278224 }, -- Yjn'raathma, Sword of the Still Wind
     { 278451 }, -- Crown of Vigilance
 })

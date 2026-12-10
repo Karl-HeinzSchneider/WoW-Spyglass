@@ -1583,6 +1583,31 @@
       "STRENGTH": 26
     }
   },
+  "280210": {
+    "names": {
+      "enUS": "Ritualforged Breastplate"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 132723,
+    "sellPrice": 49451,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 19,
+      "RESISTANCE0_NAME": 416,
+      "SPELL_POWER": 22,
+      "STAMINA": 20,
+      "STRENGTH": 20
+    }
+  },
   "280304": {
     "names": {
       "enUS": "Invisible Dagger"
