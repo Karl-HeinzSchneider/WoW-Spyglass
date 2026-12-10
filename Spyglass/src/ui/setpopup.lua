@@ -9,6 +9,7 @@ local SLOT_GAP = 6
 local PADDING = 12
 local TITLE_GAP = 8
 local PER_LINE = 8
+local LABEL_GAP = 4
 
 ---@param node Spyglass.Node?
 ---@return integer?
@@ -116,6 +117,8 @@ end
 ---@class Spyglass.SetPopup : Spyglass.Popup
 ---@field TitleButton Button  # over the title: hover shows the set's tooltip, shift-click links
 ---@field slotPool Spyglass.FramePool
+---@field CraftedLabel FontString
+---@field RaidLabel FontString
 ---@field setID? integer  # the set it shows
 SpyglassSetPopupMixin = CreateFromMixins(SpyglassPopupMixin)
 app.ui.SetPopupMixin = SpyglassSetPopupMixin
@@ -166,8 +169,16 @@ function SpyglassSetPopupMixin:ShowSetTooltip()
             C_Item.RequestLoadItemDataByID(itemID)
         end
         GameTooltip:AddLine(name)
-        for _, id in ipairs(sortedItems(explicitItems or Data:GetSetItems(setID))) do
-            GameTooltip:AddLine("  " .. Data:GetItemName(id), GRAY_FONT_COLOR:GetRGB())
+        local raidItems = node and node.raidSetItems
+        local groups = { explicitItems or Data:GetSetItems(setID), raidItems }
+        local labels = { "Crafted", "Raid" }
+        for i, items in ipairs(groups) do
+            if raidItems then
+                GameTooltip:AddLine(labels[i])
+            end
+            for _, id in ipairs(sortedItems(items)) do
+                GameTooltip:AddLine("  " .. Data:GetItemName(id), GRAY_FONT_COLOR:GetRGB())
+            end
         end
     end
     GameTooltip:Show()
@@ -208,27 +219,42 @@ function SpyglassSetPopupMixin:Refresh()
     self.TitleButton:SetSize(self.Title:GetStringWidth(), self.Title:GetStringHeight())
 
     self.slotPool:ReleaseAll()
-    local items = sortedItems(explicitItems or Data:GetSetItems(setID))
-    for i, itemID in ipairs(items) do
-        local slot = self.slotPool:Acquire() --[[@as Spyglass.ItemSlot]]
-        slot:SetItem(itemID)
-        local column, line = (i - 1) % PER_LINE, math.floor((i - 1) / PER_LINE)
-        slot:SetPoint(
-            "TOPLEFT",
-            self.Title,
-            "BOTTOMLEFT",
-            column * (SLOT_SIZE + SLOT_GAP),
-            -TITLE_GAP - line * (SLOT_SIZE + SLOT_GAP)
-        )
-        slot:Show()
+    local raidItems = node and node.raidSetItems
+    self.CraftedLabel:SetShown(raidItems ~= nil)
+    self.RaidLabel:SetShown(raidItems ~= nil)
+
+    local groups = { explicitItems or Data:GetSetItems(setID), raidItems }
+    local labels = { self.CraftedLabel, self.RaidLabel }
+    local gridWidth, offset = 0, TITLE_GAP
+    for group, itemIDs in ipairs(groups) do
+        if raidItems then
+            local label = labels[group]
+            label:ClearAllPoints()
+            label:SetPoint("TOPLEFT", self.Title, "BOTTOMLEFT", 0, -offset)
+            offset = offset + label:GetStringHeight() + LABEL_GAP
+        end
+        local items = sortedItems(itemIDs)
+        for i, itemID in ipairs(items) do
+            local slot = self.slotPool:Acquire() --[[@as Spyglass.ItemSlot]]
+            slot:SetItem(itemID)
+            local column, line = (i - 1) % PER_LINE, math.floor((i - 1) / PER_LINE)
+            slot:SetPoint(
+                "TOPLEFT",
+                self.Title,
+                "BOTTOMLEFT",
+                column * (SLOT_SIZE + SLOT_GAP),
+                -offset - line * (SLOT_SIZE + SLOT_GAP)
+            )
+            slot:Show()
+        end
+        local columns, lines = math.min(#items, PER_LINE), math.ceil(#items / PER_LINE)
+        gridWidth = math.max(gridWidth, columns * (SLOT_SIZE + SLOT_GAP) - SLOT_GAP)
+        offset = offset + lines * (SLOT_SIZE + SLOT_GAP)
     end
 
-    local columns, lines = math.min(#items, PER_LINE), math.ceil(#items / PER_LINE)
-    local gridWidth = columns * SLOT_SIZE + (columns - 1) * SLOT_GAP
-    local gridHeight = lines * SLOT_SIZE + (lines - 1) * SLOT_GAP
     local titleWidth = self.Title:GetStringWidth() + 24 -- room for the close button
     self:SetWidth(math.max(titleWidth, gridWidth) + 2 * PADDING)
-    self:SetHeight(PADDING + self.Title:GetStringHeight() + TITLE_GAP + gridHeight + PADDING)
+    self:SetHeight(PADDING + self.Title:GetStringHeight() + offset - SLOT_GAP + PADDING)
 
     -- Item data arrived while the set's tooltip is up: draw it again, now from the game's lines.
     if GameTooltip:GetOwner() == self.TitleButton then

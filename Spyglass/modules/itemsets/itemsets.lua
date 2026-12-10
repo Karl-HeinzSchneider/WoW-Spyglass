@@ -98,7 +98,29 @@ local raidSets = {
     { "Warrior", 2103, "Battleplate of Glory", "Protection", { 280910, 280909, 280908, 280905, 280907, 280906 } },
 }
 
-local function setRow(setID, fallbackName, itemID, class, description, items, column)
+-- Item level 60 profession outputs, grouped by the shared Tier 1 set ID.
+local craftedSets = {
+    [2098] = { 273904, 273905, 273906, 273907 },
+    [2099] = { 273928, 273929, 273930, 273931 },
+    [2100] = { 273940, 273941, 273942, 273943 },
+    [2101] = { 273900, 273901, 273902, 273903 },
+    [2102] = { 273944, 273945, 273946, 273947 },
+    [2103] = { 273948, 273949, 273950, 273951 },
+    [2104] = { 273924, 273925, 273926, 273927 },
+    [2105] = { 273920, 273921, 273922, 273923 },
+    [2106] = { 273908, 273909, 273910, 273911 },
+    [2107] = { 273912, 273913, 273914, 273915 },
+    [2108] = { 273916, 273917, 273918, 273919 },
+    [2109] = { 273936, 273937, 273938, 273939 },
+    [2110] = { 273932, 273933, 273934, 273935 },
+    [2111] = { 276538, 276539, 276540, 276541 },
+    [2112] = { 273892, 273893, 273894, 273895 },
+    [2113] = { 273896, 273897, 273898, 273899 },
+    [2114] = { 273884, 273885, 273886, 273887 },
+    [2115] = { 273888, 273889, 273890, 273891 },
+}
+
+local function setRow(setID, fallbackName, itemID, class, description, items, column, raidItems)
     local name = Data:GetSetName(setID)
     if name == ("Set #%d"):format(setID) then
         name = fallbackName
@@ -111,6 +133,7 @@ local function setRow(setID, fallbackName, itemID, class, description, items, co
         column = column,
         setItemID = itemID,
         setItems = items,
+        raidSetItems = raidItems,
         meta = { section = class },
     })
 end
@@ -149,7 +172,8 @@ SG:RegisterModule({
             local class, setID, name, spec, items = unpack(set, 1, 5)
             local className = LOCALIZED_CLASS_NAMES_MALE and LOCALIZED_CLASS_NAMES_MALE[class:upper()] or class
             local description = spec and (className .. " · " .. spec) or className
-            raidRows[#raidRows + 1] = setRow(setID, name, items[1], class, description, items)
+            local craftedItems = craftedSets[setID]
+            raidRows[#raidRows + 1] = setRow(setID, name, items[1], class, description, craftedItems, nil, items)
         end
         local tierOne = SG.Folder("Tier 1", icon, raidRows, {
             columns = 2,

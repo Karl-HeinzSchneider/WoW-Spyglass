@@ -7,6 +7,12 @@
 	     name (sized to it by the mixin): hover shows the set's tooltip, shift-click links. -->
 	<Frame name="SpyglassSetPopup" mixin="SpyglassSetPopupMixin" inherits="SpyglassPopupTemplate"
 		parent="SpyglassMainWindow">
+		<Layers>
+			<Layer level="ARTWORK">
+				<FontString parentKey="CraftedLabel" inherits="GameFontNormalSmall" text="Crafted" hidden="true"/>
+				<FontString parentKey="RaidLabel" inherits="GameFontNormalSmall" text="Raid" hidden="true"/>
+			</Layer>
+		</Layers>
 		<Frames>
 			<Button parentKey="TitleButton" registerForClicks="LeftButtonUp">
 				<Size x="1" y="1"/>
