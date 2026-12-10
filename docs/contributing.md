@@ -8,7 +8,8 @@ in [API.md](API.md), the rules between the addons in [architecture.md](architect
 
 ## Setup
 
-- Node 20+, then `npm install` once in the repository root.
+- Node 20+, then `npm ci --prefer-offline` in each fresh checkout or worktree. Linked worktrees
+  can read the original checkout’s cached game tables. Any new downloads are cached locally.
 - A Lua 5.1 `luac` on PATH, for `npm run check:lua`.
 - `npm run check:xml` uses the WoW Forever UI schema in `../_data/wow_forever/` next to the
   original checkout. It requires Python 3 with `lxml` when the schema is present. Use the art
@@ -58,7 +59,7 @@ Never edit a generated tree by hand. Texture paths in JSON need doubled backslas
 
 | Field          | Meaning                                                                                                                                                           |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `build`        | The wago.tools build the game tables are read from. Bump it when the client updates; downloads are cached in the root `.cache/<build>/` (delete it to refresh).   |
+| `build`        | The wago.tools build the game tables are read from. Bump it when the client updates; downloads are cached in `.cache/<build>/` (see the [data pipeline](data-pipeline.md)).   |
 | `locales`      | The languages to ship instance, boss, profession and item names for from wago.tools; `enUS` first. Item names also ship for every language items were scanned in. |
 | `excludeMaps`  | Maps with encounters to leave out, e.g. test maps.                                                                                                                |
 | `itemsPerFile` | Rows per generated `items_NNN.lua`.                                                                                                                               |

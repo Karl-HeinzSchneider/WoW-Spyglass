@@ -1,5 +1,6 @@
+import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
-import { dirname, resolve } from "node:path";
+import { basename, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 /** Repository layout, relative to this file (src/config.ts). */
@@ -7,6 +8,16 @@ export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 export const CONTRIBUTE_DIR = resolve(ROOT, ".contribute");
 export const DATA_DIR = resolve(CONTRIBUTE_DIR, "data");
 export const CACHE_DIR = resolve(ROOT, ".cache");
+
+/** Find the checkout that owns Git’s common directory when running in a linked worktree. */
+export function primaryCheckout(): string {
+  const result = spawnSync("git", ["rev-parse", "--path-format=absolute", "--git-common-dir"], {
+    cwd: ROOT,
+    encoding: "utf-8",
+  });
+  const commonDir = result.status === 0 ? result.stdout.trim() : "";
+  return basename(commonDir) === ".git" ? dirname(commonDir) : ROOT;
+}
 export const OUTPUT_DIR = resolve(ROOT, "Spyglass", "db", "generated");
 export const LOCALE_OUTPUT_DIR = resolve(ROOT, "Spyglass_Locale", "db", "generated");
 export const DATABASE_OUTPUT_DIR = resolve(ROOT, "Spyglass_Database", "db", "generated");

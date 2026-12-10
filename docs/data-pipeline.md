@@ -36,6 +36,8 @@ existing negative NPC ID convention. Reconcile those entries with the live encou
 the client ships the raid's encounter rows.
 
 wago.tools tables are downloaded as CSV and cached in `.cache/<build>/` (`src/wago.ts`).
+A linked worktree reads its local file first, then the matching file in the original checkout’s
+cache. Downloads go into the worktree’s own cache.
 If a required download returns HTTP 5xx, the CLI prints an informational message that
 wago.tools may be undergoing maintenance and asks you to try again later, without a stack
 trace. The command exits with status 1; failed responses are never cached. Already cached
