@@ -14,7 +14,7 @@ const gitCommonDir = spawnSync("git", ["rev-parse", "--path-format=absolute", "-
 const commonDir = gitCommonDir.status === 0 ? gitCommonDir.stdout.trim() : "";
 // Standard clones and their linked worktrees share the original checkout's local data.
 export const PRIMARY_CHECKOUT = commonDir.endsWith("/.git") || commonDir.endsWith("\\.git") ? dirname(commonDir) : ROOT;
-export const CACHE_DIR = resolve(PRIMARY_CHECKOUT, ".cache");
+export const CACHE_DIR = resolve(ROOT, ".cache");
 export const OUTPUT_DIR = resolve(ROOT, "Spyglass", "db", "generated");
 export const LOCALE_OUTPUT_DIR = resolve(ROOT, "Spyglass_Locale", "db", "generated");
 export const DATABASE_OUTPUT_DIR = resolve(ROOT, "Spyglass_Database", "db", "generated");

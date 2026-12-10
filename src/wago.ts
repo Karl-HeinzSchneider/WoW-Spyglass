@@ -1,8 +1,7 @@
-import { randomUUID } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { parse } from "csv-parse/sync";
-import { CACHE_DIR } from "./config.js";
+import { CACHE_DIR, PRIMARY_CHECKOUT } from "./config.js";
 
 /** One DB2 table as rows keyed by column name (all values are strings). */
 export type Table = Record<string, string>[];
@@ -30,7 +29,10 @@ export async function fetchTable(
   fields?: readonly string[],
 ): Promise<Table> {
   const dir = resolve(CACHE_DIR, build);
-  const file = resolve(dir, `${table}.${locale}.csv`);
+  const name = `${table}.${locale}.csv`;
+  const localFile = resolve(dir, name);
+  const primaryFile = resolve(PRIMARY_CHECKOUT, ".cache", build, name);
+  const file = existsSync(localFile) || !existsSync(primaryFile) ? localFile : primaryFile;
   if (!existsSync(file)) {
     const url = `https://wago.tools/db2/${table}/csv?build=${build}&locale=${locale}`;
     process.stderr.write(`downloading ${table} (${locale}) ...\n`);
@@ -42,14 +44,7 @@ export async function fetchTable(
       throw new Error(`${url}: response is not a CSV table (build or table name wrong?)`);
     }
     mkdirSync(dir, { recursive: true });
-    // Another worktree can read this cache while a download is being saved.
-    const temp = `${file}.${randomUUID()}.tmp`;
-    try {
-      writeFileSync(temp, text, "utf-8");
-      renameSync(temp, file);
-    } finally {
-      rmSync(temp, { force: true });
-    }
+    writeFileSync(file, text, "utf-8");
   }
   const columns = fields ? (headers: string[]) => headers.map((name) => (fields.includes(name) ? name : false)) : true;
   return parse(readFileSync(file, "utf-8"), { columns, skip_empty_lines: true }) as Table;

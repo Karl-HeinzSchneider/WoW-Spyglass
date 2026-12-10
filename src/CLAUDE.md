@@ -21,8 +21,8 @@ contributors write are in `docs/contributing.md`.
   `Spyglass_Locale` load in `src/core/ace.lua` (plain substring, comments included).
 - `check-lua.ts` — `luac -p` on every `.lua` in every addon (requires Lua 5.1's `luac`).
 - `check-xml.ts` — validates every addon `.xml` against
-  Blizzard's `UI.xsd` with Python + lxml. See [contributor setup](../docs/contributing.md#setup)
-  for export discovery and the optional path override.
+  `../_data/BlizzardInterfaceCode/Interface/AddOns/Blizzard_SharedXML/UI.xsd` with python + lxml;
+  exits 0 with a notice when that folder is absent.
 - `link-addons.ts` — `npm run dev:link -- <AddOns dir>` (or `WOW_ADDONS_DIR`): a junction/symlink
   per addon; refuses to replace a path that isn't already our link.
 - `package-addons.ts` — deterministic zip (fixed timestamps, hand-rolled writer, no dependency)

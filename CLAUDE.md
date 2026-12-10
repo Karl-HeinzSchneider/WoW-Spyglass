@@ -15,9 +15,8 @@ and the detailed descriptions live in `docs/`.
 
 - Start new work in a detached linked worktree from the latest remote base
   (`git worktree add --detach <path> <remote>/<base>`). Keep the original checkout available
-  for review and testing in GitHub Desktop. Run `npm ci --prefer-offline` in the new worktree
-  to install its locked dependencies. The tooling finds the primary checkout's game data cache
-  and interface export automatically. See [contributor setup](docs/contributing.md#setup).
+  for review and testing in GitHub Desktop. Run `npm ci --prefer-offline` in the worktree.
+  Validation can read cached game tables and the XML schema from the primary checkout.
 - Commit while detached and publish directly to a descriptive remote `codex/` branch with
   `git push <remote> HEAD:refs/heads/<pr-head>`. Create the branch on GitHub only. Creating a
   local branch with the same name can block GitHub Desktop's first PR checkout.
@@ -94,7 +93,7 @@ non-English names, never as an item source. Details: `docs/data-pipeline.md`.
 | `npm run import`                     | Merges what the scraper recorded (every `.lua` and `.json` in `.contribute/inbox/`, or one file given as `-- <path>`) into the scans and curated files, including `/sg levels` dungeon ranges; then `npm run gen`.                                 |
 | `npm run check:addons`               | TOC entries exist, companions depend on `Spyglass`, no dependency cycles, and **no `.lua`/`.xml`/`.toc` under `Spyglass/` contains a companion's name** (`Spyglass_Database`, `_Locale`, `_Scraper`; comments included).                           |
 | `npm run check:lua`                  | `luac -p` on every addon Lua file (needs a Lua 5.1 `luac` on PATH).                                                                                                                                                                                |
-| `npm run check:xml`                  | Validates every addon XML against Blizzard's `UI.xsd` via python + lxml; uses the interface export described under contributor setup.                                                                                                                  |
+| `npm run check:xml`                  | Validates every addon XML against Blizzard's `UI.xsd` via python + lxml; skipped when `../_data/BlizzardInterfaceCode` is absent.                                                                                                                  |
 | `npm run test:tooling` / `typecheck` | The node:test suite, `tsc --noEmit`.                                                                                                                                                                                                               |
 | `npm run dev:link -- <AddOns dir>`   | Symlink every addon into a client.                                                                                                                                                                                                                 |
 | `npm run package:addons`             | Deterministic `dist/Spyglass-<version>.zip` of all addons (gitignored).                                                                                                                                                                            |
