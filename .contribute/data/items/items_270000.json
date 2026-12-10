@@ -55608,6 +55608,31 @@
       "STAMINA": 10
     }
   },
+  "278222": {
+    "names": {
+      "enUS": "Beastbreaker"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 4,
+    "slot": "INVTYPE_WEAPON",
+    "bind": 1,
+    "icon": 7957558,
+    "sellPrice": 86508,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "ATTACK_POWER": 18,
+      "ATTACK_POWER_VS_BEAST": 15,
+      "DAMAGE_PER_SECOND": 47.11,
+      "MACES": 1,
+      "STAMINA": 7
+    }
+  },
   "278223": {
     "names": {
       "enUS": "Fang of the Forlorn"
@@ -56611,6 +56636,29 @@
       "RESISTANCE0_NAME": 553,
       "STAMINA": 16,
       "STRENGTH": 24
+    }
+  },
+  "278298": {
+    "names": {
+      "enUS": "Skywarden Pendant"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_NECK",
+    "bind": 1,
+    "icon": 133309,
+    "sellPrice": 34088,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 13,
+      "HIT_RATING": 10,
+      "STAMINA": 10
     }
   },
   "278299": {
