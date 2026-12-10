@@ -483,8 +483,8 @@ function SpyglassListRowMixin:OnClick(button)
     elseif node.meta and type(node.meta.spell) == "number" and Data:GetRecipe(node.meta.spell) then
         -- A recipe: the popup with what it makes, what teaches it and what it needs.
         app.ui.recipePopup:Toggle(node, self)
-    elseif app.ui.setPopup:HasSet(node) then
-        -- An item of a set: the popup with every item of the set.
+    elseif app.ui.setPopup:HasItems(node) then
+        -- A set piece or token: the popup with set pieces or possible rewards.
         app.ui.setPopup:Toggle(node, self)
     elseif self.link then
         return

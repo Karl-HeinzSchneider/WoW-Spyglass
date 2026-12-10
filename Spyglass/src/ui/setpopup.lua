@@ -17,6 +17,12 @@ local function sourceItem(node)
     return node and (node.setItemID or node.itemID)
 end
 
+---@param node Spyglass.Node?
+---@return integer[]?
+local function tokenRewards(node)
+    return node and node.itemID and Data:GetItemTokenRewards(node.itemID)
+end
+
 -- The set of an item or set row, when the database has the set's items; nil otherwise.
 ---@param node Spyglass.Node
 ---@return integer?
@@ -155,6 +161,13 @@ function SpyglassSetPopupMixin:ShowSetTooltip()
     local node = self.node
     local itemID, setID = sourceItem(node), self.setID
     local explicitItems = node and node.setItems
+    if itemID and tokenRewards(node) then
+        self.Title:SetTextColor(HIGHLIGHT_FONT_COLOR:GetRGB())
+        GameTooltip:SetOwner(self.TitleButton, "ANCHOR_RIGHT")
+        GameTooltip:SetItemByID(itemID)
+        GameTooltip:Show()
+        return
+    end
     if not itemID or (not setID and not explicitItems) then
         return
     end
@@ -203,27 +216,33 @@ function SpyglassSetPopupMixin:LinkSet()
     end
 end
 
--- Whether a click on this node opens a set the database knows.
+-- Whether a click on this node opens an item set or a token's rewards.
 ---@param node Spyglass.Node
 ---@return boolean
-function SpyglassSetPopupMixin:HasSet(node)
-    return (node.setItems and #node.setItems > 0) or setOf(node) ~= nil
+function SpyglassSetPopupMixin:HasItems(node)
+    return tokenRewards(node) ~= nil or (node.setItems and #node.setItems > 0) or setOf(node) ~= nil
 end
 
 function SpyglassSetPopupMixin:Refresh()
     local node = self.node
-    local explicitItems = node and node.setItems
+    local rewards = tokenRewards(node)
+    local explicitItems = rewards or (node and node.setItems)
     local setID = not explicitItems and setOf(node) or nil
     if not setID and not explicitItems then
         self:Hide()
         return
     end
     self.setID = setID
-    self.Title:SetText(explicitItems and node.name or Data:GetSetName(setID))
+    if rewards then
+        C_Item.RequestLoadItemDataByID(node.itemID)
+        self.Title:SetText(Data:GetItemName(node.itemID))
+    else
+        self.Title:SetText(explicitItems and node.name or Data:GetSetName(setID))
+    end
     self.TitleButton:SetSize(self.Title:GetStringWidth(), self.Title:GetStringHeight())
 
     self.slotPool:ReleaseAll()
-    local raidItems = node and node.raidSetItems
+    local raidItems = not rewards and node and node.raidSetItems or nil
     self.CraftedLabel:SetShown(raidItems ~= nil)
     self.RaidLabel:SetShown(raidItems ~= nil)
 
@@ -237,7 +256,7 @@ function SpyglassSetPopupMixin:Refresh()
             label:SetPoint("TOPLEFT", self.Title, "BOTTOMLEFT", 0, -offset)
             offset = offset + label:GetStringHeight() + LABEL_GAP
         end
-        local items = raidItems and itemIDs or sortedItems(itemIDs)
+        local items = (raidItems or rewards) and itemIDs or sortedItems(itemIDs)
         for i, itemID in ipairs(items) do
             if itemID then
                 local slot = self.slotPool:Acquire() --[[@as Spyglass.ItemSlot]]

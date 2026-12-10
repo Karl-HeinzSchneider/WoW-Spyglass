@@ -626,6 +626,9 @@ Reading:
   Use `{ copper = 36000 }` for a coin price of 3 gold 60 silver. Components in one row
   are paid together. The list source returned by `Data:GetItemSources` carries these costs for
   item tooltips.
+- `Data:AddItemTokenRewards({ [tokenID] = { itemID, ... } })` registers reward IDs in display
+  order. `Data:GetItemTokenRewards(tokenID)` returns the list, or `nil` for an unregistered item.
+  A plain item-row click opens the reward list when one is registered for the item.
 - `Data:GetSetItems(setID) -> itemID[]` (the set's items in the database, ascending), `Data:GetSetIDs()`
   (every set id an item belongs to, ascending; cached), `Data:GetSetName(setID)` — the client's
   `C_Item.GetItemSetInfo`, else `"Set #id"`. Built from the rows' `setID` (`Data.ITEM.SET`)
