@@ -71,6 +71,7 @@ local setsByClass = {
 }
 
 -- Forever client ItemSet records 2098–2115 (build 1.60.1.71139).
+-- Each row lists head, shoulders, chest, hands, legs, then feet.
 local raidSets = {
     { "Druid", 2112, "Grovekeeper Raiment", "Restoration", { 280977, 280976, 280974, 280965, 280971, 280967 } },
     { "Druid", 2113, "Grovekeeper Rage", "Guardian", { 280986, 280987, 280988, 280991, 280989, 280990 } },
@@ -98,7 +99,7 @@ local raidSets = {
     { "Warrior", 2103, "Battleplate of Glory", "Protection", { 280910, 280909, 280908, 280905, 280907, 280906 } },
 }
 
--- Item level 60 profession outputs, grouped by the shared Tier 1 set ID.
+-- Item level 60 profession outputs in recipe order: legs, hands, shoulders, feet.
 local craftedSets = {
     [2098] = { 273904, 273905, 273906, 273907 },
     [2099] = { 273928, 273929, 273930, 273931 },
@@ -172,7 +173,8 @@ SG:RegisterModule({
             local class, setID, name, spec, items = unpack(set, 1, 5)
             local className = LOCALIZED_CLASS_NAMES_MALE and LOCALIZED_CLASS_NAMES_MALE[class:upper()] or class
             local description = spec and (className .. " · " .. spec) or className
-            local craftedItems = craftedSets[setID]
+            local legs, hands, shoulders, feet = unpack(craftedSets[setID])
+            local craftedItems = { false, shoulders, false, hands, legs, feet }
             raidRows[#raidRows + 1] = setRow(setID, name, items[1], class, description, craftedItems, nil, items)
         end
         local tierOne = SG.Folder("Tier 1", icon, raidRows, {

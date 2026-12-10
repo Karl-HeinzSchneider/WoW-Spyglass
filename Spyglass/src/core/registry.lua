@@ -30,8 +30,8 @@ local log = app.logger
 ---@field query? boolean  # folder showing Spyglass.Data items through the view's Spyglass.Query
 ---@field itemID? integer
 ---@field setItemID? integer  # a representative item for opening the set popup from a set row
----@field setItems? integer[]  # the pieces to show for an explicit set variant
----@field raidSetItems? integer[]  # raid pieces to show below the crafted setItems
+---@field setItems? (integer|false)[]  # pieces of an explicit variant; false leaves an aligned column empty
+---@field raidSetItems? integer[]  # raid pieces in the same column order as the crafted setItems
 ---@field column? integer  # optional one-based column for a row in a multi-column folder
 ---@field chance? number  # items: drop chance 0..1, shown as a percentage
 ---@field spellID? integer

@@ -30,13 +30,15 @@ local function setOf(node)
 end
 
 -- The set's items in the order a loot list shows them: armor type, then slot.
----@param itemIDs integer[]
+---@param itemIDs (integer|false)[]
 ---@return integer[]
 local function sortedItems(itemIDs)
     local items, rank = {}, {}
     for _, itemID in ipairs(itemIDs) do
-        items[#items + 1] = itemID
-        rank[itemID] = app.api.DefaultEntryRank({ itemID = itemID })
+        if itemID then
+            items[#items + 1] = itemID
+            rank[itemID] = app.api.DefaultEntryRank({ itemID = itemID })
+        end
     end
     table.sort(items, function(a, b)
         if rank[a] ~= rank[b] then
@@ -176,8 +178,10 @@ function SpyglassSetPopupMixin:ShowSetTooltip()
             if raidItems then
                 GameTooltip:AddLine(labels[i])
             end
-            for _, id in ipairs(sortedItems(items)) do
-                GameTooltip:AddLine("  " .. Data:GetItemName(id), GRAY_FONT_COLOR:GetRGB())
+            for _, id in ipairs(raidItems and items or sortedItems(items)) do
+                if id then
+                    GameTooltip:AddLine("  " .. Data:GetItemName(id), GRAY_FONT_COLOR:GetRGB())
+                end
             end
         end
     end
@@ -233,19 +237,21 @@ function SpyglassSetPopupMixin:Refresh()
             label:SetPoint("TOPLEFT", self.Title, "BOTTOMLEFT", 0, -offset)
             offset = offset + label:GetStringHeight() + LABEL_GAP
         end
-        local items = sortedItems(itemIDs)
+        local items = raidItems and itemIDs or sortedItems(itemIDs)
         for i, itemID in ipairs(items) do
-            local slot = self.slotPool:Acquire() --[[@as Spyglass.ItemSlot]]
-            slot:SetItem(itemID)
-            local column, line = (i - 1) % PER_LINE, math.floor((i - 1) / PER_LINE)
-            slot:SetPoint(
-                "TOPLEFT",
-                self.Title,
-                "BOTTOMLEFT",
-                column * (SLOT_SIZE + SLOT_GAP),
-                -offset - line * (SLOT_SIZE + SLOT_GAP)
-            )
-            slot:Show()
+            if itemID then
+                local slot = self.slotPool:Acquire() --[[@as Spyglass.ItemSlot]]
+                slot:SetItem(itemID)
+                local column, line = (i - 1) % PER_LINE, math.floor((i - 1) / PER_LINE)
+                slot:SetPoint(
+                    "TOPLEFT",
+                    self.Title,
+                    "BOTTOMLEFT",
+                    column * (SLOT_SIZE + SLOT_GAP),
+                    -offset - line * (SLOT_SIZE + SLOT_GAP)
+                )
+                slot:Show()
+            end
         end
         local columns, lines = math.min(#items, PER_LINE), math.ceil(#items / PER_LINE)
         gridWidth = math.max(gridWidth, columns * (SLOT_SIZE + SLOT_GAP) - SLOT_GAP)

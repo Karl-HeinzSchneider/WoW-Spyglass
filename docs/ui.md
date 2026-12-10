@@ -247,7 +247,8 @@ on the current character's class and also offers All. When a class has several u
 row names its wrist reward and opens a popup with the eight pieces of that variant.
 Tier 1 sits beside Tier 0/0.5 and uses the same Class dropdown. Its rows show the available
 Forever specializations. The set popup shows four item-level 60 pieces in a Crafted row
-above six item-level 65 pieces in a Raid row.
+above six item-level 65 pieces in a Raid row. The rows align by equipment slot, with
+empty spaces in the Crafted row above the raid head and chest pieces.
 
 ## Info pane (`infopane.lua` / `.xml`)
 
