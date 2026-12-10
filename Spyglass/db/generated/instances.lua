@@ -927,19 +927,19 @@ Data:AddInstance(2981, {
     backgroundCoords = { 0, 1, 0.158, 0.842 },
     bosses = { -249790, -250076, 3339, 3340, -250070, 3345, -250077, -249787, 3342, -250074, 3347, 3348, -250079 },
 })
-Data:AddBoss(-249790, { instanceID = 2981, displayID = 136071 }) -- Bandalar
-Data:AddBoss(-250076, { instanceID = 2981, displayID = 137771 }) -- Ancient of Decay
-Data:AddBoss(3339, { instanceID = 2981, order = 2, displayID = 136165 }) -- Time-Lost Battalion
-Data:AddBoss(3340, { instanceID = 2981, order = 3, displayID = 140306 }) -- Sylvestris Dusksong
-Data:AddBoss(-250070, { instanceID = 2981, displayID = 140148 }) -- Old Gloomlurker
-Data:AddBoss(3345, { instanceID = 2981, order = 5, displayID = 138177 }) -- Gharalis the Abyssal
-Data:AddBoss(-250077, { instanceID = 2981, displayID = 136184 }) -- Kathris the Haunted
-Data:AddBoss(-249787, { instanceID = 2981, displayID = 136065 }) -- Anara Chillwind
-Data:AddBoss(3342, { instanceID = 2981, order = 8, displayID = 138023 }) -- Elder Minderel
-Data:AddBoss(-250074, { instanceID = 2981, displayID = 136167 }) -- Tracker Stillwind
+Data:AddBoss(-249790, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\bandalar.blp", displayID = 136071 }) -- Bandalar
+Data:AddBoss(-250076, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\ancient_of_decay.blp", displayID = 137771 }) -- Ancient of Decay
+Data:AddBoss(3339, { instanceID = 2981, order = 2, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\time_lost_battalion.blp", displayID = 136165 }) -- Time-Lost Battalion
+Data:AddBoss(3340, { instanceID = 2981, order = 3, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\sylvestris_dusksong.blp", displayID = 140306 }) -- Sylvestris Dusksong
+Data:AddBoss(-250070, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\old_gloomlurker.blp", displayID = 140148 }) -- Old Gloomlurker
+Data:AddBoss(3345, { instanceID = 2981, order = 5, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\gharalis_the_abyssal.blp", displayID = 138177 }) -- Gharalis the Abyssal
+Data:AddBoss(-250077, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\kathris_the_haunted.blp", displayID = 136184 }) -- Kathris the Haunted
+Data:AddBoss(-249787, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\anara_chillwind.blp", displayID = 136065 }) -- Anara Chillwind
+Data:AddBoss(3342, { instanceID = 2981, order = 8, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\elder_minderel.blp", displayID = 138023 }) -- Elder Minderel
+Data:AddBoss(-250074, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\tracker_stillwind.blp", displayID = 136167 }) -- Tracker Stillwind
 Data:AddBoss(3347, { instanceID = 2981, order = 10 }) -- Council of Thorns
-Data:AddBoss(3348, { instanceID = 2981, order = 11, displayID = 137726 }) -- Nythus the Dreambound
-Data:AddBoss(-250079, { instanceID = 2981, displayID = 139553 }) -- The Wild King
+Data:AddBoss(3348, { instanceID = 2981, order = 11, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\nythus_the_dreambound.blp", displayID = 137726 }) -- Nythus the Dreambound
+Data:AddBoss(-250079, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\the_wild_king.blp", displayID = 139553 }) -- The Wild King
 
 -- Alcaz Prison
 Data:AddInstance(2994, {
@@ -1056,14 +1056,14 @@ Data:AddInstance(3052, {
     backgroundCoords = { 0, 1, 0.158, 0.842 },
     bosses = { 3491, 3486, 3489, 3483, 3484, 3487, 3485, 3490 },
 })
-Data:AddBoss(3491, { instanceID = 3052, order = 0, displayID = 141938 }) -- Chillhowl
+Data:AddBoss(3491, { instanceID = 3052, order = 0, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\chillhowl.blp", displayID = 141938 }) -- Chillhowl
 Data:AddBoss(3486, { instanceID = 3052, order = 1, displayID = 145087 }) -- Elder Tangleclaw
-Data:AddBoss(3489, { instanceID = 3052, order = 2, displayID = 144154 }) -- Khalith the Dreadspinner
-Data:AddBoss(3483, { instanceID = 3052, order = 3, displayID = 147133 }) -- Well of Sorrow
-Data:AddBoss(3484, { instanceID = 3052, order = 4, displayID = 144670 }) -- Amethrax
-Data:AddBoss(3487, { instanceID = 3052, order = 5, displayID = 142070 }) -- Del'lynar Songwood
-Data:AddBoss(3485, { instanceID = 3052, order = 6, displayID = 105317 }) -- Ravus and Darlissa
-Data:AddBoss(3490, { instanceID = 3052, order = 7, displayID = 142071 }) -- Sonya Darkhallow
+Data:AddBoss(3489, { instanceID = 3052, order = 2, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\khalith_the_dreadspinner.blp", displayID = 144154 }) -- Khalith the Dreadspinner
+Data:AddBoss(3483, { instanceID = 3052, order = 3, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\well_of_sorrow.blp", displayID = 147133 }) -- Well of Sorrow
+Data:AddBoss(3484, { instanceID = 3052, order = 4, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\amethrax.blp", displayID = 144670 }) -- Amethrax
+Data:AddBoss(3487, { instanceID = 3052, order = 5, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\dellynar_songwood.blp", displayID = 142070 }) -- Del'lynar Songwood
+Data:AddBoss(3485, { instanceID = 3052, order = 6, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\ravus_and_darlissa.blp", displayID = 105317 }) -- Ravus and Darlissa
+Data:AddBoss(3490, { instanceID = 3052, order = 7, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\sonya_darkhallow.blp", displayID = 142071 }) -- Sonya Darkhallow
 
 -- The Hall of Thanes
 Data:AddInstance(3065, {
