@@ -81,6 +81,62 @@
         {
           "item": 279485,
           "name": "Gloves of Unbound Thought"
+        },
+        {
+          "item": 278236,
+          "name": "Robe of Withered Boughs"
+        },
+        {
+          "item": 278237,
+          "name": "Mask of Festering Madness"
+        },
+        {
+          "item": 278238,
+          "name": "Thornrot Treads"
+        },
+        {
+          "item": 278239,
+          "name": "Grips of Fading Life"
+        },
+        {
+          "item": 278240,
+          "name": "Rootbound Girdle"
+        },
+        {
+          "item": 278247,
+          "name": "Hood of Twisted Renewal"
+        },
+        {
+          "item": 278248,
+          "name": "Leggings of Forgotten Duty"
+        },
+        {
+          "item": 278250,
+          "name": "Sporebloom Bracers"
+        },
+        {
+          "item": 278253,
+          "name": "Fallen Grove Sabatons"
+        },
+        {
+          "item": 278270,
+          "name": "Decayer's Drape"
+        },
+        {
+          "item": 278271,
+          "name": "Seed of Unreason"
+        },
+        {
+          "item": 278511,
+          "name": "Kaldorei Resistance Leggings"
+        },
+        {
+          "item": 279484,
+          "name": "Shawl of the Seventh Vision"
+        },
+        {
+          "item": 279486,
+          "name": "Dynastic Breastplate"
         }
       ]
     },
@@ -107,6 +163,22 @@
         {
           "item": 278526,
           "name": "Pauldrons of Zin-Azshari"
+        },
+        {
+          "item": 278259,
+          "name": "Phantom Commander Cloak"
+        },
+        {
+          "item": 278260,
+          "name": "Wraithfang Knives"
+        },
+        {
+          "item": 278263,
+          "name": "Spritewing Mantle"
+        },
+        {
+          "item": 278268,
+          "name": "Girdle of Living Granite"
         }
       ]
     },
@@ -118,6 +190,34 @@
         {
           "item": 278278,
           "name": "Libram of the Wild Sky"
+        },
+        {
+          "item": 278219,
+          "name": "Featherstorm Longbow"
+        },
+        {
+          "item": 278220,
+          "name": "Stormwraith's Talon"
+        },
+        {
+          "item": 278275,
+          "name": "Cuirass of the Broken Oath"
+        },
+        {
+          "item": 278277,
+          "name": "Huntmaster's Gauntlets"
+        },
+        {
+          "item": 278280,
+          "name": "Tempestwing Circlet"
+        },
+        {
+          "item": 278297,
+          "name": "Thundercrest Pauldrons"
+        },
+        {
+          "item": 278546,
+          "name": "Shockseed Amulet"
         }
       ]
     },
@@ -256,6 +356,10 @@
         {
           "item": 279491,
           "name": "Stagspeaker Sash"
+        },
+        {
+          "item": 278441,
+          "name": "Dreamless Sky Epaulets"
         }
       ]
     },
@@ -287,6 +391,10 @@
         {
           "item": 278449,
           "name": "Tunic of the Restless"
+        },
+        {
+          "item": 278229,
+          "name": "Soulrip Staff"
         }
       ]
     },
@@ -334,6 +442,30 @@
         {
           "item": 278221,
           "name": "Eventide Blade"
+        },
+        {
+          "item": 278300,
+          "name": "Astral Bindings"
+        },
+        {
+          "item": 278307,
+          "name": "Starshaper Vestments"
+        },
+        {
+          "item": 278308,
+          "name": "Moonsplitter Cord"
+        },
+        {
+          "item": 278310,
+          "name": "Gauntlets of Lunar Resolve"
+        },
+        {
+          "item": 278311,
+          "name": "Ring of Last Light"
+        },
+        {
+          "item": 278524,
+          "name": "Moon Guard Warhelm"
         }
       ]
     },
@@ -349,6 +481,30 @@
         {
           "item": 278480,
           "name": "Foreststalker Treads"
+        },
+        {
+          "item": 278314,
+          "name": "Chain of the Dark Elder"
+        },
+        {
+          "item": 278315,
+          "name": "Helm of the Unbreakable"
+        },
+        {
+          "item": 278316,
+          "name": "Froststride Sabatons"
+        },
+        {
+          "item": 278317,
+          "name": "Shroud of Vitality"
+        },
+        {
+          "item": 278318,
+          "name": "Headdress of Enduring Faith"
+        },
+        {
+          "item": 278319,
+          "name": "Leggings of the White Summit"
         }
       ]
     },
@@ -376,6 +532,14 @@
         {
           "item": 278451,
           "name": "Crown of Vigilance"
+        },
+        {
+          "item": 278390,
+          "name": "Godhunter Grips"
+        },
+        {
+          "item": 278412,
+          "name": "Cloak of the Unerring"
         }
       ]
     },
@@ -383,19 +547,70 @@
       "id": 3347,
       "name": "Council of Thorns",
       "npc": 250082,
-      "loot": []
+      "loot": [
+        {
+          "item": 278455,
+          "name": "Footwraps of Serenity"
+        }
+      ]
     },
     {
       "id": 3348,
       "name": "Nythus the Dreambound",
       "npc": 250078,
-      "loot": []
+      "loot": [
+        {
+          "item": 278394,
+          "name": "Drake Root Pauldrons"
+        },
+        {
+          "item": 278395,
+          "name": "Band of the Bound Wyrm"
+        },
+        {
+          "item": 278405,
+          "name": "Despair's End"
+        },
+        {
+          "item": 278429,
+          "name": "Dreambound Husk"
+        },
+        {
+          "item": 278461,
+          "name": "Secare'alas, Edge of Shattering Skies"
+        },
+        {
+          "item": 278473,
+          "name": "Sky-Shorn Bracers"
+        },
+        {
+          "item": 278474,
+          "name": "Legplates of Mourning"
+        },
+        {
+          "item": 278475,
+          "name": "Gorget of Remorse"
+        }
+      ]
     },
     {
       "id": -250079,
       "name": "The Wild King",
       "npc": 250079,
-      "loot": []
+      "loot": [
+        {
+          "item": 279024,
+          "name": "Corrupted Chestguard of the Warden"
+        },
+        {
+          "item": 279025,
+          "name": "Corrupted Chestguard of the Sentinel"
+        },
+        {
+          "item": 279026,
+          "name": "Corrupted Chestguard of the Harbinger"
+        }
+      ]
     }
   ],
   "trash": []

@@ -17,4 +17,11 @@ Data:AddBossLoot(1084, { -- Onyxia
     { 278551 }, -- Matron's Call
     { 278552 }, -- Grips of Influence
     { 228166 }, -- Key to the Kingdom
+    { 279047 }, -- Black Court Bindings
+    { 17078 }, -- Sapphiron Drape
+    { 18205 }, -- Eskhandar's Collar
+    { 18813 }, -- Ring of Binding
+    { 228162 }, -- Deceit
+    { 228165 }, -- Dragonslayer's Javelin
+    { 228759 }, -- #228759
 })
