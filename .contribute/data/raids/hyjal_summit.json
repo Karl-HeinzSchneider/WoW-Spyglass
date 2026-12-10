@@ -9,6 +9,7 @@
     {
       "id": -249790,
       "name": "Bandalar",
+      "displayID": 136071,
       "npc": 249790,
       "loot": [
         {
@@ -72,6 +73,7 @@
     {
       "id": -250076,
       "name": "Ancient of Decay",
+      "displayID": 137771,
       "npc": 250076,
       "loot": [
         {
@@ -143,6 +145,7 @@
     {
       "id": 3339,
       "name": "Time-Lost Battalion",
+      "displayID": 136165,
       "loot": [
         {
           "item": 278264,
@@ -185,6 +188,7 @@
     {
       "id": 3340,
       "name": "Sylvestris Dusksong",
+      "displayID": 140306,
       "npc": 257638,
       "loot": [
         {
@@ -224,6 +228,7 @@
     {
       "id": -250070,
       "name": "Old Gloomlurker",
+      "displayID": 140148,
       "npc": 250070,
       "loot": [
         {
@@ -291,6 +296,7 @@
     {
       "id": 3345,
       "name": "Gharalis the Abyssal",
+      "displayID": 138177,
       "npc": 250075,
       "loot": [
         {
@@ -366,6 +372,7 @@
     {
       "id": -250077,
       "name": "Kathris the Haunted",
+      "displayID": 136184,
       "npc": 250077,
       "loot": [
         {
@@ -401,6 +408,7 @@
     {
       "id": -249787,
       "name": "Anara Chillwind",
+      "displayID": 136065,
       "npc": 249787,
       "loot": [
         {
@@ -472,6 +480,7 @@
     {
       "id": 3342,
       "name": "Elder Minderel",
+      "displayID": 138023,
       "npc": 253861,
       "loot": [
         {
@@ -511,6 +520,7 @@
     {
       "id": -250074,
       "name": "Tracker Stillwind",
+      "displayID": 136167,
       "npc": 250074,
       "loot": [
         {
@@ -557,6 +567,7 @@
     {
       "id": 3348,
       "name": "Nythus the Dreambound",
+      "displayID": 137726,
       "npc": 250078,
       "loot": [
         {
@@ -596,6 +607,7 @@
     {
       "id": -250079,
       "name": "The Wild King",
+      "displayID": 139553,
       "npc": 250079,
       "loot": [
         {
