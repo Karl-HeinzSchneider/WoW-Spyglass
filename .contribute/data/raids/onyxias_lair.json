@@ -39,6 +39,26 @@
         {
           "item": 17075,
           "name": "Vis'kag the Bloodletter"
+        },
+        {
+          "item": 278548,
+          "name": "Sash of the Broodmother"
+        },
+        {
+          "item": 278549,
+          "name": "Bracers of Royal Authority"
+        },
+        {
+          "item": 278550,
+          "name": "Regent's Veil"
+        },
+        {
+          "item": 278551,
+          "name": "Matron's Call"
+        },
+        {
+          "item": 278552,
+          "name": "Grips of Influence"
         }
       ]
     }

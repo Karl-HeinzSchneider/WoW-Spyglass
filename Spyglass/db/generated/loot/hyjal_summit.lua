@@ -33,6 +33,8 @@ Data:AddBossLoot(-250070, { -- Old Gloomlurker
     { 278417 }, -- Helm of the Murkwatch
     { 278420 }, -- Robe of Unseen Whispers
     { 278424 }, -- Girdle of the Drowned
+    { 278425 }, -- Patient Terror Pauldrons
+    { 278426 }, -- Gloomrunner's Ring
 })
 
 Data:AddBossLoot(3345, { -- Gharalis the Abyssal
@@ -50,6 +52,8 @@ Data:AddBossLoot(3345, { -- Gharalis the Abyssal
     { 278439 }, -- Monolith Sabatons
     { 278440 }, -- Totem of The Undergrove
     { 280206 }, -- Abysswalker Greathammer
+    { 278504 }, -- Gharalis' Nightmare
+    { 279491 }, -- Stagspeaker Sash
 })
 
 Data:AddBossLoot(-250077, { -- Kathris the Haunted
@@ -58,6 +62,7 @@ Data:AddBossLoot(-250077, { -- Kathris the Haunted
     { 279030 }, -- Corrupted Pauldrons of the Harbinger
     { 278450 }, -- Phantomspeaker Mask
     { 278463 }, -- #278463
+    { 278449 }, -- Tunic of the Restless
 })
 
 Data:AddBossLoot(-249787, { -- Anara Chillwind
@@ -68,10 +73,12 @@ Data:AddBossLoot(-249787, { -- Anara Chillwind
     { 278304 }, -- Prism of Duality
     { 278306 }, -- Moonstep Slippers
     { 278309 }, -- Starfall Leggings
+    { 278303 }, -- Shattering Star Girdle
 })
 
 Data:AddBossLoot(-250074, { -- Tracker Stillwind
     { 279040 }, -- Corrupted Boots of the Warden
     { 279041 }, -- Corrupted Boots of the Sentinel
     { 279042 }, -- Corrupted Boots of the Harbinger
+    { 278224 }, -- #278224
 })

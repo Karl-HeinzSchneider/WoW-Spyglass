@@ -11,4 +11,9 @@ Data:AddBossLoot(1084, { -- Onyxia
     { 17064 }, -- Shard of the Scale
     { 17068 }, -- Deathbringer
     { 17075 }, -- Vis'kag the Bloodletter
+    { 278548 }, -- Sash of the Broodmother
+    { 278549 }, -- Bracers of Royal Authority
+    { 278550 }, -- Regent's Veil
+    { 278551 }, -- Matron's Call
+    { 278552 }, -- Grips of Influence
 })

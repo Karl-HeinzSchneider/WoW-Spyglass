@@ -6,10 +6,33 @@ local Data = Spyglass.Data
 Data:AddBossLoot(3491, { -- Chillhowl
     { 278555 }, -- Deepscar Knucklebreaker
     { 278657 }, -- Deepwell Armguards
+    { 279493 }, -- Chillhowl's Dominion
+    { 278611 }, -- Legguards of Bitter Cold
+})
+
+Data:AddBossLoot(3486, { -- Elder Tangleclaw
+    { 278668 }, -- The Tangleclaw
+    { 278669 }, -- Blackmaw Chopper
+    { 278958 }, -- Greatbear Legguards
+    { 278960 }, -- Crown of the Blackmaw
+    { 278962 }, -- Omenfur Pelt
+    { 278963 }, -- Totem of Elders
+})
+
+Data:AddBossLoot(3489, { -- Khalith the Dreadspinner
+    { 278664 }, -- Gallowsbough
+    { 278934 }, -- Dreadspun Legwraps
+    { 278936 }, -- Mask of the Dreadmother
+    { 278938 }, -- Venomclasp Gauntlets
+    { 278939 }, -- The Hanging Thread
+    { 278942 }, -- Gravesilk Mantle
 })
 
 Data:AddBossLoot(3484, { -- Amethrax
     { 278918 }, -- Gemcutter's Grips
+    { 278914 }, -- Crystalheart Skullcap
+    { 278920 }, -- Talusguard Legplates
+    { 278921 }, -- Ring of Violet Diamonds
 })
 
 Data:AddTrashLoot(3052, {

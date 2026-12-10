@@ -138,6 +138,14 @@
         {
           "item": 278424,
           "name": "Girdle of the Drowned"
+        },
+        {
+          "item": 278425,
+          "name": "Patient Terror Pauldrons"
+        },
+        {
+          "item": 278426,
+          "name": "Gloomrunner's Ring"
         }
       ]
     },
@@ -201,6 +209,14 @@
         {
           "item": 280206,
           "name": "Abysswalker Greathammer"
+        },
+        {
+          "item": 278504,
+          "name": "Gharalis' Nightmare"
+        },
+        {
+          "item": 279491,
+          "name": "Stagspeaker Sash"
         }
       ]
     },
@@ -228,6 +244,10 @@
         {
           "item": 278463,
           "name": "Shriekstep Slippers"
+        },
+        {
+          "item": 278449,
+          "name": "Tunic of the Restless"
         }
       ]
     },
@@ -263,6 +283,10 @@
         {
           "item": 278309,
           "name": "Starfall Leggings"
+        },
+        {
+          "item": 278303,
+          "name": "Shattering Star Girdle"
         }
       ]
     },
@@ -288,6 +312,10 @@
         {
           "item": 279042,
           "name": "Corrupted Boots of the Harbinger"
+        },
+        {
+          "item": 278224,
+          "name": "Yjn'raathma, Sword of the Still Wind"
         }
       ]
     },
