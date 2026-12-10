@@ -95,7 +95,12 @@
       "id": 3483,
       "name": "Well of Sorrow",
       "npc": 259866,
-      "loot": []
+      "loot": [
+        {
+          "item": 278932,
+          "name": "Undertow Legplates"
+        }
+      ]
     },
     {
       "id": 3484,

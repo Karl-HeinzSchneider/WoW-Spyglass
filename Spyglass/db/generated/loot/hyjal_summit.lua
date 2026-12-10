@@ -17,6 +17,24 @@ Data:AddBossLoot(-249790, { -- Bandalar
     { 278205 }, -- Longwatch Handguards
     { 278207 }, -- Ironoak Breastplate
     { 278208 }, -- Seed of Eternity
+    { 278496 }, -- Starbreaker Gauntlets
+})
+
+Data:AddBossLoot(-250076, { -- Ancient of Decay
+    { 278251 }, -- Blightbark Hauberk
+    { 279485 }, -- Gloves of Unbound Thought
+})
+
+Data:AddBossLoot(3339, { -- Time-Lost Battalion
+    { 278264 }, -- Vaelorian's Clutches
+    { 278266 }, -- Legionstriders
+    { 278267 }, -- Legguards of the Last Stand
+    { 278269 }, -- Basaltus' Seal
+    { 278526 }, -- Pauldrons of Zin-Azshari
+})
+
+Data:AddBossLoot(3340, { -- Sylvestris Dusksong
+    { 278278 }, -- Libram of the Wild Sky
 })
 
 Data:AddBossLoot(-250070, { -- Old Gloomlurker
@@ -74,6 +92,13 @@ Data:AddBossLoot(-249787, { -- Anara Chillwind
     { 278306 }, -- Moonstep Slippers
     { 278309 }, -- Starfall Leggings
     { 278303 }, -- Shattering Star Girdle
+    { 278500 }, -- Convergence Plate
+    { 278221 }, -- Eventide Blade
+})
+
+Data:AddBossLoot(3342, { -- Elder Minderel
+    { 278312 }, -- Frozen Shoulderpads
+    { 278480 }, -- Foreststalker Treads
 })
 
 Data:AddBossLoot(-250074, { -- Tracker Stillwind
@@ -81,4 +106,5 @@ Data:AddBossLoot(-250074, { -- Tracker Stillwind
     { 279041 }, -- Corrupted Boots of the Sentinel
     { 279042 }, -- Corrupted Boots of the Harbinger
     { 278224 }, -- #278224
+    { 278451 }, -- Crown of Vigilance
 })
