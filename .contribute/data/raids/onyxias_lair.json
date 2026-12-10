@@ -63,6 +63,34 @@
         {
           "item": 228166,
           "name": "Key to the Kingdom"
+        },
+        {
+          "item": 279047,
+          "name": "Black Court Bindings"
+        },
+        {
+          "item": 17078,
+          "name": "Sapphiron Drape"
+        },
+        {
+          "item": 18205,
+          "name": "Eskhandar's Collar"
+        },
+        {
+          "item": 18813,
+          "name": "Ring of Binding"
+        },
+        {
+          "item": 228162,
+          "name": "Deceit"
+        },
+        {
+          "item": 228165,
+          "name": "Dragonslayer's Javelin"
+        },
+        {
+          "item": 228759,
+          "name": "Eskhandar's Collar"
         }
       ]
     }

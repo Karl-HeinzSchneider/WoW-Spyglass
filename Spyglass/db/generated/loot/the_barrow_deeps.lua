@@ -8,6 +8,8 @@ Data:AddBossLoot(3491, { -- Chillhowl
     { 278657 }, -- Deepwell Armguards
     { 279493 }, -- Chillhowl's Dominion
     { 278611 }, -- Legguards of Bitter Cold
+    { 18204 }, -- Eskhandar's Pelt
+    { 228360 }, -- #228360
 })
 
 Data:AddBossLoot(3486, { -- Elder Tangleclaw
@@ -17,6 +19,9 @@ Data:AddBossLoot(3486, { -- Elder Tangleclaw
     { 278960 }, -- Crown of the Blackmaw
     { 278962 }, -- Omenfur Pelt
     { 278963 }, -- Totem of Elders
+    { 278947 }, -- Hands of the Ancestors
+    { 278959 }, -- Skyhowl Spaulder
+    { 278961 }, -- Earthshaker Sabatons
 })
 
 Data:AddBossLoot(3489, { -- Khalith the Dreadspinner
@@ -26,10 +31,16 @@ Data:AddBossLoot(3489, { -- Khalith the Dreadspinner
     { 278938 }, -- Venomclasp Gauntlets
     { 278939 }, -- The Hanging Thread
     { 278942 }, -- Gravesilk Mantle
+    { 278935 }, -- Scarletfang Vest
 })
 
 Data:AddBossLoot(3483, { -- Well of Sorrow
     { 278932 }, -- Undertow Legplates
+    { 278928 }, -- Manaflow Bracers
+    { 278929 }, -- Moonmist Mask
+    { 278930 }, -- Stillwater Striders
+    { 278931 }, -- Breastplate of the Drowned Moon
+    { 278933 }, -- Riptide Pendant
 })
 
 Data:AddBossLoot(3484, { -- Amethrax
@@ -37,8 +48,12 @@ Data:AddBossLoot(3484, { -- Amethrax
     { 278914 }, -- Crystalheart Skullcap
     { 278920 }, -- Talusguard Legplates
     { 278921 }, -- Ring of Violet Diamonds
+    { 278662 }, -- Garb of Endless Gleam
+    { 278919 }, -- Pulsewalker Boots
 })
 
 Data:AddTrashLoot(3052, {
     { 278992 }, -- Barrow Bastion
+    { 279511 }, -- Rootsilk Cuffs
+    { 279512 }, -- Ring of Feral Hunger
 })

@@ -26,6 +26,14 @@
         {
           "item": 278611,
           "name": "Legguards of Bitter Cold"
+        },
+        {
+          "item": 18204,
+          "name": "Eskhandar's Pelt"
+        },
+        {
+          "item": 228360,
+          "name": "Eskhandar's Pelt"
         }
       ]
     },
@@ -57,6 +65,18 @@
         {
           "item": 278963,
           "name": "Totem of Elders"
+        },
+        {
+          "item": 278947,
+          "name": "Hands of the Ancestors"
+        },
+        {
+          "item": 278959,
+          "name": "Skyhowl Spaulder"
+        },
+        {
+          "item": 278961,
+          "name": "Earthshaker Sabatons"
         }
       ]
     },
@@ -88,6 +108,10 @@
         {
           "item": 278942,
           "name": "Gravesilk Mantle"
+        },
+        {
+          "item": 278935,
+          "name": "Scarletfang Vest"
         }
       ]
     },
@@ -99,6 +123,26 @@
         {
           "item": 278932,
           "name": "Undertow Legplates"
+        },
+        {
+          "item": 278928,
+          "name": "Manaflow Bracers"
+        },
+        {
+          "item": 278929,
+          "name": "Moonmist Mask"
+        },
+        {
+          "item": 278930,
+          "name": "Stillwater Striders"
+        },
+        {
+          "item": 278931,
+          "name": "Breastplate of the Drowned Moon"
+        },
+        {
+          "item": 278933,
+          "name": "Riptide Pendant"
         }
       ]
     },
@@ -122,6 +166,14 @@
         {
           "item": 278921,
           "name": "Ring of Violet Diamonds"
+        },
+        {
+          "item": 278662,
+          "name": "Garb of Endless Gleam"
+        },
+        {
+          "item": 278919,
+          "name": "Pulsewalker Boots"
         }
       ]
     },
@@ -148,6 +200,14 @@
     {
       "item": 278992,
       "name": "Barrow Bastion"
+    },
+    {
+      "item": 279511,
+      "name": "Rootsilk Cuffs"
+    },
+    {
+      "item": 279512,
+      "name": "Ring of Feral Hunger"
     }
   ]
 }
