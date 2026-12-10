@@ -15,7 +15,9 @@ and the detailed descriptions live in `docs/`.
 
 - Start new work in a detached linked worktree from the latest remote base
   (`git worktree add --detach <path> <remote>/<base>`). Keep the original checkout available
-  for review and testing in GitHub Desktop.
+  for review and testing in GitHub Desktop. Run `npm ci --prefer-offline` once in the new
+  worktree to install locked dependencies. The tooling reads existing game tables and the XML
+  schema from the original checkout’s local data, so the worktree needs no cache copy or junction.
 - Commit while detached and publish directly to a descriptive remote `codex/` branch with
   `git push <remote> HEAD:refs/heads/<pr-head>`. Create the branch on GitHub only. Creating a
   local branch with the same name can block GitHub Desktop's first PR checkout.

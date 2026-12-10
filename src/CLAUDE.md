@@ -40,7 +40,7 @@ contributors write are in `docs/contributing.md`.
   `.contribute/data/config.json`.
 - `addons.ts` — `addonDirectories()`: every direct child of the root with a same-named `.toc` (no
   hard-coded list); `addonVersion`, `walkFiles`.
-- `wago.ts` — `fetchTable(table, build, locale)`: a wago.tools DB2 CSV, cached in `.cache/<build>/`.
+- `wago.ts` — `fetchTable(table, build, locale)`: a wago.tools DB2 CSV, cached in `.cache/<build>/` with read access to the original checkout’s cache.
 - `reference.ts` — `Reference`, everything read from the game tables and the scans: instances,
   encounters (`ENCOUNTER_DIFFICULTIES`), recipes, factions, scanned items, per-locale name
   tables; `refreshItemNames`, `relinkRecipes`, `nameOf()`.
