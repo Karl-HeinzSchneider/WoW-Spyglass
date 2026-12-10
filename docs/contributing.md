@@ -8,12 +8,17 @@ in [API.md](API.md), the rules between the addons in [architecture.md](architect
 
 ## Setup
 
-- Node 20+, then `npm install` once in the repository root.
+- Node 20+, then `npm ci --prefer-offline` once in each checkout or linked worktree.
 - A Lua 5.1 `luac` on PATH, for `npm run check:lua`.
-- Optional: Python 3 with `lxml` and Blizzard's exported interface code in
-  `../_data/BlizzardInterfaceCode/` (from `/run ExportInterfaceFiles("code")`), for
-  `npm run check:xml`; the check is skipped without them. Python 3 with Pillow for boss
-  pictures ([tools/portrait/README.md](../tools/portrait/README.md)).
+- Optional: Python 3 with `lxml` and Blizzard's exported interface code (from
+  `/run ExportInterfaceFiles("code")`) for `npm run check:xml`. Set `WOW_INTERFACE_CODE_DIR` to
+  the export directory, or place the export in `../_data/BlizzardInterfaceCode/` or
+  `../_data/wow_forever/` relative to the primary checkout. The check skips with a message
+  when neither default location has the schema. An invalid configured path fails the check.
+- Python 3 with Pillow for boss pictures ([tools/portrait/README.md](../tools/portrait/README.md)).
+
+Linked worktrees share the primary checkout's `.cache/<build>/` for game tables. Each worktree
+installs its own dependencies from the lockfile using npm's existing download cache.
 - Link the addons into your client once:
   `npm run dev:link -- "<World of Warcraft>/_classic_beta_/Interface/AddOns"` (or set
   `WOW_ADDONS_DIR`). After that, edit and `/reload`; `/sg` opens the window.

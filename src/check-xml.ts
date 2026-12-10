@@ -2,20 +2,22 @@ import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { spawnSync } from "node:child_process";
 import { requireAddons } from "./addons.js";
-import { ROOT } from "./config.js";
+import { PRIMARY_CHECKOUT } from "./config.js";
 
-const schema = resolve(
-  ROOT,
-  "..",
-  "_data",
-  "BlizzardInterfaceCode",
-  "Interface",
-  "AddOns",
-  "Blizzard_SharedXML",
-  "UI.xsd",
-);
-if (!existsSync(schema)) {
-  console.log("XML validation skipped: ../_data/BlizzardInterfaceCode is not installed");
+const exportPath = process.env.WOW_INTERFACE_CODE_DIR;
+const exportDirs = exportPath
+  ? [resolve(exportPath)]
+  : ["BlizzardInterfaceCode", "wow_forever"].map((name) => resolve(PRIMARY_CHECKOUT, "..", "_data", name));
+const schema = exportDirs
+  .map((dir) => resolve(dir, "Interface", "AddOns", "Blizzard_SharedXML", "UI.xsd"))
+  .find((file) => existsSync(file));
+if (!schema) {
+  const message = `Blizzard UI.xsd not found in ${exportDirs.join(" or ")}`;
+  if (exportPath) {
+    console.error(message);
+    process.exit(1);
+  }
+  console.log(`XML validation skipped: ${message}`);
   process.exit(0);
 }
 

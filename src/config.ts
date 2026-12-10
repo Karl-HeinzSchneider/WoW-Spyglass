@@ -1,3 +1,4 @@
+import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -6,7 +7,14 @@ import { fileURLToPath } from "node:url";
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 export const CONTRIBUTE_DIR = resolve(ROOT, ".contribute");
 export const DATA_DIR = resolve(CONTRIBUTE_DIR, "data");
-export const CACHE_DIR = resolve(ROOT, ".cache");
+const gitCommonDir = spawnSync("git", ["rev-parse", "--path-format=absolute", "--git-common-dir"], {
+  cwd: ROOT,
+  encoding: "utf-8",
+});
+const commonDir = gitCommonDir.status === 0 ? gitCommonDir.stdout.trim() : "";
+// Standard clones and their linked worktrees share the original checkout's local data.
+export const PRIMARY_CHECKOUT = commonDir.endsWith("/.git") || commonDir.endsWith("\\.git") ? dirname(commonDir) : ROOT;
+export const CACHE_DIR = resolve(PRIMARY_CHECKOUT, ".cache");
 export const OUTPUT_DIR = resolve(ROOT, "Spyglass", "db", "generated");
 export const LOCALE_OUTPUT_DIR = resolve(ROOT, "Spyglass_Locale", "db", "generated");
 export const DATABASE_OUTPUT_DIR = resolve(ROOT, "Spyglass_Database", "db", "generated");

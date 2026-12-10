@@ -1,4 +1,5 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { randomUUID } from "node:crypto";
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { parse } from "csv-parse/sync";
 import { CACHE_DIR } from "./config.js";
@@ -41,7 +42,14 @@ export async function fetchTable(
       throw new Error(`${url}: response is not a CSV table (build or table name wrong?)`);
     }
     mkdirSync(dir, { recursive: true });
-    writeFileSync(file, text, "utf-8");
+    // Another worktree can read this cache while a download is being saved.
+    const temp = `${file}.${randomUUID()}.tmp`;
+    try {
+      writeFileSync(temp, text, "utf-8");
+      renameSync(temp, file);
+    } finally {
+      rmSync(temp, { force: true });
+    }
   }
   const columns = fields ? (headers: string[]) => headers.map((name) => (fields.includes(name) ? name : false)) : true;
   return parse(readFileSync(file, "utf-8"), { columns, skip_empty_lines: true }) as Table;
