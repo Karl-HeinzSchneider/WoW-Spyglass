@@ -1,21 +1,29 @@
 import { existsSync } from "node:fs";
-import { resolve } from "node:path";
+import { dirname, resolve } from "node:path";
 import { spawnSync } from "node:child_process";
 import { requireAddons } from "./addons.js";
 import { ROOT } from "./config.js";
 
-const schema = resolve(
-  ROOT,
-  "..",
-  "_data",
-  "BlizzardInterfaceCode",
-  "Interface",
-  "AddOns",
-  "Blizzard_SharedXML",
-  "UI.xsd",
-);
-if (!existsSync(schema)) {
-  console.log("XML validation skipped: ../_data/BlizzardInterfaceCode is not installed");
+const schemaPath = "Interface/AddOns/Blizzard_SharedXML/UI.xsd";
+const configuredSchema = process.env.WOW_UI_SCHEMA;
+const commonDir = spawnSync("git", ["rev-parse", "--path-format=absolute", "--git-common-dir"], {
+  cwd: ROOT,
+  encoding: "utf-8",
+});
+const checkout = commonDir.status === 0 ? dirname(commonDir.stdout.trim()) : ROOT;
+const schema = configuredSchema
+  ? resolve(configuredSchema)
+  : [
+      resolve(checkout, "../_data/BlizzardInterfaceCode", schemaPath),
+      resolve(checkout, "../BlizzardInterfaceCode", schemaPath),
+    ].find(existsSync);
+
+if (configuredSchema && !existsSync(resolve(configuredSchema))) {
+  console.error(`WOW_UI_SCHEMA does not exist: ${resolve(configuredSchema)}`);
+  process.exit(1);
+}
+if (!schema) {
+  console.log("XML schema validation skipped: UI.xsd was not found. Set WOW_UI_SCHEMA to its path.");
   process.exit(0);
 }
 
@@ -27,7 +35,11 @@ const script = [
   "files = [p for root in sys.argv[2:] for p in Path(root).rglob('*.xml')]",
   "failed = []",
   "for path in files:",
-  "    doc = etree.parse(str(path))",
+  "    try:",
+  "        doc = etree.parse(str(path))",
+  "    except etree.XMLSyntaxError as error:",
+  "        failed.append(f'{path}: {error}')",
+  "        continue",
   "    if not schema.validate(doc): failed.append(f'{path}: {schema.error_log.last_error}')",
   "print(f'XML schema OK ({len(files)} files)' if not failed else '\\n'.join(failed))",
   "raise SystemExit(1 if failed else 0)",

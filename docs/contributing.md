@@ -10,10 +10,12 @@ in [API.md](API.md), the rules between the addons in [architecture.md](architect
 
 - Node 20+, then `npm install` once in the repository root.
 - A Lua 5.1 `luac` on PATH, for `npm run check:lua`.
-- Optional: Python 3 with `lxml` and Blizzard's exported interface code in
-  `../_data/BlizzardInterfaceCode/` (from `/run ExportInterfaceFiles("code")`), for
-  `npm run check:xml`; the check is skipped without them. Python 3 with Pillow for boss
-  pictures ([tools/portrait/README.md](../tools/portrait/README.md)).
+- Optional: Python 3 with `lxml` and Blizzard's `UI.xsd`, for `npm run check:xml`. Set
+  `WOW_UI_SCHEMA` to the schema file, or place a schema tree in `../_data/BlizzardInterfaceCode/`
+  or `../BlizzardInterfaceCode/` relative to the original checkout. Linked worktrees use the
+  same lookup. A Forever interface export can contain reference XML without the XSD. If
+  no schema is configured or found, the check prints a skip notice. Python 3 with Pillow
+  is used for boss pictures ([tools/portrait/README.md](../tools/portrait/README.md)).
 - Link the addons into your client once:
   `npm run dev:link -- "<World of Warcraft>/_classic_beta_/Interface/AddOns"` (or set
   `WOW_ADDONS_DIR`). After that, edit and `/reload`; `/sg` opens the window.
