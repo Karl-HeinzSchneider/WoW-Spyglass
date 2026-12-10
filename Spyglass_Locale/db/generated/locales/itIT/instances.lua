@@ -43,10 +43,12 @@ Data:AddNames("itIT", "instances", {
     [2959] = "City of Dalaran",
     [2970] = "The Drowned City",
     [2974] = "Blackmaw Hold",
+    [2981] = "Hyjal Summit",
     [2994] = "Alcaz Prison",
     [2998] = "Excavation Site: Wetlands",
     [2999] = "Ruins of Lordaeron",
     [3001] = "The Shaper's Terrace",
     [3039] = "Krol'dok Stronghold",
+    [3052] = "The Barrow Deeps",
     [3065] = "The Hall of Thanes",
 })

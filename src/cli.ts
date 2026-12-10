@@ -71,8 +71,8 @@ if (command === "import") {
 const fix = values.fix || command === "import";
 
 const config = loadConfig();
-const ref = await loadReference(config, { includeTranslations: command !== "check" }).catch(handleWagoError);
 const curated = loadCurated();
+const ref = await loadReference(config, { curated, includeTranslations: command !== "check" }).catch(handleWagoError);
 let dungeonLevels = loadDungeonLevels();
 const quests = loadQuests();
 const lists = loadLists();

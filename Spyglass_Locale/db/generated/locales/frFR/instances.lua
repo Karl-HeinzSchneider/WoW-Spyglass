@@ -43,10 +43,12 @@ Data:AddNames("frFR", "instances", {
     [2959] = "Cité de Dalaran",
     [2970] = "La cité Submergée",
     [2974] = "Repaire des Noiregueules",
+    [2981] = "Sommet d’Hyjal",
     [2994] = "Prison d’Alcaz",
     [2998] = "Excavations : les Paluns",
     [2999] = "Ruines de Lordaeron",
     [3001] = "La terrasse du Façonneur",
     [3039] = "Bastion Krol’dok",
+    [3052] = "Les profondeurs des Saisons",
     [3065] = "La salle des Thanes",
 })

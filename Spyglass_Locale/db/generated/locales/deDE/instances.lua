@@ -43,10 +43,12 @@ Data:AddNames("deDE", "instances", {
     [2959] = "Dalaran",
     [2970] = "Die Versunkene Stadt",
     [2974] = "Die Schwarzschlundfeste",
+    [2981] = "Hyjalgipfel",
     [2994] = "Gefängnis von Alcaz",
     [2998] = "Ausgrabungsstätte: Sumpfland",
     [2999] = "Ruinen von Lordaeron",
     [3001] = "Die Terrasse des Formers",
     [3039] = "Feste Krol'dok",
+    [3052] = "Die Tiefengrabhügel",
     [3065] = "Die Halle der Thanen",
 })

@@ -1,6 +1,6 @@
 -- Built-in module: Raids. Each instance is listed explicitly below (one `InstanceFolder` per
--- line) so only raids with curated loot show up; uncomment a line once its drops are in
--- .contribute/data/raids/*.json. Bosses and levels come from the item database (Spyglass/db/generated).
+-- line). Boss rosters, levels and loot are generated from the game tables and
+-- .contribute/data/raids/*.json.
 -- The list order is the display order.
 local SG = Spyglass
 
@@ -13,6 +13,8 @@ SG:RegisterModule({
     display = "tiles",
     getChildren = function()
         return {
+            SG.InstanceFolder(3052), -- The Barrow Deeps
+            SG.InstanceFolder(2981), -- Hyjal Summit
             SG.InstanceFolder(249), -- Onyxia's Lair
             -- SG.InstanceFolder(409), -- Molten Core
             -- SG.InstanceFolder(469), -- Blackwing Lair

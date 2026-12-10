@@ -18,6 +18,8 @@ export interface CuratedInstance {
   id?: number;
   /** Informational, filled by `fix`; for a file with an `id` it is the displayed name (no game table has it). */
   name?: string;
+  /** Completion achievement used to curate the boss roster when DungeonEncounter is empty for this raid. */
+  achievement?: number;
   /**
    * Shorter name the browser shows for the instance ("SM: Graveyard"): its tile, breadcrumbs and
    * page title, in every language. Tooltips and filters keep `name`.
@@ -419,6 +421,7 @@ export function serialize(d: CuratedInstance): string {
     map: d.map,
     id: d.id,
     name: d.name,
+    achievement: d.achievement,
     displayName: d.displayName,
     minLevel: d.minLevel,
     maxLevel: d.maxLevel,

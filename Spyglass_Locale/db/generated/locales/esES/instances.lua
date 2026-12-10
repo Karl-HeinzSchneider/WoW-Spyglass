@@ -43,10 +43,12 @@ Data:AddNames("esES", "instances", {
     [2959] = "Ciudad de Dalaran",
     [2970] = "La Ciudad Sumergida",
     [2974] = "Bastión Faucenegra",
+    [2981] = "Cima Hyjal",
     [2994] = "Prisión de Alcaz",
     [2998] = "Excavación: Los Humedales",
     [2999] = "Ruinas de Lordaeron",
     [3001] = "El Bancal del Creador",
     [3039] = "Bastión Krol'dok",
+    [3052] = "Cavernas del Túmulo",
     [3065] = "El Salón de los Feudales",
 })

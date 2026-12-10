@@ -1,0 +1,86 @@
+{
+  "map": 2981,
+  "name": "Hyjal Summit",
+  "achievement": 62034,
+  "minLevel": 60,
+  "encounters": [
+    {
+      "id": -249790,
+      "name": "Bandalar",
+      "npc": 249790,
+      "loot": []
+    },
+    {
+      "id": -250076,
+      "name": "Ancient of Decay",
+      "npc": 250076,
+      "loot": []
+    },
+    {
+      "id": 3339,
+      "name": "Time-Lost Battalion",
+      "loot": []
+    },
+    {
+      "id": 3340,
+      "name": "Sylvestris Dusksong",
+      "npc": 257638,
+      "loot": []
+    },
+    {
+      "id": -250070,
+      "name": "Old Gloomlurker",
+      "npc": 250070,
+      "loot": []
+    },
+    {
+      "id": 3345,
+      "name": "Gharalis the Abyssal",
+      "npc": 250075,
+      "loot": []
+    },
+    {
+      "id": -250077,
+      "name": "Kathris the Haunted",
+      "npc": 250077,
+      "loot": []
+    },
+    {
+      "id": -249787,
+      "name": "Anara Chillwind",
+      "npc": 249787,
+      "loot": []
+    },
+    {
+      "id": 3342,
+      "name": "Elder Minderel",
+      "npc": 253861,
+      "loot": []
+    },
+    {
+      "id": -250074,
+      "name": "Tracker Stillwind",
+      "npc": 250074,
+      "loot": []
+    },
+    {
+      "id": 3347,
+      "name": "Council of Thorns",
+      "npc": 250082,
+      "loot": []
+    },
+    {
+      "id": 3348,
+      "name": "Nythus the Dreambound",
+      "npc": 250078,
+      "loot": []
+    },
+    {
+      "id": -250079,
+      "name": "The Wild King",
+      "npc": 250079,
+      "loot": []
+    }
+  ],
+  "trash": []
+}
