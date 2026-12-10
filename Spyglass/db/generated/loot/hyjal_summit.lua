@@ -54,7 +54,7 @@ Data:AddBossLoot(3339, { -- Time-Lost Battalion
     { 278259 }, -- Phantom Commander Cloak
     { 278260 }, -- Wraithfang Knives
     { 278263 }, -- Spritewing Mantle
-    { 278268 }, -- #278268
+    { 278268 }, -- Girdle of Living Granite
     { 278218 }, -- Rumination
     { 278254 }, -- Footwraps of the Fallen Watch
     { 278255 }, -- Echoesworn Brigandine
