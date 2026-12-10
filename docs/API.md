@@ -315,7 +315,10 @@ Constructors (optional sugar):
   opens the same popup. A PvP reward's `upgradeFrom` links the upgrade to its base item.
   In a two-column folder, the upgraded set appears beside the base set.
   A set row may specify `setItems` to show only those pieces when multiple variants share a
-  set ID. A row's optional one-based `column` fixes its position in a multi-column list.
+  set ID. When a set row also specifies `raidSetItems`, the popup shows `setItems` in a
+  Crafted row above a Raid row with `raidSetItems`. Both rows use the supplied column
+  order, and a `false` entry in `setItems` leaves that column empty. A row's optional
+  one-based `column` fixes its position in a multi-column list.
 - `Spyglass.Log(fmt, ...)` — prefixed chat message
 - `Spyglass.LogAt(level, fmt, ...)` — threshold-aware diagnostic output using the core logger
 - `Spyglass.PlaceholderItem(name, quality, icon)` — hard-coded display data, for prototyping

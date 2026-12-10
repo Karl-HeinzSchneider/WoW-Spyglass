@@ -11,16 +11,21 @@ and the detailed descriptions live in `docs/`.
 - Make small, focused changes limited to what was asked.
 - Read each request carefully and account for its details and constraints.
 
-## Worktrees and pull requests
+## Worktrees, pull requests, and GitHub Desktop
 
-- Start every new task in a fresh linked Git worktree under `.worktrees/<task>/`. For new changes,
-  create a descriptive `codex/` branch from the latest remote base branch. Keep the original
-  checkout available for the user's review and testing.
-- Run the repository checks, push the task changes, and open a draft pull request for the user
-  to review. Share the PR link. For follow-up work, start the new worktree from the PR's current
-  remote head and update that PR.
-- After publishing, detach the task worktree at the published commit so the user can check out
-  the PR branch in the original checkout.
+- Start new work in a detached linked worktree from the latest remote base
+  (`git worktree add --detach <path> <remote>/<base>`). Keep the original checkout available
+  for review and testing in GitHub Desktop.
+- Commit while detached and publish directly to a descriptive remote `codex/` branch with
+  `git push <remote> HEAD:refs/heads/<pr-head>`. Create the branch on GitHub only. Creating a
+  local branch with the same name can block GitHub Desktop's first PR checkout.
+- Run the repository checks and open a draft PR. Share its link. Before handing it off, verify
+  the published commit, confirm the worktree remains detached at that commit, and confirm
+  publication created no matching local branch. The user can check out the PR in their
+  existing GitHub Desktop repository.
+- For follow-up work, start detached from the PR's current remote head and push to the same
+  PR branch. Preserve the user's local branch and checkout so they can pull the update in
+  GitHub Desktop.
 
 ## What this is
 
