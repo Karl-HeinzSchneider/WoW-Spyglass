@@ -11,7 +11,36 @@
       "id": 1084,
       "name": "Onyxia",
       "portrait": "Interface\\EncounterJournal\\UI-EJ-BOSS-Onyxia",
-      "loot": []
+      "loot": [
+        {
+          "item": 278553,
+          "name": "Prestor's Stride"
+        },
+        {
+          "item": 279031,
+          "name": "Corrupted Helm of the Warden"
+        },
+        {
+          "item": 279032,
+          "name": "Corrupted Helm of the Sentinel"
+        },
+        {
+          "item": 279033,
+          "name": "Corrupted Helm of the Harbinger"
+        },
+        {
+          "item": 17064,
+          "name": "Shard of the Scale"
+        },
+        {
+          "item": 17068,
+          "name": "Deathbringer"
+        },
+        {
+          "item": 17075,
+          "name": "Vis'kag the Bloodletter"
+        }
+      ]
     }
   ],
   "trash": []

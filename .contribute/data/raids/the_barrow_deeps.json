@@ -10,7 +10,16 @@
       "id": 3491,
       "name": "Chillhowl",
       "npc": 259867,
-      "loot": []
+      "loot": [
+        {
+          "item": 278555,
+          "name": "Deepscar Knucklebreaker"
+        },
+        {
+          "item": 278657,
+          "name": "Deepwell Armguards"
+        }
+      ]
     },
     {
       "id": 3486,
@@ -34,7 +43,12 @@
       "id": 3484,
       "name": "Amethrax",
       "npc": 259907,
-      "loot": []
+      "loot": [
+        {
+          "item": 278918,
+          "name": "Gemcutter's Grips"
+        }
+      ]
     },
     {
       "id": 3487,
@@ -55,5 +69,10 @@
       "loot": []
     }
   ],
-  "trash": []
+  "trash": [
+    {
+      "item": 278992,
+      "name": "Barrow Bastion"
+    }
+  ]
 }
