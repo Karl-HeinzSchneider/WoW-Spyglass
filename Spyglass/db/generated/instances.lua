@@ -449,7 +449,7 @@ Data:AddInstance(249, {
     entrance = { 1445, 53, 77 },
     bosses = { 1084 },
 })
-Data:AddBoss(1084, { instanceID = 249, order = 0, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Onyxia" }) -- Onyxia
+Data:AddBoss(1084, { instanceID = 249, order = 0, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Onyxia", quests = { 7509 } }) -- Onyxia
 
 -- Scholomance
 Data:AddInstance(289, {

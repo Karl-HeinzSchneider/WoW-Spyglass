@@ -24,3 +24,9 @@ Data:AddBossLoot(1084, { -- Onyxia
     { 228162 }, -- Deceit
     { 228165 }, -- Dragonslayer's Javelin
 })
+
+Data:AddQuests(249, {
+    { id = 7509, name = "The Forging of Quel'Serrar", side = "Both", requiredLevel = 60, objective = "Heat the Unfired Ancient Blade in Onyxia's breath, then drive it into her corpse to temper it.", requires = { { id = 7508, name = "The Forging of Quel'Serrar" } }, start = { description = "Athenaeum, Dire Maul", npc = "Lorekeeper Lydros" }, turnIn = { description = "Athenaeum, Dire Maul", npc = "Lorekeeper Lydros" }, items = {
+        { 18348 }, -- Quel'Serrar
+    } },
+})

@@ -76,24 +76,6 @@ local function bossInfo(boss)
     return #parts > 0 and table.concat(parts, " ") or nil
 end
 
--- A boss folder: its loot in two auto-grouped columns. For lists that draw their entries as
--- cards it carries the boss's portrait, level/type, drops of interest and quests.
----@param bossID integer
----@return Spyglass.Node
-function api.BossFolder(bossID)
-    local boss = Data:GetBoss(bossID)
-    return api.Folder(Data:GetBossName(bossID), ICON_BOSS, api.BossLootEntries(bossID), {
-        columns = 2,
-        groupBy = "auto",
-        portrait = boss and boss.portrait,
-        portraitDisplayID = boss and boss.displayID,
-        info = bossInfo(boss),
-        infoRight = bossInterestText(bossID),
-        quests = boss and boss.quests,
-        meta = { bossID = bossID },
-    })
-end
-
 -- "1 drop" / "3 drops": how much an instance's own card has to show, nil when it has nothing.
 ---@param count integer
 ---@param singular string
@@ -213,8 +195,9 @@ end
 
 ---@param quest Spyglass.Quest
 ---@param mainQuest? Spyglass.Quest
+---@param starter? Spyglass.QuestEndpoint
 ---@return Spyglass.PanelWidget[]
-local function questPanel(quest, mainQuest)
+local function questPanel(quest, mainQuest, starter)
     local panel = {}
     if mainQuest then
         panel[#panel + 1] = {
@@ -223,6 +206,9 @@ local function questPanel(quest, mainQuest)
                 view:Back()
             end,
         }
+    end
+    if starter and starter.item then
+        addQuestEndpoint(panel, "Quest chain starts with", "Show start on map", starter)
     end
     panel[#panel + 1] = { header = "Objective" }
     panel[#panel + 1] = { text = quest.objective or "No objective recorded yet." }
@@ -264,6 +250,7 @@ end
 ---@return Spyglass.Node
 local function questPage(quest, mainQuest)
     local info = questInfo(quest)
+    local prerequisites = mainQuest and {} or questPrerequisites(quest)
     local items = {}
     for _, row in ipairs(quest.items) do
         items[#items + 1] = { itemID = row[1], chance = row[2] }
@@ -272,14 +259,13 @@ local function questPage(quest, mainQuest)
     entry.name = Data:GetQuestName(quest.id)
     entry.description = quest.description or quest.objective or "No description recorded yet."
     entry.columns = 2
-    entry.panel = questPanel(quest, mainQuest)
+    entry.panel = questPanel(quest, mainQuest, prerequisites[1] and prerequisites[1].start)
     local details = api.QuestEntry(quest.id, items, info)
     if mainQuest then
         entry.children = { details }
         return entry
     end
 
-    local prerequisites = questPrerequisites(quest)
     local followUps = {}
     for _, id in ipairs(quest.followUps or {}) do
         local followUp = Data:GetQuest(id)
@@ -336,6 +322,54 @@ local function questPage(quest, mainQuest)
         return children
     end
     return entry
+end
+
+-- Raid loot includes the reward rows for quests attached to the listed bosses.
+---@param entries Spyglass.Node[]
+---@param bossIDs integer[]
+local function addRaidQuestRewards(entries, bossIDs)
+    local rewards, seen = {}, {}
+    for _, bossID in ipairs(bossIDs) do
+        local boss = Data:GetBoss(bossID)
+        for _, questID in ipairs(boss and boss.quests or {}) do
+            local quest = Data:GetQuest(questID)
+            if quest and not seen[questID] then
+                seen[questID] = true
+                for _, row in ipairs(quest.items) do
+                    local reward = questPage(quest)
+                    reward.quest = nil
+                    reward.itemID = row[1]
+                    reward.name = Data:GetItemName(row[1])
+                    rewards[#rewards + 1] = reward
+                end
+            end
+        end
+    end
+    if #rewards > 0 then
+        entries[#entries + 1] = api.Subheader(QUESTS_LABEL or "Quests", rewards)
+    end
+end
+
+-- A boss folder carries the boss's loot, portrait, level/type, drops of interest and quests.
+---@param bossID integer
+---@return Spyglass.Node
+function api.BossFolder(bossID)
+    local boss = Data:GetBoss(bossID)
+    local instance = boss and Data:GetInstance(boss.instanceID)
+    local entries = api.BossLootEntries(bossID)
+    if instance and instance.type == "raid" then
+        addRaidQuestRewards(entries, { bossID })
+    end
+    return api.Folder(Data:GetBossName(bossID), ICON_BOSS, entries, {
+        columns = 2,
+        groupBy = "auto",
+        portrait = boss and boss.portrait,
+        portraitDisplayID = boss and boss.displayID,
+        info = bossInfo(boss),
+        infoRight = bossInterestText(bossID),
+        quests = boss and boss.quests,
+        meta = { bossID = bossID },
+    })
 end
 
 -- The dungeon's quest page: one clickable banner per quest, sorted by level. The reward items
@@ -414,11 +448,14 @@ local function allBossesFolder(instanceID, instance)
             description = "Help out: add the bosses' loot in the repository's .contribute folder.",
         })
     end
+    if instance.type == "raid" then
+        addRaidQuestRewards(entries, instance.bosses)
+    end
     return api.Folder("All Bosses", ICON_BOSS, entries, {
         columns = 2,
         groupBy = "auto",
         info = countText(count, "drop", "drops"),
-        description = "Everything the bosses here drop, on one page.",
+        description = "Loot from all bosses in this instance.",
         meta = { instanceID = instanceID, allBosses = true },
     })
 end

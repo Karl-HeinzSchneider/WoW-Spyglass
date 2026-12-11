@@ -466,7 +466,7 @@ function SpyglassListRowMixin:OnClick(button)
     local node = self.node
     if button == "RightButton" then
         self.view:Back()
-    elseif app.api.IsFolder(node) then
+    elseif not node.itemID and app.api.IsFolder(node) then
         self.view:Push(node)
     elseif node.itemID and IsAltKeyDown() then
         -- Alt-click adds the item to the active list or removes it; the window redraws the badges
@@ -480,6 +480,8 @@ function SpyglassListRowMixin:OnClick(button)
     elseif self.link and HandleModifiedItemClick(self.link) then
         -- Shift-click linked to chat, ctrl-click previewed in the dressing room, etc.
         return
+    elseif app.api.IsFolder(node) then
+        self.view:Push(node)
     elseif node.meta and type(node.meta.spell) == "number" and Data:GetRecipe(node.meta.spell) then
         -- A recipe: the popup with what it makes, what teaches it and what it needs.
         app.ui.recipePopup:Toggle(node, self)
@@ -2443,7 +2445,7 @@ function SpyglassViewMixin:BuildElements(node)
         if entry.hidden then
             return false
         end
-        if app.api.IsFolder(entry) then
+        if not entry.itemID and app.api.IsFolder(entry) then
             if folderTest and not folderTest(entry) then
                 return false
             end

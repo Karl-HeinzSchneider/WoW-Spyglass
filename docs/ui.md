@@ -202,6 +202,9 @@ faction. It shows one
 banner per visible quest, with Alliance and/or Horde emblems
 directly left of a compact, fixed-width XP display. Values below 100,000 keep their full number;
 larger values use `k` (for example, `100k`). Its reward rows appear on the opened quest page.
+Raid boss and All Bosses loot pages list rewards from quests attached to the bosses under **Quests**.
+Clicking a reward there opens its quest page. If the first prerequisite starts from an item, the
+quest page shows that item at the top of the right pane.
 If a quest has prequests, its banner shows completed/total prequests before the objective (for
 example, `Prequests 1/2`). That page shows the quest title and objective, start and turn-in
 sources with optional endpoint info text, starting items with their icon and tooltip, optional
