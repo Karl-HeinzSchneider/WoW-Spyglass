@@ -43,6 +43,7 @@ Data:AddBossLoot(-250076, { -- Ancient of Decay
     { 279484 }, -- Shawl of the Seventh Vision
     { 279486 }, -- Dynastic Breastplate
     { 278217 }, -- Wyr'raendor, the Rotcleaver
+    { 278216 }, -- Bulwark of Lost Seasons
 })
 
 Data:AddBossLoot(3339, { -- Time-Lost Battalion
@@ -62,6 +63,9 @@ Data:AddBossLoot(3339, { -- Time-Lost Battalion
     { 278257 }, -- Spiritbound Wristguards
     { 278258 }, -- Greathelm of the Colossus
     { 279489 }, -- Starcaller Cord
+    { 278498 }, -- #278498
+    { 278520 }, -- Moonscribe Trousers
+    { 278539 }, -- Astral Veil
 })
 
 Data:AddBossLoot(3340, { -- Sylvestris Dusksong
@@ -80,6 +84,7 @@ Data:AddBossLoot(3340, { -- Sylvestris Dusksong
     { 278294 }, -- Dusksong Dungarees
     { 278295 }, -- Girdle of Soothing Winds
     { 278296 }, -- Aerieguard Breastplate
+    { 278547 }, -- Nighthunt Signet
 })
 
 Data:AddBossLoot(-250070, { -- Old Gloomlurker
@@ -132,6 +137,8 @@ Data:AddBossLoot(-250077, { -- Kathris the Haunted
     { 278449 }, -- Tunic of the Restless
     { 278229 }, -- Soulrip Staff
     { 278453 }, -- Whisperchain Amulet
+    { 278445 }, -- Vambraces of Bound Spirit
+    { 278474 }, -- Legplates of Mourning
 })
 
 Data:AddBossLoot(-249787, { -- Anara Chillwind
@@ -164,6 +171,8 @@ Data:AddBossLoot(3342, { -- Elder Minderel
     { 278319 }, -- Leggings of the White Summit
     { 278320 }, -- Waistband of Ala'ro
     { 278542 }, -- Dreamsap Wristguards
+    { 278313 }, -- Cowl of Winter's Grace
+    { 278541 }, -- Vest of Unshackled Beasts
 })
 
 Data:AddBossLoot(-250074, { -- Tracker Stillwind
@@ -175,10 +184,14 @@ Data:AddBossLoot(-250074, { -- Tracker Stillwind
     { 278390 }, -- Godhunter Grips
     { 278412 }, -- Cloak of the Unerring
     { 278389 }, -- Wildweave Pants
+    { 278502 }, -- #278502
 })
 
 Data:AddBossLoot(3347, { -- Council of Thorns
     { 278455 }, -- Footwraps of Serenity
+    { 278506 }, -- Ring of Root and Star
+    { 279488 }, -- Nightsaber Leggings
+    { 279490 }, -- Vanguard Greathelm
 })
 
 Data:AddBossLoot(3348, { -- Nythus the Dreambound
@@ -188,7 +201,6 @@ Data:AddBossLoot(3348, { -- Nythus the Dreambound
     { 278429 }, -- Dreambound Husk
     { 278461 }, -- Secare'alas, Edge of Shattering Skies
     { 278473 }, -- Sky-Shorn Bracers
-    { 278474 }, -- Legplates of Mourning
     { 278475 }, -- Gorget of Remorse
     { 278464 }, -- Gloves of Bitter Service
 })
@@ -198,4 +210,15 @@ Data:AddBossLoot(-250079, { -- The Wild King
     { 279025 }, -- Corrupted Chestguard of the Sentinel
     { 279026 }, -- Corrupted Chestguard of the Harbinger
     { 280213 }, -- Darkened Apotheosis Signet
+    { 278488 }, -- #278488
+    { 278477 }, -- Sorlandris, Branch of a Thousand Shapes
+})
+
+Data:AddTrashLoot(2981, {
+    { 279514 }, -- Springtide Sash
+    { 279515 }, -- Howling Peak Helm
+    { 279516 }, -- Overgrowth Leggings
+    { 279517 }, -- Frost Giant Belt
+    { 279518 }, -- Nordrassil's Ward
+    { 279513 }, -- Dream's Divide
 })

@@ -165,6 +165,10 @@
         {
           "item": 278217,
           "name": "Wyr'raendor, the Rotcleaver"
+        },
+        {
+          "item": 278216,
+          "name": "Bulwark of Lost Seasons"
         }
       ]
     },
@@ -237,6 +241,18 @@
         {
           "item": 279489,
           "name": "Starcaller Cord"
+        },
+        {
+          "item": 278498,
+          "name": "Astraea's Promise"
+        },
+        {
+          "item": 278520,
+          "name": "Moonscribe Trousers"
+        },
+        {
+          "item": 278539,
+          "name": "Astral Veil"
         }
       ]
     },
@@ -306,6 +322,10 @@
         {
           "item": 278296,
           "name": "Aerieguard Breastplate"
+        },
+        {
+          "item": 278547,
+          "name": "Nighthunt Signet"
         }
       ]
     },
@@ -505,6 +525,14 @@
         {
           "item": 278453,
           "name": "Whisperchain Amulet"
+        },
+        {
+          "item": 278445,
+          "name": "Vambraces of Bound Spirit"
+        },
+        {
+          "item": 278474,
+          "name": "Legplates of Mourning"
         }
       ]
     },
@@ -627,6 +655,14 @@
         {
           "item": 278542,
           "name": "Dreamsap Wristguards"
+        },
+        {
+          "item": 278313,
+          "name": "Cowl of Winter's Grace"
+        },
+        {
+          "item": 278541,
+          "name": "Vest of Unshackled Beasts"
         }
       ]
     },
@@ -668,6 +704,10 @@
         {
           "item": 278389,
           "name": "Wildweave Pants"
+        },
+        {
+          "item": 278502,
+          "name": "Stillwind's Bindings"
         }
       ]
     },
@@ -679,6 +719,18 @@
         {
           "item": 278455,
           "name": "Footwraps of Serenity"
+        },
+        {
+          "item": 278506,
+          "name": "Ring of Root and Star"
+        },
+        {
+          "item": 279488,
+          "name": "Nightsaber Leggings"
+        },
+        {
+          "item": 279490,
+          "name": "Vanguard Greathelm"
         }
       ]
     },
@@ -714,10 +766,6 @@
           "name": "Sky-Shorn Bracers"
         },
         {
-          "item": 278474,
-          "name": "Legplates of Mourning"
-        },
-        {
           "item": 278475,
           "name": "Gorget of Remorse"
         },
@@ -749,9 +797,42 @@
         {
           "item": 280213,
           "name": "Darkened Apotheosis Signet"
+        },
+        {
+          "item": 278488,
+          "name": "Thaloruun, Crown of the Wild King"
+        },
+        {
+          "item": 278477,
+          "name": "Sorlandris, Branch of a Thousand Shapes"
         }
       ]
     }
   ],
-  "trash": []
+  "trash": [
+    {
+      "item": 279514,
+      "name": "Springtide Sash"
+    },
+    {
+      "item": 279515,
+      "name": "Howling Peak Helm"
+    },
+    {
+      "item": 279516,
+      "name": "Overgrowth Leggings"
+    },
+    {
+      "item": 279517,
+      "name": "Frost Giant Belt"
+    },
+    {
+      "item": 279518,
+      "name": "Nordrassil's Ward"
+    },
+    {
+      "item": 279513,
+      "name": "Dream's Divide"
+    }
+  ]
 }

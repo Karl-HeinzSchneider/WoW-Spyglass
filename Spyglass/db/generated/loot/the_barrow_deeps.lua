@@ -50,6 +50,9 @@ Data:AddBossLoot(3483, { -- Well of Sorrow
     { 278931 }, -- Breastplate of the Drowned Moon
     { 278933 }, -- Riptide Pendant
     { 278661 }, -- Hexcalibur
+    { 279495 }, -- #279495
+    { 278667 }, -- Sorrow's Reflection
+    { 278927 }, -- Purified Loop
 })
 
 Data:AddBossLoot(3484, { -- Amethrax
@@ -61,6 +64,8 @@ Data:AddBossLoot(3484, { -- Amethrax
     { 278919 }, -- Pulsewalker Boots
     { 278614 }, -- Strataspike
     { 278658 }, -- Crystalline Rampart
+    { 279494 }, -- Vambraces of Echoing Stone
+    { 278663 }, -- Cabochon-Stitched Leggings
 })
 
 Data:AddTrashLoot(3052, {

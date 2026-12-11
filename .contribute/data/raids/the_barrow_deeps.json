@@ -186,6 +186,18 @@
         {
           "item": 278661,
           "name": "Hexcalibur"
+        },
+        {
+          "item": 279495,
+          "name": "Leggings of Overwhelming Power"
+        },
+        {
+          "item": 278667,
+          "name": "Sorrow's Reflection"
+        },
+        {
+          "item": 278927,
+          "name": "Purified Loop"
         }
       ]
     },
@@ -227,6 +239,14 @@
         {
           "item": 278658,
           "name": "Crystalline Rampart"
+        },
+        {
+          "item": 279494,
+          "name": "Vambraces of Echoing Stone"
+        },
+        {
+          "item": 278663,
+          "name": "Cabochon-Stitched Leggings"
         }
       ]
     },
