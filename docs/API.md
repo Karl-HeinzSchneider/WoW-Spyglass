@@ -267,7 +267,8 @@ Constructors (optional sugar):
 - `Spyglass.Custom({ name, icon, description, quality, category, tooltip, onClick })`
 - `Spyglass.InstanceFolders(type)` — folders for every DB instance of `type` (`"dungeon"` / `"raid"`)
 - `Spyglass.InstanceFolder(instanceID)` / `Spyglass.BossFolder(bossID)` / `Spyglass.BossLootEntries(bossID)` —
-  DB-backed folders: instance → bosses → drops with `chance`
+  DB-backed folders: instance → bosses → drops with `chance`. Raid boss and All Bosses folders also show
+  rewards from quests attached to their bosses. `BossLootEntries` returns the drops.
 - `Spyglass.TrashFolder(instanceID)` / `Spyglass.TrashLootEntries(instanceID)` — the instance's
   trash card and its drops: what the enemies between the bosses drop (`Data:GetTrashLoot`), auto-grouped
   like a boss's loot and with the drop count as `info`

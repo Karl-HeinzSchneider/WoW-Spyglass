@@ -375,13 +375,52 @@
       "objective": "Return Nostro's Compendium of Dragon Slaying to the Athenaeum.",
       "description": "Warriors and Paladins. Lydros then gives The Forging of Quel'Serrar, which is finished in Onyxia's Lair.",
       "start": {
-        "description": "Nostro's Compendium of Dragon Slaying (rare Dire Maul drop)"
+        "item": 18401,
+        "description": "Rare drop in Dire Maul."
       },
       "turnIn": {
         "npc": "Lorekeeper Lydros",
         "description": "Athenaeum, Dire Maul"
       },
       "items": []
+    },
+    {
+      "id": 7508,
+      "name": "The Forging of Quel'Serrar",
+      "side": "Both",
+      "requiredLevel": 60,
+      "objective": "Give the Dull and Flat Elven Blade to Lorekeeper Lydros.",
+      "requires": [7507],
+      "start": {
+        "item": 18513
+      },
+      "turnIn": {
+        "npc": "Lorekeeper Lydros",
+        "description": "Athenaeum, Dire Maul"
+      },
+      "items": []
+    },
+    {
+      "id": 7509,
+      "name": "The Forging of Quel'Serrar",
+      "side": "Both",
+      "requiredLevel": 60,
+      "objective": "Heat the Unfired Ancient Blade in Onyxia's breath, then drive it into her corpse to temper it.",
+      "requires": [7508],
+      "start": {
+        "npc": "Lorekeeper Lydros",
+        "description": "Athenaeum, Dire Maul"
+      },
+      "turnIn": {
+        "npc": "Lorekeeper Lydros",
+        "description": "Athenaeum, Dire Maul"
+      },
+      "items": [
+        {
+          "item": 18348,
+          "name": "Quel'Serrar"
+        }
+      ]
     },
     {
       "id": 7703,

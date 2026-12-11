@@ -11,6 +11,7 @@
       "id": 1084,
       "name": "Onyxia",
       "portrait": "Interface\\EncounterJournal\\UI-EJ-BOSS-Onyxia",
+      "quests": [7509],
       "loot": [
         {
           "item": 278553,
@@ -91,5 +92,6 @@
       ]
     }
   ],
-  "trash": []
+  "trash": [],
+  "quests": [7509]
 }
