@@ -107,6 +107,7 @@ Data:AddBossLoot(233, { -- Warder Stilgiss
     { 22241, 0.257 }, -- Dark Warder's Pauldrons
     { 11755 }, -- Verek's Collar
     { 22242 }, -- Verek's Leash
+    { 276884 }, -- Verek's Loyal Wraps
 })
 
 Data:AddBossLoot(234, { -- Fineous Darkvire
@@ -114,6 +115,7 @@ Data:AddBossLoot(234, { -- Fineous Darkvire
     { 11842, 0.228 }, -- Lead Surveyor's Mantle
     { 11839, 0.211 }, -- Chief Architect's Monocle
     { 22223, 0.228 }, -- Foreman's Head Protector
+    { 11840 }, -- Master Builder's Shirt
 })
 
 Data:AddBossLoot(235, { -- Bael'Gar
@@ -289,7 +291,7 @@ Data:AddQuests(230, {
         { 12038 }, -- Lagrave's Seal
         { 270119 }, -- Dark Iron Signet
     } },
-    { id = 4322, name = "Jail Break!", side = "Alliance", requiredLevel = 50, xp = 13950, objective = "Help Marshal Windsor get his gear back and free his friends. Return to Marshal Maxwell if you succeed.", description = "Escort Marshal Windsor through the prison. Clear the patrols first and have everyone ready before you start.", requires = { { id = 4282, name = "A Shred of Hope" } }, start = { description = "Blackrock Depths", npc = "Marshal Windsor" }, turnIn = { description = "Morgan's Vigil, Burning Steppes", npc = "Marshal Maxwell" }, items = {
+    { id = 4322, name = "Jail Break!", side = "Alliance", requiredLevel = 50, xp = 13950, objective = "Help Marshal Windsor get his gear back and free his friends. Return to Marshal Maxwell if you succeed.", description = "Escort Marshal Windsor through the prison. Clear the patrols first and have everyone ready before you start.", requires = { { id = 4282, name = "A Shred of Hope" } }, start = { description = "Blackrock Depths", npc = "Marshal Windsor" }, turnIn = { description = "Morgan's Vigil, Burning Steppes", location = { 1428, 84.6, 68.8 }, npc = "Marshal Maxwell" }, items = {
         { 12065 }, -- Ward of the Elements
         { 12061 }, -- Blade of Reckoning
         { 12062 }, -- Skilled Fighting Blade

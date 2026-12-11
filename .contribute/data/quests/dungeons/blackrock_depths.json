@@ -409,6 +409,7 @@
       "requiredLevel": 52,
       "xp": 7750,
       "objective": "Escort your prisoner, Grark Lorkrub, through Burning Steppes and through Blackrock Mountain to the Searing Gorge. You recall Lexlort mentioning that he would have his men waiting on the other side to take Grark into custody. You will also be required to hand over your Thorium Shackles to Lexlort.",
+      "description": "If you lose the shackles, ask the turn-in NPC for replacements.",
       "requires": [4122],
       "start": {
         "npc": "Grark Lorkrub",
@@ -417,6 +418,7 @@
       },
       "turnIn": {
         "npc": "Lexlort",
+        "location": [1418, 5.9, 47.6],
         "description": "Badlands"
       },
       "items": []
@@ -673,6 +675,7 @@
       },
       "turnIn": {
         "npc": "Magistrate Solomon",
+        "location": [1433, 24.9, 44.4],
         "description": "Redridge Mountains"
       },
       "items": []
@@ -687,11 +690,12 @@
       "requires": [4183],
       "start": {
         "npc": "Magistrate Solomon",
-        "location": [1433, 29.8, 44.6],
+        "location": [1433, 24.9, 44.4],
         "description": "Redridge Mountains"
       },
       "turnIn": {
         "npc": "Highlord Bolvar Fordragon",
+        "location": [1453, 80.2, 38.3],
         "description": "Stormwind"
       },
       "items": []
@@ -711,7 +715,7 @@
       },
       "turnIn": {
         "npc": "Highlord Bolvar Fordragon",
-        "location": [1453, 77.4, 18.8],
+        "location": [1453, 80.2, 38.3],
         "description": "Stormwind"
       },
       "items": []
@@ -731,6 +735,7 @@
       },
       "turnIn": {
         "npc": "Magistrate Solomon",
+        "location": [1433, 24.9, 44.4],
         "description": "Redridge Mountains"
       },
       "items": []
@@ -780,11 +785,12 @@
       "requires": [4186],
       "start": {
         "npc": "Magistrate Solomon",
-        "location": [1433, 29.8, 44.6],
+        "location": [1433, 24.9, 44.4],
         "description": "Redridge Mountains"
       },
       "turnIn": {
         "npc": "Marshal Maxwell",
+        "location": [1428, 84.6, 68.8],
         "description": "Burning Steppes"
       },
       "items": []
@@ -842,6 +848,7 @@
       },
       "turnIn": {
         "npc": "Marshal Maxwell",
+        "location": [1428, 84.6, 68.8],
         "description": "Burning Steppes"
       },
       "items": []
@@ -997,6 +1004,7 @@
       },
       "turnIn": {
         "npc": "Marshal Maxwell",
+        "location": [1428, 84.6, 68.8],
         "description": "Morgan's Vigil, Burning Steppes"
       },
       "items": [

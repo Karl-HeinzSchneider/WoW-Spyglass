@@ -346,4 +346,10 @@ Data:AddQuests(289, {
         { 20134 }, -- Skyfury Helm
         { 20133 }, -- Skyfury Gauntlets
     } },
+    { id = 5505, name = "The Key to Scholomance", side = "Alliance", requiredLevel = 55, xp = 9950, objective = "Speak with Alchemist Arbington at Chillwind Camp, Western Plaguelands, to receive the completed Skeleton Key.", description = "The Skeleton Key opens the Scholomance gate. You can enter without the key if the gate is already open.", requires = { { id = 5803, name = "Araj's Scarab" } }, start = { description = "Chillwind Camp, Western Plaguelands", location = { 1422, 42.6, 83.8 }, npc = "Alchemist Arbington" }, turnIn = { description = "Chillwind Camp, Western Plaguelands", location = { 1422, 42.6, 83.8 }, npc = "Alchemist Arbington" }, items = {
+        { 13704 }, -- Skeleton Key
+    } },
+    { id = 5511, name = "The Key to Scholomance", side = "Horde", requiredLevel = 55, xp = 9950, objective = "Speak with Apothecary Dithers at the Bulwark, Western Plaguelands, to receive the completed Skeleton Key.", description = "The Skeleton Key opens the Scholomance gate. You can enter without the key if the gate is already open.", requires = { { id = 5804, name = "Araj's Scarab" } }, start = { description = "The Bulwark, Tirisfal Glades", location = { 1420, 83.2, 69.2 }, npc = "Apothecary Dithers" }, turnIn = { description = "The Bulwark, Tirisfal Glades", location = { 1420, 83.2, 69.2 }, npc = "Apothecary Dithers" }, items = {
+        { 13704 }, -- Skeleton Key
+    } },
 })

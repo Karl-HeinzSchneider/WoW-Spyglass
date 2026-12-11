@@ -159,4 +159,5 @@ Data:AddQuests(22902, {
         { 15860 }, -- Blinkstrike Armguards
     } },
     { id = 5160, name = "The Matron Protectorate", side = "Both", requiredLevel = 57, xp = 17650, objective = "Travel to Winterspring and find Haleh. Give her Awbee's scale.", description = "Awbee is the wounded blue dragon near the arena route after Rend. Use the rune deep in the Mazthoril cave to reach Haleh.", start = { description = "Upper Blackrock Spire", npc = "Awbee" }, turnIn = { description = "Mazthoril, Winterspring", npc = "Haleh" }, items = {} },
+    { id = 5047, name = "Finkle Einhorn, At Your Service!", side = "Both", requiredLevel = 57, xp = 17650, objective = "Talk to Malyfous Darkhammer in Everlook.", description = "Skin The Beast's corpse to reveal Finkle Einhorn. Malyfous then offers the Pristine Hide of the Beast exchanges.", start = { description = "Appears after The Beast's corpse is skinned in Upper Blackrock Spire." }, turnIn = { description = "Everlook, Winterspring", npc = "Malyfous Darkhammer" }, items = {} },
 })

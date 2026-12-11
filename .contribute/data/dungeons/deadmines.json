@@ -384,6 +384,10 @@
           "item": 273102,
           "name": "Blueprint: Cookie's Feast",
           "chance": 0.071
+        },
+        {
+          "item": 8490,
+          "name": "Cat Carrier (Siamese)"
         }
       ]
     },

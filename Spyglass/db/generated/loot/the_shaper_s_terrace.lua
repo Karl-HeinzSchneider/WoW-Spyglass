@@ -75,6 +75,13 @@ Data:AddTrashLoot(3001, {
     { 287044 }, -- Predator's Shroud
     { 287045 }, -- Ancient Mattock
     { 252938 }, -- Pattern: Blue Dragonscale Helm
+    { 287038 }, -- Naturopathy Footpads
+    { 287039 }, -- Tattered Explorer's Cuffs
+    { 287040 }, -- Dinosaur Hide Belt
+    { 287041 }, -- Time-Forgotten Bindings
+    { 287042 }, -- Pauldrons of the Stone Guardian
+    { 287043 }, -- Predaceous Band
+    { 287046 }, -- Pylon Poker
 })
 
 Data:AddQuests(3001, {

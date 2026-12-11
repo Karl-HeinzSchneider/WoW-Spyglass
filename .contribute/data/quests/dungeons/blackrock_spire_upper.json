@@ -304,9 +304,9 @@
       "requiredLevel": 57,
       "xp": 17650,
       "objective": "Talk to Malyfous Darkhammer in Everlook.",
-      "description": "He appears from The Beast's corpse after the fight. Malyfous then offers the Pristine Hide of the Beast exchanges.",
+      "description": "Skin The Beast's corpse to reveal Finkle Einhorn. Malyfous then offers the Pristine Hide of the Beast exchanges.",
       "start": {
-        "description": "From The Beast's corpse, Upper Blackrock Spire"
+        "description": "Appears after The Beast's corpse is skinned in Upper Blackrock Spire."
       },
       "turnIn": {
         "npc": "Malyfous Darkhammer",
@@ -414,6 +414,7 @@
       },
       "turnIn": {
         "npc": "Reginald Windsor",
+        "location": [1429, 32, 49.2],
         "description": "Elwynn Forest"
       },
       "items": []
@@ -434,6 +435,7 @@
       },
       "turnIn": {
         "npc": "Highlord Bolvar Fordragon",
+        "location": [1453, 80.2, 38.3],
         "description": "Stormwind"
       },
       "items": []
@@ -453,6 +455,7 @@
       },
       "turnIn": {
         "npc": "Haleh",
+        "location": [1452, 54.4, 51.2],
         "description": "Winterspring"
       },
       "items": []

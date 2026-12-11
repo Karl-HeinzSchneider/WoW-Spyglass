@@ -88,6 +88,7 @@ Data:AddBossLoot(2746, { -- Cookie
     { 253910, 0.0026 }, -- Pattern: Filigreed Pearly Gown
     { 253912, 0.0043 }, -- Pattern: Filigreed Shining Gown
     { 273102, 0.071 }, -- Blueprint: Cookie's Feast
+    { 8490 }, -- Cat Carrier (Siamese)
 })
 
 Data:AddBossLoot(2747, { -- Edwin VanCleef
