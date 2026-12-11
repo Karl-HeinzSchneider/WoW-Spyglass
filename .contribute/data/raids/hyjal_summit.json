@@ -169,6 +169,10 @@
         {
           "item": 278216,
           "name": "Bulwark of Lost Seasons"
+        },
+        {
+          "item": 272403,
+          "name": "Valiant's Waistguard"
         }
       ]
     },
@@ -484,6 +488,14 @@
         {
           "item": 278441,
           "name": "Dreamless Sky Epaulets"
+        },
+        {
+          "item": 278545,
+          "name": "Dawnbloom Bracers"
+        },
+        {
+          "item": 279492,
+          "name": "Boots of Gentle Rain"
         }
       ]
     },
@@ -606,6 +618,10 @@
         {
           "item": 278524,
           "name": "Moon Guard Warhelm"
+        },
+        {
+          "item": 278538,
+          "name": "Oath of Elune"
         }
       ]
     },
@@ -708,6 +724,14 @@
         {
           "item": 278502,
           "name": "Stillwind's Bindings"
+        },
+        {
+          "item": 278410,
+          "name": "Spaulders of the King's Hunt"
+        },
+        {
+          "item": 16665,
+          "name": "Tome of Tranquilizing Shot"
         }
       ]
     },
@@ -731,6 +755,26 @@
         {
           "item": 279490,
           "name": "Vanguard Greathelm"
+        },
+        {
+          "item": 278269,
+          "name": "Basaltus' Seal"
+        },
+        {
+          "item": 278259,
+          "name": "Phantom Commander Cloak"
+        },
+        {
+          "item": 278456,
+          "name": "Rootbinder's Boots"
+        },
+        {
+          "item": 278443,
+          "name": "Leggings of Ancient Council"
+        },
+        {
+          "item": 278407,
+          "name": "Gloves of Flourishing Grace"
         }
       ]
     },
@@ -772,6 +816,10 @@
         {
           "item": 278464,
           "name": "Gloves of Bitter Service"
+        },
+        {
+          "item": 278441,
+          "name": "Dreamless Sky Epaulets"
         }
       ]
     },

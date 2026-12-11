@@ -52,6 +52,10 @@
         {
           "item": 278666,
           "name": "Crystalstring Hornbow"
+        },
+        {
+          "item": 277172,
+          "name": "Corrupted Chillhowl Shard"
         }
       ]
     },
@@ -100,6 +104,10 @@
         {
           "item": 279497,
           "name": "Warbelt of the Wildlord"
+        },
+        {
+          "item": 277175,
+          "name": "Corrupted Tangleclaw Shard"
         }
       ]
     },
@@ -149,6 +157,10 @@
         {
           "item": 278660,
           "name": "Twin Fang Mantle"
+        },
+        {
+          "item": 277174,
+          "name": "Corrupted Dreadspinner Shard"
         }
       ]
     },
@@ -198,6 +210,10 @@
         {
           "item": 278927,
           "name": "Purified Loop"
+        },
+        {
+          "item": 277178,
+          "name": "Corrupted Sorrowful Shard"
         }
       ]
     },
@@ -247,6 +263,10 @@
         {
           "item": 278663,
           "name": "Cabochon-Stitched Leggings"
+        },
+        {
+          "item": 277179,
+          "name": "Corrupted Amethrax Shard"
         }
       ]
     },
@@ -287,6 +307,26 @@
     {
       "item": 279512,
       "name": "Ring of Feral Hunger"
+    },
+    {
+      "item": 275985,
+      "name": "Unsullied Owl Statuette"
+    },
+    {
+      "item": 279302,
+      "name": "Pattern: Outlaw's Collar"
+    },
+    {
+      "item": 279304,
+      "name": "Pattern: Eternity Pauldrons"
+    },
+    {
+      "item": 279321,
+      "name": "Schematic: SAF-T Ultra Precision Scope"
+    },
+    {
+      "item": 279314,
+      "name": "Plans: Azerothium Legplates"
     }
   ]
 }

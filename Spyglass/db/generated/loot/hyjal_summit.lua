@@ -44,6 +44,7 @@ Data:AddBossLoot(-250076, { -- Ancient of Decay
     { 279486 }, -- Dynastic Breastplate
     { 278217 }, -- Wyr'raendor, the Rotcleaver
     { 278216 }, -- Bulwark of Lost Seasons
+    { 272403 }, -- Valiant's Waistguard
 })
 
 Data:AddBossLoot(3339, { -- Time-Lost Battalion
@@ -126,6 +127,8 @@ Data:AddBossLoot(3345, { -- Gharalis the Abyssal
     { 278504 }, -- Gharalis' Nightmare
     { 279491 }, -- Stagspeaker Sash
     { 278441 }, -- Dreamless Sky Epaulets
+    { 278545 }, -- Dawnbloom Bracers
+    { 279492 }, -- Boots of Gentle Rain
 })
 
 Data:AddBossLoot(-250077, { -- Kathris the Haunted
@@ -158,6 +161,7 @@ Data:AddBossLoot(-249787, { -- Anara Chillwind
     { 278310 }, -- Gauntlets of Lunar Resolve
     { 278311 }, -- Ring of Last Light
     { 278524 }, -- Moon Guard Warhelm
+    { 278538 }, -- Oath of Elune
 })
 
 Data:AddBossLoot(3342, { -- Elder Minderel
@@ -185,6 +189,8 @@ Data:AddBossLoot(-250074, { -- Tracker Stillwind
     { 278412 }, -- Cloak of the Unerring
     { 278389 }, -- Wildweave Pants
     { 278502 }, -- Stillwind's Bindings
+    { 278410 }, -- Spaulders of the King's Hunt
+    { 16665 }, -- Tome of Tranquilizing Shot
 })
 
 Data:AddBossLoot(3347, { -- Council of Thorns
@@ -192,6 +198,11 @@ Data:AddBossLoot(3347, { -- Council of Thorns
     { 278506 }, -- Ring of Root and Star
     { 279488 }, -- Nightsaber Leggings
     { 279490 }, -- Vanguard Greathelm
+    { 278269 }, -- Basaltus' Seal
+    { 278259 }, -- Phantom Commander Cloak
+    { 278456 }, -- Rootbinder's Boots
+    { 278443 }, -- Leggings of Ancient Council
+    { 278407 }, -- Gloves of Flourishing Grace
 })
 
 Data:AddBossLoot(3348, { -- Nythus the Dreambound
@@ -203,6 +214,7 @@ Data:AddBossLoot(3348, { -- Nythus the Dreambound
     { 278473 }, -- Sky-Shorn Bracers
     { 278475 }, -- Gorget of Remorse
     { 278464 }, -- Gloves of Bitter Service
+    { 278441 }, -- Dreamless Sky Epaulets
 })
 
 Data:AddBossLoot(-250079, { -- The Wild King

@@ -23,4 +23,10 @@ Data:AddBossLoot(1084, { -- Onyxia
     { 18813 }, -- Ring of Binding
     { 228162 }, -- Deceit
     { 228165 }, -- Dragonslayer's Javelin
+    { 17067 }, -- Ancient Cornerstone Grimoire
+    { 18423 }, -- Head of Onyxia
+    { 17966 }, -- Onyxia Hide Backpack
+    { 18705 }, -- Mature Black Dragon Sinew
+    { 21106 }, -- Draconic for Dummies
+    { 21108 }, -- Draconic for Dummies
 })

@@ -14,6 +14,7 @@ Data:AddBossLoot(3491, { -- Chillhowl
     { 278616 }, -- Winterhide Cinch
     { 278656 }, -- Snowrunners
     { 278666 }, -- Crystalstring Hornbow
+    { 277172 }, -- Corrupted Chillhowl Shard
 })
 
 Data:AddBossLoot(3486, { -- Elder Tangleclaw
@@ -27,6 +28,7 @@ Data:AddBossLoot(3486, { -- Elder Tangleclaw
     { 278959 }, -- Skyhowl Spaulder
     { 278961 }, -- Earthshaker Sabatons
     { 279497 }, -- Warbelt of the Wildlord
+    { 277175 }, -- Corrupted Tangleclaw Shard
 })
 
 Data:AddBossLoot(3489, { -- Khalith the Dreadspinner
@@ -40,6 +42,7 @@ Data:AddBossLoot(3489, { -- Khalith the Dreadspinner
     { 279496 }, -- Broodweaver's Sabatons
     { 278659 }, -- Webwoven Sash
     { 278660 }, -- Twin Fang Mantle
+    { 277174 }, -- Corrupted Dreadspinner Shard
 })
 
 Data:AddBossLoot(3483, { -- Well of Sorrow
@@ -53,6 +56,7 @@ Data:AddBossLoot(3483, { -- Well of Sorrow
     { 279495 }, -- Leggings of Overwhelming Power
     { 278667 }, -- Sorrow's Reflection
     { 278927 }, -- Purified Loop
+    { 277178 }, -- Corrupted Sorrowful Shard
 })
 
 Data:AddBossLoot(3484, { -- Amethrax
@@ -66,10 +70,16 @@ Data:AddBossLoot(3484, { -- Amethrax
     { 278658 }, -- Crystalline Rampart
     { 279494 }, -- Vambraces of Echoing Stone
     { 278663 }, -- Cabochon-Stitched Leggings
+    { 277179 }, -- Corrupted Amethrax Shard
 })
 
 Data:AddTrashLoot(3052, {
     { 278992 }, -- Barrow Bastion
     { 279511 }, -- Rootsilk Cuffs
     { 279512 }, -- Ring of Feral Hunger
+    { 275985 }, -- Unsullied Owl Statuette
+    { 279302 }, -- Pattern: Outlaw's Collar
+    { 279304 }, -- Pattern: Eternity Pauldrons
+    { 279321 }, -- Schematic: SAF-T Ultra Precision Scope
+    { 279314 }, -- Plans: Azerothium Legplates
 })
