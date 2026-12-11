@@ -255,7 +255,7 @@
       "requiredLevel": 55,
       "xp": 18900,
       "objective": "In the heart of Blackrock Spire you will find Mother Smolderweb. Engage her and get her to poison you. Return to Ragged John while poisoned so that he can 'milk' you.",
-      "description": "Get poisoned by Mother Smolderweb and reach Ragged John while still poisoned. Don't let anyone cleanse it.",
+      "description": "Get poisoned by Mother Smolderweb and reach Ragged John while still poisoned. Don't let anyone cleanse it. Horde players can set their Hearthstone to Kargath and use it after collecting the poison.",
       "start": {
         "npc": "Ragged John",
         "location": [1428, 65, 23.6],
@@ -280,7 +280,7 @@
       "requiredLevel": 55,
       "xp": 18900,
       "objective": "Read Warosh's Scroll. Bring Warosh's Mojo to Warosh.",
-      "description": "Bring Highlord Omokk's Head and a Roughshod Pike to Urok's Tribute Pile beyond the spiders to start the waves.",
+      "description": "Bring Highlord Omokk's Head and a Roughshod Pike to Urok's Tribute Pile beyond the spiders to start the waves. Find the pike on the wall by the two sleeping orcs before the ogre section.",
       "start": {
         "npc": "Warosh",
         "description": "Lower Blackrock Spire"

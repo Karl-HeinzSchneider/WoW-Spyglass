@@ -301,6 +301,34 @@
     {
       "item": 252938,
       "name": "Pattern: Blue Dragonscale Helm"
+    },
+    {
+      "item": 287038,
+      "name": "Naturopathy Footpads"
+    },
+    {
+      "item": 287039,
+      "name": "Tattered Explorer's Cuffs"
+    },
+    {
+      "item": 287040,
+      "name": "Dinosaur Hide Belt"
+    },
+    {
+      "item": 287041,
+      "name": "Time-Forgotten Bindings"
+    },
+    {
+      "item": 287042,
+      "name": "Pauldrons of the Stone Guardian"
+    },
+    {
+      "item": 287043,
+      "name": "Predaceous Band"
+    },
+    {
+      "item": 287046,
+      "name": "Pylon Poker"
     }
   ],
   "quests": [95928, 97049, 95926, 95924, 95925, 95790]

@@ -80,6 +80,10 @@ Data:AddBossLoot(368, { -- King Gordok
     { 18523, 0.269 }, -- Brightly Glowing Stone
 })
 
+Data:AddTrashLoot(42903, {
+    { 251452 }, -- Plans: Martyr's Legplates
+})
+
 Data:AddQuests(42903, {
     { id = 7703, name = "Unfinished Gordok Business", side = "Both", requiredLevel = 56, xp = 22200, objective = "Find the Gauntlet of Gordok Might and return it to Captain Kromcrush in Dire Maul. According to Kromcrush, the \"old timey story\" says that Tortheldrin - a \"creepy\" elf who called himself a prince - stole it from one of the Gordok kings.", description = "West objective: the Gauntlet of Gordok Might is in a chest near Prince Tortheldrin. The quest itself comes from a friendly Captain Kromcrush in Dire Maul North after you become the Gordok king.", start = { description = "Dire Maul", npc = "Captain Kromcrush" }, turnIn = { description = "Dire Maul", npc = "Captain Kromcrush" }, items = {
         { 18366 }, -- Gordok's Handguards

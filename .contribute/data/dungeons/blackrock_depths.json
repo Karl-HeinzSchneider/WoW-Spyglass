@@ -462,6 +462,10 @@
         {
           "item": 22242,
           "name": "Verek's Leash"
+        },
+        {
+          "item": 276884,
+          "name": "Verek's Loyal Wraps"
         }
       ]
     },
@@ -491,6 +495,10 @@
           "item": 22223,
           "name": "Foreman's Head Protector",
           "chance": 0.228
+        },
+        {
+          "item": 11840,
+          "name": "Master Builder's Shirt"
         }
       ]
     },
