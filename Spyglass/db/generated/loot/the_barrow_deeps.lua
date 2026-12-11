@@ -50,7 +50,7 @@ Data:AddBossLoot(3483, { -- Well of Sorrow
     { 278931 }, -- Breastplate of the Drowned Moon
     { 278933 }, -- Riptide Pendant
     { 278661 }, -- Hexcalibur
-    { 279495 }, -- #279495
+    { 279495 }, -- Leggings of Overwhelming Power
     { 278667 }, -- Sorrow's Reflection
     { 278927 }, -- Purified Loop
 })

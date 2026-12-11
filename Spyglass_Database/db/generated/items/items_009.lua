@@ -2026,6 +2026,8 @@ Data:AddItems({
     [271777] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 133731, nil, 0, 1, 0, 0, false },
     [271778] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 133707, nil, 0, 1, 0, 0, false },
     [271779] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 132161, nil, 0, 1, 0, 0, false },
+    [271789] = { 5, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 4279015, nil, 0, 1, 0, 0, false },
+    [271790] = { 5, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 4279015, nil, 0, 1, 0, 0, false },
     [271793] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 132918, nil, 0, 20, 0, 0, false },
     [271794] = { 2, 38, 35, 2, 6, "INVTYPE_2HWEAPON", 1, 135574, { DAMAGE_PER_SECOND = 26.61, STAMINA = 11, STRENGTH = 9 }, 12329, 1, 0, 0, false },
     [271795] = { 2, 38, 35, 2, 8, "INVTYPE_2HWEAPON", 1, 135345, { DAMAGE_PER_SECOND = 26.67, HIT_RATING = 10, STAMINA = 8 }, 12373, 1, 0, 0, false },
@@ -2501,6 +2503,4 @@ Data:AddItems({
     [272754] = { 4, 65, 60, 4, 2, "INVTYPE_WRIST", 1, 132601, { AGILITY = 7, RESISTANCE0_NAME = 86, STAMINA = 20, STRENGTH = 12 }, 0, 1, 0, 0, false },
     [272755] = { 4, 65, 60, 4, 2, "INVTYPE_FEET", 1, 132542, { AGILITY = 20, RESISTANCE0_NAME = 176, STAMINA = 26 }, 0, 1, 394, 0, false },
     [272756] = { 4, 65, 60, 4, 2, "INVTYPE_WAIST", 1, 132512, { AGILITY = 10, INTELLECT = 8, RESISTANCE0_NAME = 111, STAMINA = 26, STRENGTH = 14 }, 0, 1, 0, 0, false },
-    [272757] = { 4, 65, 60, 4, 2, "INVTYPE_HAND", 1, 132955, { AGILITY = 10, RESISTANCE0_NAME = 163, STAMINA = 26, STRENGTH = 16 }, 0, 1, 397, 0, false },
-    [272758] = { 4, 65, 60, 4, 2, "INVTYPE_SHOULDER", 1, 135054, { AGILITY = 8, INTELLECT = 6, RESISTANCE0_NAME = 188, STAMINA = 28, STRENGTH = 12 }, 0, 1, 397, 0, false },
 })

@@ -63,7 +63,7 @@ Data:AddBossLoot(3339, { -- Time-Lost Battalion
     { 278257 }, -- Spiritbound Wristguards
     { 278258 }, -- Greathelm of the Colossus
     { 279489 }, -- Starcaller Cord
-    { 278498 }, -- #278498
+    { 278498 }, -- Astraea's Promise
     { 278520 }, -- Moonscribe Trousers
     { 278539 }, -- Astral Veil
 })
@@ -79,7 +79,7 @@ Data:AddBossLoot(3340, { -- Sylvestris Dusksong
     { 278546 }, -- Shockseed Amulet
     { 18203 }, -- Eskhandar's Right Claw
     { 278272 }, -- Belt of Restorative Gales
-    { 278273 }, -- #278273
+    { 278273 }, -- Roostkeeper's Visage
     { 278274 }, -- Summitrider Footpads
     { 278294 }, -- Dusksong Dungarees
     { 278295 }, -- Girdle of Soothing Winds
@@ -167,7 +167,7 @@ Data:AddBossLoot(3342, { -- Elder Minderel
     { 278315 }, -- Helm of the Unbreakable
     { 278316 }, -- Froststride Sabatons
     { 278317 }, -- Shroud of Vitality
-    { 278318 }, -- #278318
+    { 278318 }, -- Headdress of Enduring Faith
     { 278319 }, -- Leggings of the White Summit
     { 278320 }, -- Waistband of Ala'ro
     { 278542 }, -- Dreamsap Wristguards
@@ -184,7 +184,7 @@ Data:AddBossLoot(-250074, { -- Tracker Stillwind
     { 278390 }, -- Godhunter Grips
     { 278412 }, -- Cloak of the Unerring
     { 278389 }, -- Wildweave Pants
-    { 278502 }, -- #278502
+    { 278502 }, -- Stillwind's Bindings
 })
 
 Data:AddBossLoot(3347, { -- Council of Thorns

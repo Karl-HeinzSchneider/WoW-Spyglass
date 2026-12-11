@@ -1559,6 +1559,32 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "280205": {
+    "names": {
+      "enUS": "Cloak of Wild Majesty"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_CLOAK",
+    "bind": 1,
+    "icon": 133755,
+    "sellPrice": 24258,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HASTE_RATING": 10,
+      "RESISTANCE0_NAME": 50,
+      "SPELL_DAMAGE_DONE": 10,
+      "SPELL_HEALING_DONE": 31,
+      "SPIRIT": 10,
+      "STAMINA": 12
+    }
+  },
   "280206": {
     "names": {
       "enUS": "Abysswalker Greathammer"
@@ -1581,6 +1607,29 @@
       "DAMAGE_PER_SECOND": 61.53,
       "STAMINA": 24,
       "STRENGTH": 26
+    }
+  },
+  "280207": {
+    "names": {
+      "enUS": "Amalgamation Splitter"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 0,
+    "slot": "INVTYPE_WEAPON",
+    "bind": 1,
+    "icon": 135792,
+    "sellPrice": 81489,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 13,
+      "DAMAGE_PER_SECOND": 47.25,
+      "STAMINA": 9
     }
   },
   "280210": {
@@ -1606,6 +1655,32 @@
       "SPELL_POWER": 22,
       "STAMINA": 20,
       "STRENGTH": 20
+    }
+  },
+  "280211": {
+    "names": {
+      "enUS": "Bracers of Borrowed Power"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_WRIST",
+    "bind": 1,
+    "icon": 7699052,
+    "sellPrice": 29122,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 8,
+      "HOLY_DAMAGE_DONE": 11,
+      "INTELLECT": 8,
+      "RESISTANCE0_NAME": 323,
+      "STAMINA": 11,
+      "STRENGTH": 15
     }
   },
   "280213": {
