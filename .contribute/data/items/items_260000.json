@@ -8246,6 +8246,294 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "266132": {
+    "names": {
+      "enUS": "Recipe: Blessed Moonwell Water"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 9,
+    "subclassID": 6,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 134940,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266133": {
+    "names": {
+      "enUS": "Plans: Dark Iron Brazier"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 9,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 134940,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266134": {
+    "names": {
+      "enUS": "Formula: Wisplight Lantern"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 9,
+    "subclassID": 8,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 134940,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266135": {
+    "names": {
+      "enUS": "Schematic: Moongazer's Lens"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 9,
+    "subclassID": 3,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 134940,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266136": {
+    "names": {
+      "enUS": "Pattern: Drums of Glory"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 9,
+    "subclassID": 1,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 134940,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266137": {
+    "names": {
+      "enUS": "Pattern: Shroud of Stars"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 9,
+    "subclassID": 2,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 134940,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266138": {
+    "names": {
+      "enUS": "Peculiar Fungus"
+    },
+    "quality": 4,
+    "itemLevel": 80,
+    "reqLevel": 1,
+    "classID": 7,
+    "subclassID": 11,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 571319,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": true
+  },
+  "266139": {
+    "names": {
+      "enUS": "Incendius' Fury"
+    },
+    "quality": 4,
+    "itemLevel": 80,
+    "reqLevel": 1,
+    "classID": 7,
+    "subclassID": 11,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 132093,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": true
+  },
+  "266140": {
+    "names": {
+      "enUS": "Scholomance Ritual Candle"
+    },
+    "quality": 4,
+    "itemLevel": 80,
+    "reqLevel": 1,
+    "classID": 7,
+    "subclassID": 11,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 2061718,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": true
+  },
+  "266141": {
+    "names": {
+      "enUS": "Radiant Power Crystal"
+    },
+    "quality": 4,
+    "itemLevel": 80,
+    "reqLevel": 1,
+    "classID": 7,
+    "subclassID": 11,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 1379222,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": true
+  },
+  "266142": {
+    "names": {
+      "enUS": "Smoldering Hide of the Beast"
+    },
+    "quality": 4,
+    "itemLevel": 80,
+    "reqLevel": 1,
+    "classID": 7,
+    "subclassID": 11,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 1377085,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": true
+  },
+  "266143": {
+    "names": {
+      "enUS": "Hexxed Cloth"
+    },
+    "quality": 4,
+    "itemLevel": 80,
+    "reqLevel": 1,
+    "classID": 7,
+    "subclassID": 11,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 5931420,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": true
+  },
+  "266144": {
+    "names": {
+      "enUS": "Blessed Moonwell Water"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 134797,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266145": {
+    "names": {
+      "enUS": "Dark Iron Brazier"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 409594,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266146": {
+    "names": {
+      "enUS": "Wisplight Lantern"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 971283,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266147": {
+    "names": {
+      "enUS": "Moongazer's Lens"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 3610512,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "266148": {
     "names": {
       "enUS": "Farmers' Mementos"
@@ -8263,6 +8551,120 @@
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
+  },
+  "266149": {
+    "names": {
+      "enUS": "Drums of Glory"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 133841,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266150": {
+    "names": {
+      "enUS": "Shroud of Stars"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 878157,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266151": {
+    "names": {
+      "enUS": "Twisted Bough of the World Tree"
+    },
+    "quality": 4,
+    "itemLevel": 62,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 10,
+    "slot": "INVTYPE_2HWEAPON",
+    "bind": 1,
+    "icon": 7957679,
+    "sellPrice": 95294,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DAMAGE_PER_SECOND": 43.5,
+      "INTELLECT": 36,
+      "SPELL_DAMAGE_DONE": 56,
+      "SPELL_HEALING_DONE": 169,
+      "SPIRIT": 15,
+      "STAMINA": 10
+    }
+  },
+  "266152": {
+    "names": {
+      "enUS": "Bough of the World Tree"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 10,
+    "slot": "INVTYPE_2HWEAPON",
+    "bind": 1,
+    "icon": 7957679,
+    "sellPrice": 75000,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DAMAGE_PER_SECOND": 45.67,
+      "INTELLECT": 38,
+      "SPELL_DAMAGE_DONE": 58,
+      "SPELL_HEALING_DONE": 176,
+      "SPIRIT": 15,
+      "STAMINA": 10
+    }
+  },
+  "266153": {
+    "names": {
+      "enUS": "Taldramir, the Whispering Wood"
+    },
+    "quality": 5,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 10,
+    "slot": "INVTYPE_2HWEAPON",
+    "bind": 1,
+    "icon": 7957679,
+    "sellPrice": 75000,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DAMAGE_PER_SECOND": 45.67,
+      "INTELLECT": 38,
+      "SPELL_DAMAGE_DONE": 58,
+      "SPELL_HEALING_DONE": 176,
+      "SPIRIT": 15,
+      "STAMINA": 10
+    }
   },
   "266154": {
     "names": {
@@ -8348,6 +8750,24 @@
     "slot": "INVTYPE_NON_EQUIP_IGNORE",
     "bind": 4,
     "icon": 133651,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266217": {
+    "names": {
+      "enUS": "Seed of the World Tree"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 4554350,
     "sellPrice": 0,
     "stackCount": 1,
     "setID": 0,
@@ -8548,6 +8968,42 @@
     "icon": 454054,
     "sellPrice": 0,
     "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266436": {
+    "names": {
+      "enUS": "Undying Leaf"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 60,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 348566,
+    "sellPrice": 0,
+    "stackCount": 1000,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "266437": {
+    "names": {
+      "enUS": "Stray Wisp Essence"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 60,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 135864,
+    "sellPrice": 0,
+    "stackCount": 1000,
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
@@ -9006,6 +9462,42 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "267246": {
+    "names": {
+      "enUS": "Feltouched Moonwell Water"
+    },
+    "quality": 3,
+    "itemLevel": 80,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 967556,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "267247": {
+    "names": {
+      "enUS": "Lavaforged Crucible"
+    },
+    "quality": 3,
+    "itemLevel": 80,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 1385153,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "267256": {
     "names": {
       "enUS": "Field Marshal's Log"
@@ -9132,6 +9624,42 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "267307": {
+    "names": {
+      "enUS": "Wisp Rituals and You"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 133736,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "267309": {
+    "names": {
+      "enUS": "Elaren's Ritual Notes"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 134330,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "267336": {
     "names": {
       "enUS": "Fluffy Wolf Fur"
@@ -9182,6 +9710,42 @@
     "icon": 133748,
     "sellPrice": 200,
     "stackCount": 20,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "267359": {
+    "names": {
+      "enUS": "Shurome's Empty Flask"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 132788,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "267360": {
+    "names": {
+      "enUS": "Shurome's Flask of Corrupt Moonwell Water"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 132788,
+    "sellPrice": 0,
+    "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
@@ -9515,6 +10079,24 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "268189": {
+    "names": {
+      "enUS": "Shurome's Empty Flask"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 132788,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "268192": {
     "names": {
       "enUS": "Bundle of Blacksmithing Materials"
@@ -9533,6 +10115,24 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "268269": {
+    "names": {
+      "enUS": "Igthar's Plans: Anvil"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 134939,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "268298": {
     "names": {
       "enUS": "Concoction of Cleansing"
@@ -9545,6 +10145,24 @@
     "slot": "INVTYPE_NON_EQUIP_IGNORE",
     "bind": 4,
     "icon": 2057575,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268299": {
+    "names": {
+      "enUS": "Igthar's Farewell to Forgewright"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 134328,
     "sellPrice": 0,
     "stackCount": 1,
     "setID": 0,
@@ -9571,6 +10189,24 @@
     "stats": {
       "DAMAGE_PER_SECOND": 0.75
     }
+  },
+  "268313": {
+    "names": {
+      "enUS": "Igthar's Mighty Anvil"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 1020356,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
   },
   "268336": {
     "names": {
@@ -9829,6 +10465,24 @@
       "STAMINA": 7
     }
   },
+  "268501": {
+    "names": {
+      "enUS": "Moonlit Lantern"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 134249,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "268502": {
     "names": {
       "enUS": "Tiny Bronze Whelpling"
@@ -9919,6 +10573,24 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "268515": {
+    "names": {
+      "enUS": "Moonlit Lantern"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 134249,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "268516": {
     "names": {
       "enUS": "Twilight Scouting Report"
@@ -9931,6 +10603,24 @@
     "slot": "INVTYPE_NON_EQUIP_IGNORE",
     "bind": 4,
     "icon": 134328,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268517": {
+    "names": {
+      "enUS": "Mooncandle Lantern"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 971283,
     "sellPrice": 0,
     "stackCount": 1,
     "setID": 0,
@@ -9991,6 +10681,24 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "268525": {
+    "names": {
+      "enUS": "Kaylaena's Triangulation Device"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 133873,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "268535": {
     "names": {
       "enUS": "Bloodied Insignia"
@@ -10027,6 +10735,24 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "268538": {
+    "names": {
+      "enUS": "Radiant Power Crystal"
+    },
+    "quality": 2,
+    "itemLevel": 80,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 1379222,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "268540": {
     "names": {
       "enUS": "Bloodied Insignia"
@@ -10041,6 +10767,42 @@
     "icon": 133328,
     "sellPrice": 0,
     "stackCount": 20,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268546": {
+    "names": {
+      "enUS": "Kaylaena's Teleportation Device"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 133878,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268547": {
+    "names": {
+      "enUS": "Kaylaena's Teleportation Device"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 133878,
+    "sellPrice": 0,
+    "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
@@ -10237,6 +10999,114 @@
     "slot": "INVTYPE_NON_EQUIP_IGNORE",
     "bind": 4,
     "icon": 1508495,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268605": {
+    "names": {
+      "enUS": "Letter of Recommendation: Alchemy"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 60,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 237446,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268606": {
+    "names": {
+      "enUS": "Letter of Recommendation: Blacksmithing"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 60,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 237446,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268607": {
+    "names": {
+      "enUS": "Letter of Recommendation: Enchanting"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 60,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 237446,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268608": {
+    "names": {
+      "enUS": "Letter of Recommendation: Engineering"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 60,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 237446,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268609": {
+    "names": {
+      "enUS": "Letter of Recommendation: Leatherworking"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 60,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 237446,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268610": {
+    "names": {
+      "enUS": "Letter of Recommendation: Tailoring"
+    },
+    "quality": 5,
+    "itemLevel": 1,
+    "reqLevel": 60,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 0,
+    "icon": 237446,
     "sellPrice": 0,
     "stackCount": 1,
     "setID": 0,
@@ -10603,6 +11473,24 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "268828": {
+    "names": {
+      "enUS": "Grubbub's Grub"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 651599,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "268829": {
     "names": {
       "enUS": "Chef's Hat"
@@ -10617,6 +11505,42 @@
     "icon": 236571,
     "sellPrice": 1,
     "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268870": {
+    "names": {
+      "enUS": "The Beast's Hide"
+    },
+    "quality": 4,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 1377085,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268872": {
+    "names": {
+      "enUS": "Bundle of Steppe Lumber"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 135437,
+    "sellPrice": 0,
+    "stackCount": 5,
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
@@ -10636,6 +11560,24 @@
     "sellPrice": 29415,
     "stackCount": 1,
     "setID": 2071,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268874": {
+    "names": {
+      "enUS": "Crate of Drums"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 132765,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
   },
@@ -10765,6 +11707,42 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "268927": {
+    "names": {
+      "enUS": "Collie's Scraps"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 2915723,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268928": {
+    "names": {
+      "enUS": "Crystal Detonation Device"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 133712,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "268967": {
     "names": {
       "enUS": "Token of the Wild King"
@@ -10779,6 +11757,132 @@
     "icon": 1396983,
     "sellPrice": 0,
     "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268980": {
+    "names": {
+      "enUS": "Geenia's Enchanted Sewing Needle"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 2023245,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268984": {
+    "names": {
+      "enUS": "Spool of Moonthread"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 4549267,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268985": {
+    "names": {
+      "enUS": "Linen Moonthread"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 348562,
+    "sellPrice": 0,
+    "stackCount": 100,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268986": {
+    "names": {
+      "enUS": "Woolen Moonthread"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 348562,
+    "sellPrice": 0,
+    "stackCount": 100,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268987": {
+    "names": {
+      "enUS": "Silk Moonthread"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 348562,
+    "sellPrice": 0,
+    "stackCount": 100,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268988": {
+    "names": {
+      "enUS": "Mageweave Moonthread"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 348562,
+    "sellPrice": 0,
+    "stackCount": 100,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "268989": {
+    "names": {
+      "enUS": "Runecloth Moonthread"
+    },
+    "quality": 1,
+    "itemLevel": 1,
+    "reqLevel": 1,
+    "classID": 12,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 4,
+    "icon": 348562,
+    "sellPrice": 0,
+    "stackCount": 100,
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
@@ -11158,6 +12262,24 @@
     "bind": 0,
     "icon": 133652,
     "sellPrice": 5000,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "269615": {
+    "names": {
+      "enUS": "Mooncandle Lantern"
+    },
+    "quality": 2,
+    "itemLevel": 1,
+    "reqLevel": 0,
+    "classID": 15,
+    "subclassID": 4,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 971283,
+    "sellPrice": 0,
     "stackCount": 1,
     "setID": 0,
     "expansionID": 0,

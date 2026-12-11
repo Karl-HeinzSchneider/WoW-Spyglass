@@ -59504,6 +59504,32 @@
       "STRENGTH": 26
     }
   },
+  "278501": {
+    "names": {
+      "enUS": "Blackthorne Boots"
+    },
+    "quality": 4,
+    "itemLevel": 75,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 132568,
+    "sellPrice": 41194,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 12,
+      "RESISTANCE0_NAME": 79,
+      "SPELL_DAMAGE_DONE": 12,
+      "SPELL_HEALING_DONE": 37,
+      "SPIRIT": 11,
+      "STAMINA": 12
+    }
+  },
   "278502": {
     "names": {
       "enUS": "Stillwind's Bindings"
