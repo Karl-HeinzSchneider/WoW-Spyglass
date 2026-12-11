@@ -87,6 +87,30 @@
         {
           "item": 228165,
           "name": "Dragonslayer's Javelin"
+        },
+        {
+          "item": 17067,
+          "name": "Ancient Cornerstone Grimoire"
+        },
+        {
+          "item": 18423,
+          "name": "Head of Onyxia"
+        },
+        {
+          "item": 17966,
+          "name": "Onyxia Hide Backpack"
+        },
+        {
+          "item": 18705,
+          "name": "Mature Black Dragon Sinew"
+        },
+        {
+          "item": 21106,
+          "name": "Draconic for Dummies"
+        },
+        {
+          "item": 21108,
+          "name": "Draconic for Dummies"
         }
       ]
     }
