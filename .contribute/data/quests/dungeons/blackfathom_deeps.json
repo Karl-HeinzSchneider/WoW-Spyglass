@@ -334,7 +334,7 @@
       "requiredLevel": 21,
       "xp": 6550,
       "objective": "Recover the Fathom Core from the Fathom Stone in Blackfathom Deeps.",
-      "description": "The Fathom Stone is also associated with the optional Baron Aquanis encounter.",
+      "description": "Activate the submerged Fathom Stone below the walkway to obtain the Fathom Core and summon Baron Aquanis.",
       "start": {
         "npc": "Je'neu Sancrea",
         "location": [1440, 12, 34],

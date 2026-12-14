@@ -120,7 +120,7 @@ Data:AddQuests(33, {
     { id = 1014, name = "Arugal Must Die", side = "Horde", requiredLevel = 18, xp = 8850, objective = "Kill Archmage Arugal and bring his head to Dalar Dawnweaver.", description = "The current Forever quest data also lists Arcane Intellect as a learned reward.", start = { description = "Dalar Dawnweaver, The Sepulcher, Silverpine Forest", location = { 1421, 44.2, 39.8 }, npc = "Dalar Dawnweaver" }, turnIn = { description = "Dalar Dawnweaver, The Sepulcher, Silverpine Forest", location = { 1421, 44.2, 39.8 }, npc = "Dalar Dawnweaver" }, items = {
         { 6414 }, -- Seal of Sylvanas
     } },
-    { id = 1013, name = "The Book of Ur", side = "Horde", requiredLevel = 16, xp = 5600, objective = "Bring the Book of Ur from Shadowfang Keep to Keeper Bel'dugur.", start = { description = "Keeper Bel'dugur, Apothecarium, Undercity", location = { 1458, 53.7, 54.5 }, npc = "Keeper Bel'dugur" }, turnIn = { description = "Keeper Bel'dugur, Apothecarium, Undercity", location = { 1458, 53.7, 54.5 }, npc = "Keeper Bel'dugur" }, items = {
+    { id = 1013, name = "The Book of Ur", side = "Horde", requiredLevel = 16, xp = 5600, objective = "Bring the Book of Ur from Shadowfang Keep to Keeper Bel'dugur.", description = "Look against the wall of the round room to the left of Fenrus on the third floor.", start = { description = "Keeper Bel'dugur, Apothecarium, Undercity", location = { 1458, 53.7, 54.5 }, npc = "Keeper Bel'dugur" }, turnIn = { description = "Keeper Bel'dugur, Apothecarium, Undercity", location = { 1458, 53.7, 54.5 }, npc = "Keeper Bel'dugur" }, items = {
         { 6335 }, -- Grizzled Boots
         { 4534 }, -- Steel-clasped Bracers
         { 270030 }, -- Tattered Mittens

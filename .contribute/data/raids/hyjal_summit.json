@@ -173,6 +173,10 @@
         {
           "item": 272403,
           "name": "Valiant's Waistguard"
+        },
+        {
+          "item": 278497,
+          "name": "Cord of Ancient Burden"
         }
       ]
     },
@@ -330,6 +334,14 @@
         {
           "item": 278547,
           "name": "Nighthunt Signet"
+        },
+        {
+          "item": 278298,
+          "name": "Skywarden Pendant"
+        },
+        {
+          "item": 278537,
+          "name": "Great-Horn Gauntlets"
         }
       ]
     },
@@ -545,6 +557,10 @@
         {
           "item": 278474,
           "name": "Legplates of Mourning"
+        },
+        {
+          "item": 278505,
+          "name": "Shackles of Lost Sisters"
         }
       ]
     },
@@ -622,6 +638,10 @@
         {
           "item": 278538,
           "name": "Oath of Elune"
+        },
+        {
+          "item": 279487,
+          "name": "Shoulders of the First Priestess"
         }
       ]
     },
@@ -679,6 +699,30 @@
         {
           "item": 278541,
           "name": "Vest of Unshackled Beasts"
+        },
+        {
+          "item": 278222,
+          "name": "Beastbreaker"
+        },
+        {
+          "item": 278322,
+          "name": "Bearclaw Bracers"
+        },
+        {
+          "item": 278501,
+          "name": "Blackthorne Boots"
+        },
+        {
+          "item": 278323,
+          "name": "Great Bear's Mark"
+        },
+        {
+          "item": 278321,
+          "name": "Snowdrift Bindings"
+        },
+        {
+          "item": 278544,
+          "name": "Wildfang Chainmail"
         }
       ]
     },
@@ -775,6 +819,26 @@
         {
           "item": 278407,
           "name": "Gloves of Flourishing Grace"
+        },
+        {
+          "item": 278408,
+          "name": "Chaps of Faded Reverie"
+        },
+        {
+          "item": 278457,
+          "name": "Starsong Circlet"
+        },
+        {
+          "item": 278454,
+          "name": "Astralthorn Dagger"
+        },
+        {
+          "item": 278409,
+          "name": "Ashleaf Treads"
+        },
+        {
+          "item": 278447,
+          "name": "Sacred Glade Talwar"
         }
       ]
     },
@@ -820,6 +884,10 @@
         {
           "item": 278441,
           "name": "Dreamless Sky Epaulets"
+        },
+        {
+          "item": 266151,
+          "name": "Twisted Bough of the World Tree"
         }
       ]
     },
@@ -853,6 +921,30 @@
         {
           "item": 278477,
           "name": "Sorlandris, Branch of a Thousand Shapes"
+        },
+        {
+          "item": 278427,
+          "name": "Worldspine Maul"
+        },
+        {
+          "item": 278481,
+          "name": "Final Bloom Spaulders"
+        },
+        {
+          "item": 279482,
+          "name": "Mantle of Malignant Ascension"
+        },
+        {
+          "item": 280207,
+          "name": "Amalgamation Splitter"
+        },
+        {
+          "item": 278487,
+          "name": "Wild God's Favor"
+        },
+        {
+          "item": 291869,
+          "name": "Wild God's Blessing"
         }
       ]
     }
@@ -881,6 +973,42 @@
     {
       "item": 279513,
       "name": "Dream's Divide"
+    },
+    {
+      "item": 279315,
+      "name": "Pattern: Robes of Fiery Devastation"
+    },
+    {
+      "item": 279300,
+      "name": "Formula: Idol of the Ursine Twins"
+    },
+    {
+      "item": 279297,
+      "name": "Formula: Libram of Infusion"
+    },
+    {
+      "item": 279317,
+      "name": "Pattern: Rime-encrusted Boots"
+    },
+    {
+      "item": 279305,
+      "name": "Pattern: Tranquil Wristguards"
+    },
+    {
+      "item": 279306,
+      "name": "Pattern: Mourning Handguards"
+    },
+    {
+      "item": 279316,
+      "name": "Pattern: Mana-infused Cord"
+    },
+    {
+      "item": 279318,
+      "name": "Pattern: Fel Cape"
+    },
+    {
+      "item": 279302,
+      "name": "Pattern: Outlaw's Collar"
     }
   ]
 }

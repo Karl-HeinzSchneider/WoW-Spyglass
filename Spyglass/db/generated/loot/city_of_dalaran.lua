@@ -67,7 +67,7 @@ Data:AddTrashLoot(2959, {
 })
 
 Data:AddQuests(2959, {
-    { id = 92456, name = "A Green Sample", side = "Alliance", requiredLevel = 24, xp = 9400, objective = "Retrieve a Fel Infused Blossom from Dalaran's central garden.", description = "Quest data is recorded in the beta; dungeon access may be unavailable.", start = { description = "Stormwind City.", location = { 1453, 31.5, 62.6 }, npc = "Shylamiir" }, turnIn = { description = "Stormwind City.", location = { 1453, 31.4, 62.8 }, npc = "Shylamiir" }, items = {
+    { id = 92456, name = "A Green Sample", side = "Alliance", requiredLevel = 24, xp = 9400, objective = "Retrieve a Fel Infused Blossom from Dalaran's central garden.", description = "Quest data is recorded in the beta; dungeon access may be unavailable. Loot the Fel Infused Blossom after defeating the Fel Ancient.", start = { description = "Stormwind City.", location = { 1453, 31.5, 62.6 }, npc = "Shylamiir" }, turnIn = { description = "Stormwind City.", location = { 1453, 31.4, 62.8 }, npc = "Shylamiir" }, items = {
         { 279835 }, -- Vine Pruner's Cloak
         { 279836 }, -- Thorn Protecting Girdle
     } },
@@ -79,17 +79,17 @@ Data:AddQuests(2959, {
         { 279837 }, -- Fallen Guard's Pendant
         { 279838 }, -- Arcane Infused Rod
     } },
-    { id = 92458, name = "Heart of Disruption", side = "Alliance", requiredLevel = 30, xp = 9400, objective = "Collect the Arcane Mote for the Image of Archmage Modera near the City of Dalaran.", requires = { { id = 92432, name = "An Alarming Request" } }, start = { description = "Lordamere Lake near Dalaran.", location = { 1416, 7.7, 58.8 }, npc = "Image of Archmage Modera" }, turnIn = { description = "Lordamere Lake near Dalaran.", location = { 1416, 9.2, 60 }, npc = "Image of Archmage Modera" }, items = {
+    { id = 92458, name = "Heart of Disruption", side = "Alliance", requiredLevel = 30, xp = 9400, objective = "Collect the Arcane Mote for the Image of Archmage Modera near the City of Dalaran.", description = "The Shade of the Archmage drops the Arcane Mote.", requires = { { id = 92432, name = "An Alarming Request" } }, start = { description = "Lordamere Lake near Dalaran.", location = { 1416, 7.7, 58.8 }, npc = "Image of Archmage Modera" }, turnIn = { description = "Lordamere Lake near Dalaran.", location = { 1416, 9.2, 60 }, npc = "Image of Archmage Modera" }, items = {
         { 279839 }, -- Spellguard Pauldrons
         { 279840 }, -- Renewing Footpads
         { 279841 }, -- Defender of Dalaran
     } },
-    { id = 96984, name = "Heart of Disruption", side = "Horde", requiredLevel = 30, xp = 9400, objective = "Collect the Arcane Mote in the City of Dalaran for Magus Wordeen Voidglare in Tarren Mill.", description = "Horde Dalaran attunement. Stone Tokens and Bracers of Binding can be done alongside the chain, but they are optional and are not required for attunement.", requires = { { id = 92434, name = "Blood in the Streets" } }, start = { description = "Lordamere Lake near Dalaran.", location = { 1416, 7.7, 58.8 }, npc = "Image of Archmage Modera" }, turnIn = { description = "Tarren Mill, Hillsbrad Foothills.", location = { 1424, 61.5, 20.7 }, npc = "Magus Wordeen Voidglare" }, items = {
+    { id = 96984, name = "Heart of Disruption", side = "Horde", requiredLevel = 30, xp = 9400, objective = "Collect the Arcane Mote in the City of Dalaran for Magus Wordeen Voidglare in Tarren Mill.", description = "Horde Dalaran attunement. Stone Tokens and Bracers of Binding can be done alongside the chain, but they are optional and are not required for attunement. The Shade of the Archmage drops the Arcane Mote.", requires = { { id = 92434, name = "Blood in the Streets" } }, start = { description = "Lordamere Lake near Dalaran.", location = { 1416, 7.7, 58.8 }, npc = "Image of Archmage Modera" }, turnIn = { description = "Tarren Mill, Hillsbrad Foothills.", location = { 1424, 61.5, 20.7 }, npc = "Magus Wordeen Voidglare" }, items = {
         { 279842 }, -- Battle Spaulders
         { 279843 }, -- Enchanted Sandals
         { 279844 }, -- Striking Staff
     } },
-    { id = 96987, name = "Opportunistic Education", side = "Horde", requiredLevel = 24, xp = 9400, objective = "Recover The Founding of Dalaran and deliver it to Rexxie Copperclutch.", description = "Quest data is recorded in the beta; dungeon access may be unavailable.", start = { description = "Inside the dungeon, near the sewer entrance.", npc = "Rexxie Copperclutch" }, turnIn = { description = "Inside the dungeon, near the sewer entrance.", npc = "Rexxie Copperclutch" }, items = {
+    { id = 96987, name = "Opportunistic Education", side = "Horde", requiredLevel = 24, xp = 9400, objective = "Recover The Founding of Dalaran and deliver it to Rexxie Copperclutch.", description = "Quest data is recorded in the beta; dungeon access may be unavailable. Look on the large round bookcase in the library in the northwest of the city.", start = { description = "Inside the dungeon, near the sewer entrance.", npc = "Rexxie Copperclutch" }, turnIn = { description = "Inside the dungeon, near the sewer entrance.", npc = "Rexxie Copperclutch" }, items = {
         { 279845 }, -- Solid Gold Band
         { 279846 }, -- Larcenist's Belt
     } },

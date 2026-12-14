@@ -1199,10 +1199,10 @@
       "id": 97197,
       "name": "Fragment of the Firelands",
       "side": "Horde",
-      "requiredLevel": 49,
+      "requiredLevel": 46,
       "xp": 14800,
       "objective": "Recover a Fragment of the Firelands from Magmus in Blackrock Depths for Alaana Stormwalker in Mulgore.",
-      "description": "Get the fragment from the Firelands elementals inside Blackrock Depths. Which one drops it isn't confirmed yet. Seen picked up at level 49.",
+      "description": "Magmus, the guardian outside the Imperial Seat, drops the Fragment of the Firelands.",
       "start": {
         "npc": "Alaana Stormwalker",
         "location": [1412, 33.4, 22.5],

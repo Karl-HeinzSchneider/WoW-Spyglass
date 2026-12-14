@@ -258,7 +258,7 @@
       "requiredLevel": 25,
       "xp": 8200,
       "objective": "Retrieve the Rig Blueprints and Thermaplugg's Safe Combination and bring them to Nogg in Orgrimmar.",
-      "description": "Accept Rig Wars first; completion is not required for Chief Engineer Scooty. Accept Rig Wars before Chief Engineer Scooty. If Rig Wars disappears, abandon Chief Engineer Scooty and it will reappear.",
+      "description": "Accept Rig Wars before Chief Engineer Scooty. If Rig Wars disappears, abandon Chief Engineer Scooty to restore it. Thermaplugg drops the combination for the safe on a pillar in his room.",
       "start": {
         "npc": "Nogg",
         "location": [1454, 76, 25],
