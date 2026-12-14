@@ -169,6 +169,7 @@
       "requiredLevel": 30,
       "xp": 8450,
       "objective": "Use the hide and charcoal to make rubbings of the four Tablets of I'lalai in the Drowned City.",
+      "description": "The First Tablet of I'lalai: Down the stairs after the first boss, on the left. The Second Tablet of I'lalai: Next to the boss Var'Taka. The Third Tablet of I'lalai: In Captain Dreadrise's area. The Fourth Tablet of I'lalai: Next to the last boss, Min'loth the Serpent.",
       "requires": [95770],
       "start": {
         "npc": "Kin'weelay",
@@ -239,7 +240,7 @@
       "requiredLevel": 30,
       "xp": 8450,
       "objective": "Make rubbings of the four Tablets of I'lalai in the Drowned City.",
-      "description": "Quest giver not confirmed yet. Lead-in: An Acquaintance in Southshore, taking the Savage Coast Report Bundle to Loremaster Dibbs.",
+      "description": "Quest giver not confirmed yet. Lead-in: An Acquaintance in Southshore, taking the Savage Coast Report Bundle to Loremaster Dibbs. The First Tablet of I'lalai: Down the stairs after the first boss, on the left. The Second Tablet of I'lalai: Next to the boss Var'Taka. The Third Tablet of I'lalai: In Captain Dreadrise's area. The Fourth Tablet of I'lalai: Next to the last boss, Min'loth the Serpent.",
       "requires": [95786],
       "start": {
         "npc": "Loremaster Dibbs",

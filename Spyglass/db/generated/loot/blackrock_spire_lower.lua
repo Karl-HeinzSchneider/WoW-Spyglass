@@ -130,6 +130,7 @@ Data:AddBossLoot(-16080, { -- Mor Grayhoof
     { 22322 }, -- The Jaw Breaker
     { 22325 }, -- Belt of the Trickster
     { 22398 }, -- Idol of Rejuvenation
+    { 249519 }, -- Formula: Frozen Heart of the Mountain
 })
 
 Data:AddBossLoot(-10263, { -- Burning Felguard

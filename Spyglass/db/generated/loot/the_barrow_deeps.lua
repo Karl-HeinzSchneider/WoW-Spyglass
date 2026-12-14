@@ -82,4 +82,22 @@ Data:AddTrashLoot(3052, {
     { 279304 }, -- Pattern: Eternity Pauldrons
     { 279321 }, -- Schematic: SAF-T Ultra Precision Scope
     { 279314 }, -- Plans: Azerothium Legplates
+    { 279295 }, -- Formula: Torch of Light
+    { 279298 }, -- Formula: Totem of Urgency
+    { 279301 }, -- Pattern: Elderwild Waistcord
+    { 279307 }, -- Pattern: Wild Leather Armor Kit
+    { 279308 }, -- Plans: Ironwood Blade
+    { 279309 }, -- Plans: Forest Defender's Axe
+    { 279310 }, -- Plans: Greenhammer
+    { 279311 }, -- Plans: Evergreen Shield
+    { 279319 }, -- Pattern: Cloak of Earth and Sky
+    { 279322 }, -- Schematic: Hyper Deluxe Sniper Rifle Mk XVII
+    { 279300 }, -- Formula: Idol of the Ursine Twins
+    { 279297 }, -- Formula: Libram of Infusion
+    { 279317 }, -- Pattern: Rime-encrusted Boots
+    { 279305 }, -- Pattern: Tranquil Wristguards
+    { 279303 }, -- Pattern: Elderwild Pants
+    { 279316 }, -- Pattern: Mana-infused Cord
+    { 279318 }, -- Pattern: Fel Cape
+    { 278991 }, -- Ancient Verdict
 })
