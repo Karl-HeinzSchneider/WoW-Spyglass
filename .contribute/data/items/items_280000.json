@@ -1632,6 +1632,56 @@
       "STAMINA": 9
     }
   },
+  "280208": {
+    "names": {
+      "enUS": "Bracers of the Unmade King"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_WRIST",
+    "bind": 1,
+    "icon": 7672593,
+    "sellPrice": 16360,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 11,
+      "RESISTANCE0_NAME": 44,
+      "SPELL_PENETRATION": 3,
+      "SPELL_POWER": 13,
+      "STAMINA": 14
+    }
+  },
+  "280209": {
+    "names": {
+      "enUS": "Gloves of Stolen Divinity"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 132959,
+    "sellPrice": 20690,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 21,
+      "CRIT_RATING": 14,
+      "RESISTANCE0_NAME": 123,
+      "STAMINA": 11,
+      "STRENGTH": 11
+    }
+  },
   "280210": {
     "names": {
       "enUS": "Ritualforged Breastplate"

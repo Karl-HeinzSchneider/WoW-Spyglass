@@ -58644,6 +58644,31 @@
       "STRENGTH": 9
     }
   },
+  "278446": {
+    "names": {
+      "enUS": "Cloak of the Verdant Conclave"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_CLOAK",
+    "bind": 1,
+    "icon": 133761,
+    "sellPrice": 25767,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 7,
+      "EXPERTISE_RATING": 10,
+      "RESISTANCE0_NAME": 50,
+      "STAMINA": 15,
+      "STRENGTH": 10
+    }
+  },
   "278447": {
     "names": {
       "enUS": "Sacred Glade Talwar"
@@ -59378,6 +59403,55 @@
       "ATTACK_POWER_VS_BEAST": 81,
       "NATURE_RESISTANCE": 20,
       "RESISTANCE3_NAME": 20
+    }
+  },
+  "278488": {
+    "names": {
+      "enUS": "Thaloruun, Crown of the Wild King"
+    },
+    "quality": 4,
+    "itemLevel": 75,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 7813852,
+    "sellPrice": 52967,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 15,
+      "CRIT_RATING": 21,
+      "EXPERTISE_RATING": 10,
+      "RESISTANCE0_NAME": 180,
+      "STAMINA": 20,
+      "STRENGTH": 28
+    }
+  },
+  "278495": {
+    "names": {
+      "enUS": "King's Covenant"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_NECK",
+    "bind": 1,
+    "icon": 133277,
+    "sellPrice": 32974,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 6,
+      "INTELLECT": 10,
+      "SPELL_POWER": 25
     }
   },
   "278496": {

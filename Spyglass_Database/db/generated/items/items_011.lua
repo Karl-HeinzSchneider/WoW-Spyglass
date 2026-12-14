@@ -3,6 +3,11 @@ local Data = Spyglass.Data
 
 -- { quality, itemLevel, reqLevel, classID, subclassID, slot, bind, icon, stats, sellPrice, stackCount, setID, expansionID, craftingReagent }; see Data.ITEM.
 Data:AddItems({
+    [280331] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 134047, nil, 0, 1, 0, 0, false },
+    [280347] = { 1, 10, 0, 15, 2, "INVTYPE_NON_EQUIP_IGNORE", 1, 4528721, nil, 1250, 1, 0, 0, false },
+    [280363] = { 2, 20, 15, 4, 5, "INVTYPE_SHOULDER", 1, 135037, nil, 569, 1, 0, 0, false },
+    [280369] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 975736, nil, 0, 30, 0, 0, false },
+    [280375] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 133724, nil, 0, 20, 0, 0, false },
     [280390] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 134450, nil, 0, 1, 0, 0, false },
     [280391] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 134450, nil, 0, 20, 0, 0, false },
     [280392] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 133458, nil, 0, 1, 0, 0, false },
@@ -1037,4 +1042,5 @@ Data:AddItems({
     [291005] = { 1, 20, 0, 0, 14, "INVTYPE_NON_EQUIP_IGNORE", 1, 134895, nil, 0, 20, 0, 0, false },
     [291869] = { 4, 65, 60, 4, 0, "INVTYPE_TRINKET", 1, 666950, { NATURE_RESISTANCE = 20, RESISTANCE3_NAME = 20, SPELL_DAMAGE_VS_BEAST = 47 }, 33160, 1, 0, 0, false },
     [291874] = { 0, 1, 0, 15, 0, "INVTYPE_NON_EQUIP_IGNORE", 0, 133852, nil, 1, 20, 0, 0, false },
+    [293714] = { 2, 60, 0, 15, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 132763, nil, 0, 1, 0, 0, false },
 })

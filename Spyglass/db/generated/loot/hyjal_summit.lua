@@ -222,7 +222,7 @@ Data:AddBossLoot(-250079, { -- The Wild King
     { 279025 }, -- Corrupted Chestguard of the Sentinel
     { 279026 }, -- Corrupted Chestguard of the Harbinger
     { 280213 }, -- Darkened Apotheosis Signet
-    { 278488 }, -- #278488
+    { 278488 }, -- Thaloruun, Crown of the Wild King
     { 278477 }, -- Sorlandris, Branch of a Thousand Shapes
 })
 

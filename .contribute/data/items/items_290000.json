@@ -79,5 +79,23 @@
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
+  },
+  "293714": {
+    "names": {
+      "enUS": "Damaged Undermine Supply Crate"
+    },
+    "quality": 2,
+    "itemLevel": 60,
+    "reqLevel": 0,
+    "classID": 15,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 132763,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
   }
 }
