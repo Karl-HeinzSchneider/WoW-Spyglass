@@ -532,7 +532,7 @@ Data:AddItems({
     [10440] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 132791, nil, 0, 1, 0, 0, false },
     [10441] = { 1, 15, 15, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 135229, nil, 0, 1, 0, 0, false },
     [10442] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 134577, nil, 0, 1, 0, 0, false },
-    [10443] = { 1, 48, 40, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 133471, nil, 0, 1, 0, 0, false },
+    [10443] = { 1, 48, 40, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 133471, nil, 0, 1, 0, 0, false },
     [10444] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 134537, nil, 0, 1, 0, 0, false },
     [10445] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 132594, nil, 0, 1, 0, 0, false },
     [10446] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 134120, nil, 0, 1, 0, 0, false },
