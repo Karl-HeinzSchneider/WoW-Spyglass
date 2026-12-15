@@ -242,6 +242,7 @@ Data:AddTrashLoot(329, {
     { 12811 }, -- Righteous Orb
     { 12827 }, -- Plans: Serenity
     { 12830 }, -- Plans: Corruption
+    { 254140 }, -- Pattern: Bottomless Reagent Bag
 })
 
 Data:AddQuests(329, {

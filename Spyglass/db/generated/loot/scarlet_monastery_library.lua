@@ -80,14 +80,14 @@ Data:AddTrashLoot(18902, {
 })
 
 Data:AddQuests(18902, {
-    { id = 1050, name = "Mythology of the Titans", side = "Alliance", requiredLevel = 28, xp = 8900, objective = "Retrieve Mythology of the Titans from the Monastery and bring it to Librarian Mae Paledust in Ironforge.", start = { description = "Ironforge.", location = { 1455, 74.4, 12.8 }, npc = "Librarian Mae Paledust" }, turnIn = { description = "Ironforge.", location = { 1455, 74.4, 12.8 }, npc = "Librarian Mae Paledust" }, items = {
+    { id = 1050, name = "Mythology of the Titans", side = "Alliance", requiredLevel = 28, xp = 8900, objective = "Retrieve Mythology of the Titans from the Monastery and bring it to Librarian Mae Paledust in Ironforge.", description = "Look for a green book standing on the library floor.", start = { description = "Ironforge.", location = { 1455, 74.4, 12.8 }, npc = "Librarian Mae Paledust" }, turnIn = { description = "Ironforge.", location = { 1455, 74.4, 12.8 }, npc = "Librarian Mae Paledust" }, items = {
         { 7746 }, -- Explorers' League Commendation
     } },
-    { id = 96800, name = "Past Due", side = "Alliance", requiredLevel = 30, xp = 6750, objective = "Retrieve The Lost Magic of the Runemasters from the Scarlet Monastery.", description = "The book is held by Arcanist Doan.", start = { description = "Dalaran, Alterac Mountains.", location = { 1416, 9.7, 61.9 }, npc = "Magus Olvek" }, turnIn = { description = "Dalaran, Alterac Mountains.", location = { 1416, 9.7, 61.9 }, npc = "Magus Olvek" }, items = {
+    { id = 96800, name = "Past Due", side = "Alliance", requiredLevel = 30, xp = 6750, objective = "Retrieve The Lost Magic of the Runemasters from the Scarlet Monastery.", description = "Find the book on a table on the right side of Arcanist Doan's room.", start = { description = "Dalaran, Alterac Mountains.", location = { 1416, 9.7, 61.9 }, npc = "Magus Olvek" }, turnIn = { description = "Dalaran, Alterac Mountains.", location = { 1416, 9.7, 61.9 }, npc = "Magus Olvek" }, items = {
         { 276898 }, -- Salve and Salvation
         { 276899 }, -- Knucklebound Thimble
     } },
-    { id = 1049, name = "Compendium of the Fallen", side = "Horde", requiredLevel = 28, xp = 8450, objective = "Retrieve the Compendium of the Fallen from the Monastery and return to Sage Truthseeker in Thunder Bluff.", description = "Undead cannot take this quest.", start = { description = "Thunder Bluff.", location = { 1456, 34.6, 47.6 }, npc = "Sage Truthseeker" }, turnIn = { description = "Thunder Bluff.", location = { 1456, 34.6, 47.6 }, npc = "Sage Truthseeker" }, items = {
+    { id = 1049, name = "Compendium of the Fallen", side = "Horde", requiredLevel = 28, xp = 8450, objective = "Retrieve the Compendium of the Fallen from the Monastery and return to Sage Truthseeker in Thunder Bluff.", description = "Undead cannot take this quest. Look on the bookshelf to the left just before the last turn toward Arcanist Doan.", start = { description = "Thunder Bluff.", location = { 1456, 34.6, 47.6 }, npc = "Sage Truthseeker" }, turnIn = { description = "Thunder Bluff.", location = { 1456, 34.6, 47.6 }, npc = "Sage Truthseeker" }, items = {
         { 7747 }, -- Vile Protector
         { 17508 }, -- Forcestone Buckler
         { 7749 }, -- Omega Orb

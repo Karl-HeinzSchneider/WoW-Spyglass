@@ -52,6 +52,10 @@
         {
           "item": 278666,
           "name": "Crystalstring Hornbow"
+        },
+        {
+          "item": 277172,
+          "name": "Corrupted Chillhowl Shard"
         }
       ]
     },
@@ -100,6 +104,10 @@
         {
           "item": 279497,
           "name": "Warbelt of the Wildlord"
+        },
+        {
+          "item": 277175,
+          "name": "Corrupted Tangleclaw Shard"
         }
       ]
     },
@@ -149,6 +157,10 @@
         {
           "item": 278660,
           "name": "Twin Fang Mantle"
+        },
+        {
+          "item": 277174,
+          "name": "Corrupted Dreadspinner Shard"
         }
       ]
     },
@@ -198,6 +210,10 @@
         {
           "item": 278927,
           "name": "Purified Loop"
+        },
+        {
+          "item": 277178,
+          "name": "Corrupted Sorrowful Shard"
         }
       ]
     },
@@ -247,6 +263,10 @@
         {
           "item": 278663,
           "name": "Cabochon-Stitched Leggings"
+        },
+        {
+          "item": 277179,
+          "name": "Corrupted Amethrax Shard"
         }
       ]
     },
@@ -287,6 +307,98 @@
     {
       "item": 279512,
       "name": "Ring of Feral Hunger"
+    },
+    {
+      "item": 275985,
+      "name": "Unsullied Owl Statuette"
+    },
+    {
+      "item": 279302,
+      "name": "Pattern: Outlaw's Collar"
+    },
+    {
+      "item": 279304,
+      "name": "Pattern: Eternity Pauldrons"
+    },
+    {
+      "item": 279321,
+      "name": "Schematic: SAF-T Ultra Precision Scope"
+    },
+    {
+      "item": 279314,
+      "name": "Plans: Azerothium Legplates"
+    },
+    {
+      "item": 279295,
+      "name": "Formula: Torch of Light"
+    },
+    {
+      "item": 279298,
+      "name": "Formula: Totem of Urgency"
+    },
+    {
+      "item": 279301,
+      "name": "Pattern: Elderwild Waistcord"
+    },
+    {
+      "item": 279307,
+      "name": "Pattern: Wild Leather Armor Kit"
+    },
+    {
+      "item": 279308,
+      "name": "Plans: Ironwood Blade"
+    },
+    {
+      "item": 279309,
+      "name": "Plans: Forest Defender's Axe"
+    },
+    {
+      "item": 279310,
+      "name": "Plans: Greenhammer"
+    },
+    {
+      "item": 279311,
+      "name": "Plans: Evergreen Shield"
+    },
+    {
+      "item": 279319,
+      "name": "Pattern: Cloak of Earth and Sky"
+    },
+    {
+      "item": 279322,
+      "name": "Schematic: Hyper Deluxe Sniper Rifle Mk XVII"
+    },
+    {
+      "item": 279300,
+      "name": "Formula: Idol of the Ursine Twins"
+    },
+    {
+      "item": 279297,
+      "name": "Formula: Libram of Infusion"
+    },
+    {
+      "item": 279317,
+      "name": "Pattern: Rime-encrusted Boots"
+    },
+    {
+      "item": 279305,
+      "name": "Pattern: Tranquil Wristguards"
+    },
+    {
+      "item": 279303,
+      "name": "Pattern: Elderwild Pants"
+    },
+    {
+      "item": 279316,
+      "name": "Pattern: Mana-infused Cord"
+    },
+    {
+      "item": 279318,
+      "name": "Pattern: Fel Cape"
+    },
+    {
+      "item": 278991,
+      "name": "Ancient Verdict"
     }
   ]
 }

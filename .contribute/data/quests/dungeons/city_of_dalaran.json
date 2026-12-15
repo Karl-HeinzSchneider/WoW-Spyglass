@@ -7,7 +7,7 @@
       "requiredLevel": 24,
       "xp": 9400,
       "objective": "Retrieve a Fel Infused Blossom from Dalaran's central garden.",
-      "description": "Quest data is recorded in the beta; dungeon access may be unavailable.",
+      "description": "Quest data is recorded in the beta; dungeon access may be unavailable. Loot the Fel Infused Blossom after defeating the Fel Ancient.",
       "start": {
         "npc": "Shylamiir",
         "location": [1453, 31.5, 62.6],
@@ -112,6 +112,7 @@
       "requiredLevel": 30,
       "xp": 9400,
       "objective": "Collect the Arcane Mote for the Image of Archmage Modera near the City of Dalaran.",
+      "description": "The Shade of the Archmage drops the Arcane Mote.",
       "requires": [92432],
       "start": {
         "npc": "Image of Archmage Modera",
@@ -145,7 +146,7 @@
       "requiredLevel": 30,
       "xp": 9400,
       "objective": "Collect the Arcane Mote in the City of Dalaran for Magus Wordeen Voidglare in Tarren Mill.",
-      "description": "Horde Dalaran attunement. Stone Tokens and Bracers of Binding can be done alongside the chain, but they are optional and are not required for attunement.",
+      "description": "Horde Dalaran attunement. Stone Tokens and Bracers of Binding can be done alongside the chain, but they are optional and are not required for attunement. The Shade of the Archmage drops the Arcane Mote.",
       "requires": [92434],
       "start": {
         "npc": "Image of Archmage Modera",
@@ -257,7 +258,7 @@
       "requiredLevel": 24,
       "xp": 9400,
       "objective": "Recover The Founding of Dalaran and deliver it to Rexxie Copperclutch.",
-      "description": "Quest data is recorded in the beta; dungeon access may be unavailable.",
+      "description": "Quest data is recorded in the beta; dungeon access may be unavailable. Look on the large round bookcase in the library in the northwest of the city.",
       "start": {
         "npc": "Rexxie Copperclutch",
         "description": "Inside the dungeon, near the sewer entrance."

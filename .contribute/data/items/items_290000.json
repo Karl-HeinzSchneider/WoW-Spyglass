@@ -44,14 +44,14 @@
       "enUS": "Wild God's Blessing"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 72,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
     "slot": "INVTYPE_TRINKET",
     "bind": 1,
     "icon": 666950,
-    "sellPrice": 33160,
+    "sellPrice": 46660,
     "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
@@ -59,7 +59,7 @@
     "stats": {
       "NATURE_RESISTANCE": 20,
       "RESISTANCE3_NAME": 20,
-      "SPELL_DAMAGE_VS_BEAST": 47
+      "SPELL_DAMAGE_VS_BEAST": 53
     }
   },
   "291874": {
@@ -76,6 +76,24 @@
     "icon": 133852,
     "sellPrice": 1,
     "stackCount": 20,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "293714": {
+    "names": {
+      "enUS": "Damaged Undermine Supply Crate"
+    },
+    "quality": 2,
+    "itemLevel": 60,
+    "reqLevel": 0,
+    "classID": 15,
+    "subclassID": 0,
+    "slot": "INVTYPE_NON_EQUIP_IGNORE",
+    "bind": 1,
+    "icon": 132763,
+    "sellPrice": 0,
+    "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false

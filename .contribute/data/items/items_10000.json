@@ -7851,7 +7851,7 @@
     "classID": 12,
     "subclassID": 0,
     "slot": "INVTYPE_NON_EQUIP_IGNORE",
-    "bind": 1,
+    "bind": 4,
     "icon": 133471,
     "sellPrice": 0,
     "stackCount": 1,
@@ -108180,20 +108180,21 @@
       "enUS": "Shard of the Scale"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
     "slot": "INVTYPE_TRINKET",
     "bind": 1,
     "icon": 134317,
-    "sellPrice": 33858,
+    "sellPrice": 39195,
     "stackCount": 1,
     "setID": 241,
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "MANA_REGENERATION": 10
+      "MANA_REGENERATION": 8,
+      "SPELL_DAMAGE_VS_DRAGONKIN": 33
     }
   },
   "17067": {
@@ -108201,21 +108202,21 @@
       "enUS": "Ancient Cornerstone Grimoire"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
     "slot": "INVTYPE_HOLDABLE",
     "bind": 1,
     "icon": 133739,
-    "sellPrice": 33858,
+    "sellPrice": 43213,
     "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "SPELL_POWER": 20,
+      "SPELL_POWER": 21,
       "SPIRIT": 7,
       "STAMINA": 8
     }
@@ -108225,20 +108226,20 @@
       "enUS": "Deathbringer"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 0,
     "slot": "INVTYPE_WEAPON",
     "bind": 1,
     "icon": 132400,
-    "sellPrice": 84646,
+    "sellPrice": 108032,
     "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 47.24
+      "DAMAGE_PER_SECOND": 51.55
     }
   },
   "17073": {
@@ -108268,20 +108269,20 @@
       "enUS": "Vis'kag the Bloodletter"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 7,
     "slot": "INVTYPE_WEAPON",
     "bind": 1,
     "icon": 135316,
-    "sellPrice": 84646,
+    "sellPrice": 108032,
     "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 47.31
+      "DAMAGE_PER_SECOND": 51.54
     }
   },
   "17078": {
@@ -108289,14 +108290,14 @@
       "enUS": "Sapphiron Drape"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
     "slot": "INVTYPE_CLOAK",
     "bind": 1,
     "icon": 133768,
-    "sellPrice": 25393,
+    "sellPrice": 29396,
     "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
@@ -108306,10 +108307,10 @@
       "CRIT_RATING": 7,
       "FROST_RESISTANCE": 6,
       "INTELLECT": 11,
-      "RESISTANCE0_NAME": 50,
+      "RESISTANCE0_NAME": 52,
       "RESISTANCE4_NAME": 6,
       "RESISTANCE6_NAME": 6,
-      "SPELL_POWER": 16,
+      "SPELL_POWER": 18,
       "STAMINA": 9
     }
   },
@@ -116288,21 +116289,21 @@
       "enUS": "Eskhandar's Left Claw"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 13,
     "slot": "INVTYPE_WEAPONOFFHAND",
     "bind": 1,
     "icon": 134297,
-    "sellPrice": 84646,
+    "sellPrice": 108032,
     "stackCount": 1,
     "setID": 261,
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 8,
-      "DAMAGE_PER_SECOND": 47,
+      "AGILITY": 9,
+      "DAMAGE_PER_SECOND": 51.67,
       "STRENGTH": 7
     }
   },
@@ -116311,20 +116312,20 @@
       "enUS": "Eskhandar's Right Claw"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 13,
     "slot": "INVTYPE_WEAPONMAINHAND",
     "bind": 1,
     "icon": 134297,
-    "sellPrice": 84646,
+    "sellPrice": 108032,
     "stackCount": 1,
     "setID": 261,
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 47
+      "DAMAGE_PER_SECOND": 51.67
     }
   },
   "18204": {
@@ -116345,10 +116346,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
+      "ATTACK_POWER": 16,
+      "ATTACK_POWER_VS_HUMANOID": 15,
       "CRIT_RATING": 14,
       "HIT_RATING": 10,
       "RESISTANCE0_NAME": 50,
-      "STAMINA": 15
+      "STAMINA": 10
     }
   },
   "18205": {
@@ -116356,22 +116359,23 @@
       "enUS": "Eskhandar's Collar"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
     "slot": "INVTYPE_NECK",
     "bind": 1,
     "icon": 132501,
-    "sellPrice": 33858,
+    "sellPrice": 39195,
     "stackCount": 1,
     "setID": 261,
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
+      "ATTACK_POWER": 22,
+      "ATTACK_POWER_VS_HUMANOID": 27,
       "CRIT_RATING": 14,
-      "DODGE_RATING": 12,
-      "STAMINA": 14
+      "STAMINA": 12
     }
   },
   "18206": {
@@ -118713,21 +118717,21 @@
       "enUS": "Quel'Serrar"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 7,
     "slot": "INVTYPE_WEAPONMAINHAND",
     "bind": 1,
     "icon": 135271,
-    "sellPrice": 84646,
+    "sellPrice": 108032,
     "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 47.25,
-      "STAMINA": 11
+      "DAMAGE_PER_SECOND": 51.5,
+      "STAMINA": 13
     }
   },
   "18349": {
@@ -127316,21 +127320,22 @@
       "enUS": "Ring of Binding"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
     "slot": "INVTYPE_FINGER",
     "bind": 1,
     "icon": 133355,
-    "sellPrice": 33858,
+    "sellPrice": 39195,
     "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DEFENSE_SKILL_RATING": 4,
-      "RESISTANCE0_NAME": 50,
+      "DEFENSE_SKILL_RATING": 6,
+      "EXPERTISE_RATING": 5,
+      "RESISTANCE0_NAME": 40,
       "SPELL_RESISTANCE_ALL_SCHOOLS": 8
     }
   },

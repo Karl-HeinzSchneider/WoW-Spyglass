@@ -72,6 +72,7 @@
       "requiredLevel": 16,
       "xp": 5600,
       "objective": "Bring the Book of Ur from Shadowfang Keep to Keeper Bel'dugur.",
+      "description": "Look against the wall of the round room to the left of Fenrus on the third floor.",
       "start": {
         "npc": "Keeper Bel'dugur",
         "location": [1458, 53.7, 54.5],

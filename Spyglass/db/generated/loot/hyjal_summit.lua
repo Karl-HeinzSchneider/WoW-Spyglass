@@ -44,6 +44,8 @@ Data:AddBossLoot(-250076, { -- Ancient of Decay
     { 279486 }, -- Dynastic Breastplate
     { 278217 }, -- Wyr'raendor, the Rotcleaver
     { 278216 }, -- Bulwark of Lost Seasons
+    { 272403 }, -- Valiant's Waistguard
+    { 278497 }, -- Cord of Ancient Burden
 })
 
 Data:AddBossLoot(3339, { -- Time-Lost Battalion
@@ -85,6 +87,8 @@ Data:AddBossLoot(3340, { -- Sylvestris Dusksong
     { 278295 }, -- Girdle of Soothing Winds
     { 278296 }, -- Aerieguard Breastplate
     { 278547 }, -- Nighthunt Signet
+    { 278298 }, -- Skywarden Pendant
+    { 278537 }, -- Great-Horn Gauntlets
 })
 
 Data:AddBossLoot(-250070, { -- Old Gloomlurker
@@ -126,6 +130,8 @@ Data:AddBossLoot(3345, { -- Gharalis the Abyssal
     { 278504 }, -- Gharalis' Nightmare
     { 279491 }, -- Stagspeaker Sash
     { 278441 }, -- Dreamless Sky Epaulets
+    { 278545 }, -- Dawnbloom Bracers
+    { 279492 }, -- Boots of Gentle Rain
 })
 
 Data:AddBossLoot(-250077, { -- Kathris the Haunted
@@ -139,6 +145,7 @@ Data:AddBossLoot(-250077, { -- Kathris the Haunted
     { 278453 }, -- Whisperchain Amulet
     { 278445 }, -- Vambraces of Bound Spirit
     { 278474 }, -- Legplates of Mourning
+    { 278505 }, -- Shackles of Lost Sisters
 })
 
 Data:AddBossLoot(-249787, { -- Anara Chillwind
@@ -158,6 +165,8 @@ Data:AddBossLoot(-249787, { -- Anara Chillwind
     { 278310 }, -- Gauntlets of Lunar Resolve
     { 278311 }, -- Ring of Last Light
     { 278524 }, -- Moon Guard Warhelm
+    { 278538 }, -- Oath of Elune
+    { 279487 }, -- Shoulders of the First Priestess
 })
 
 Data:AddBossLoot(3342, { -- Elder Minderel
@@ -173,6 +182,12 @@ Data:AddBossLoot(3342, { -- Elder Minderel
     { 278542 }, -- Dreamsap Wristguards
     { 278313 }, -- Cowl of Winter's Grace
     { 278541 }, -- Vest of Unshackled Beasts
+    { 278222 }, -- Beastbreaker
+    { 278322 }, -- Bearclaw Bracers
+    { 278501 }, -- Blackthorne Boots
+    { 278323 }, -- Great Bear's Mark
+    { 278321 }, -- Snowdrift Bindings
+    { 278544 }, -- Wildfang Chainmail
 })
 
 Data:AddBossLoot(-250074, { -- Tracker Stillwind
@@ -185,6 +200,8 @@ Data:AddBossLoot(-250074, { -- Tracker Stillwind
     { 278412 }, -- Cloak of the Unerring
     { 278389 }, -- Wildweave Pants
     { 278502 }, -- Stillwind's Bindings
+    { 278410 }, -- Spaulders of the King's Hunt
+    { 16665 }, -- Tome of Tranquilizing Shot
 })
 
 Data:AddBossLoot(3347, { -- Council of Thorns
@@ -192,6 +209,16 @@ Data:AddBossLoot(3347, { -- Council of Thorns
     { 278506 }, -- Ring of Root and Star
     { 279488 }, -- Nightsaber Leggings
     { 279490 }, -- Vanguard Greathelm
+    { 278269 }, -- Basaltus' Seal
+    { 278259 }, -- Phantom Commander Cloak
+    { 278456 }, -- Rootbinder's Boots
+    { 278443 }, -- Leggings of Ancient Council
+    { 278407 }, -- Gloves of Flourishing Grace
+    { 278408 }, -- Chaps of Faded Reverie
+    { 278457 }, -- Starsong Circlet
+    { 278454 }, -- Astralthorn Dagger
+    { 278409 }, -- Ashleaf Treads
+    { 278447 }, -- Sacred Glade Talwar
 })
 
 Data:AddBossLoot(3348, { -- Nythus the Dreambound
@@ -203,6 +230,8 @@ Data:AddBossLoot(3348, { -- Nythus the Dreambound
     { 278473 }, -- Sky-Shorn Bracers
     { 278475 }, -- Gorget of Remorse
     { 278464 }, -- Gloves of Bitter Service
+    { 278441 }, -- Dreamless Sky Epaulets
+    { 266151 }, -- Twisted Bough of the World Tree
 })
 
 Data:AddBossLoot(-250079, { -- The Wild King
@@ -210,8 +239,14 @@ Data:AddBossLoot(-250079, { -- The Wild King
     { 279025 }, -- Corrupted Chestguard of the Sentinel
     { 279026 }, -- Corrupted Chestguard of the Harbinger
     { 280213 }, -- Darkened Apotheosis Signet
-    { 278488 }, -- #278488
+    { 278488 }, -- Thaloruun, Crown of the Wild King
     { 278477 }, -- Sorlandris, Branch of a Thousand Shapes
+    { 278427 }, -- Worldspine Maul
+    { 278481 }, -- Final Bloom Spaulders
+    { 279482 }, -- Mantle of Malignant Ascension
+    { 280207 }, -- Amalgamation Splitter
+    { 278487 }, -- Wild God's Favor
+    { 291869 }, -- Wild God's Blessing
 })
 
 Data:AddTrashLoot(2981, {
@@ -221,4 +256,13 @@ Data:AddTrashLoot(2981, {
     { 279517 }, -- Frost Giant Belt
     { 279518 }, -- Nordrassil's Ward
     { 279513 }, -- Dream's Divide
+    { 279315 }, -- Pattern: Robes of Fiery Devastation
+    { 279300 }, -- Formula: Idol of the Ursine Twins
+    { 279297 }, -- Formula: Libram of Infusion
+    { 279317 }, -- Pattern: Rime-encrusted Boots
+    { 279305 }, -- Pattern: Tranquil Wristguards
+    { 279306 }, -- Pattern: Mourning Handguards
+    { 279316 }, -- Pattern: Mana-infused Cord
+    { 279318 }, -- Pattern: Fel Cape
+    { 279302 }, -- Pattern: Outlaw's Collar
 })

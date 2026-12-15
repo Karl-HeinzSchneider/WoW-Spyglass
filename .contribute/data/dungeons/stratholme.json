@@ -1022,6 +1022,10 @@
     {
       "item": 12830,
       "name": "Plans: Corruption"
+    },
+    {
+      "item": 254140,
+      "name": "Pattern: Bottomless Reagent Bag"
     }
   ],
   "quests": [5263, 5213, 5282, 6163, 5125, 8945, 5463, 5262, 5212, 5243, 5214, 5848, 5122, 84330]

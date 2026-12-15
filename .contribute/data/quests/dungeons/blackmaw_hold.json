@@ -203,7 +203,7 @@
       "requiredLevel": 47,
       "xp": 11300,
       "objective": "Find the Totem of Ursoc and the Totem of Ursol inside Blackmaw Hold. Then, return them to Lorekeeper Nok at Ursolan.",
-      "description": "Needs Timbermaw Hold reputation Neutral or better. The required level isn't confirmed yet.",
+      "description": "Requires Neutral or better reputation with Timbermaw Hold. Totem of Ursol: In the Depths of the Elders, near Elder Shaman Bloodmane. Totem of Ursoc: In the Depths of the Burrow.",
       "start": {
         "npc": "Lorekeeper Nok",
         "location": [1447, 41.4, 20],
