@@ -1,0 +1,96 @@
+{
+  "quests": [
+    {
+      "id": 7490,
+      "name": "Victory for the Horde",
+      "side": "Horde",
+      "requiredLevel": 60,
+      "objective": "Bring the Head of Onyxia to Thrall in Orgrimmar.",
+      "followUps": [7491],
+      "start": {
+        "item": 18422
+      },
+      "turnIn": {
+        "npc": "Thrall",
+        "description": "Grommash Hold, Orgrimmar"
+      },
+      "items": []
+    },
+    {
+      "id": 7491,
+      "name": "For All To See",
+      "side": "Horde",
+      "requiredLevel": 60,
+      "objective": "Speak to Overlord Runthak in Orgrimmar to choose your reward.",
+      "requires": [7490],
+      "start": {
+        "npc": "Thrall",
+        "description": "Grommash Hold, Orgrimmar"
+      },
+      "turnIn": {
+        "npc": "Overlord Runthak",
+        "description": "Valley of Strength, Orgrimmar"
+      },
+      "items": [
+        {
+          "item": 18403,
+          "name": "Dragonslayer's Signet"
+        },
+        {
+          "item": 18404,
+          "name": "Onyxia Tooth Pendant"
+        },
+        {
+          "item": 18406,
+          "name": "Onyxia Blood Talisman"
+        }
+      ]
+    },
+    {
+      "id": 7495,
+      "name": "Victory for the Alliance",
+      "side": "Alliance",
+      "requiredLevel": 60,
+      "objective": "Bring the Head of Onyxia to Highlord Bolvar Fordragon in Stormwind.",
+      "followUps": [7496],
+      "start": {
+        "item": 18423
+      },
+      "turnIn": {
+        "npc": "Highlord Bolvar Fordragon",
+        "description": "Stormwind Keep"
+      },
+      "items": []
+    },
+    {
+      "id": 7496,
+      "name": "Celebrating Good Times",
+      "side": "Alliance",
+      "requiredLevel": 60,
+      "objective": "Speak to Major Mattingly in Stormwind to choose your reward.",
+      "requires": [7495],
+      "start": {
+        "npc": "Highlord Bolvar Fordragon",
+        "description": "Stormwind Keep"
+      },
+      "turnIn": {
+        "npc": "Major Mattingly",
+        "description": "Valley of Heroes, Stormwind"
+      },
+      "items": [
+        {
+          "item": 18403,
+          "name": "Dragonslayer's Signet"
+        },
+        {
+          "item": 18404,
+          "name": "Onyxia Tooth Pendant"
+        },
+        {
+          "item": 18406,
+          "name": "Onyxia Blood Talisman"
+        }
+      ]
+    }
+  ]
+}

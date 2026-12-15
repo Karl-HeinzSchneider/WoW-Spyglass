@@ -30,3 +30,26 @@ Data:AddBossLoot(1084, { -- Onyxia
     { 21106 }, -- Draconic for Dummies
     { 21108 }, -- Draconic for Dummies
 })
+
+Data:AddQuests(249, {
+    { id = 7490, name = "Victory for the Horde", side = "Horde", requiredLevel = 60, objective = "Bring the Head of Onyxia to Thrall in Orgrimmar.", followUps = { 7491 }, start = { item = 18422 }, turnIn = { description = "Grommash Hold, Orgrimmar", npc = "Thrall" }, items = {} },
+    { id = 7491, name = "For All To See", side = "Horde", requiredLevel = 60, objective = "Speak to Overlord Runthak in Orgrimmar to choose your reward.", requires = { { id = 7490, name = "Victory for the Horde" } }, start = { description = "Grommash Hold, Orgrimmar", npc = "Thrall" }, turnIn = { description = "Valley of Strength, Orgrimmar", npc = "Overlord Runthak" }, items = {
+        { 18403 }, -- Dragonslayer's Signet
+        { 18404 }, -- Onyxia Tooth Pendant
+        { 18406 }, -- Onyxia Blood Talisman
+    } },
+    { id = 7495, name = "Victory for the Alliance", side = "Alliance", requiredLevel = 60, objective = "Bring the Head of Onyxia to Highlord Bolvar Fordragon in Stormwind.", followUps = { 7496 }, start = { item = 18423 }, turnIn = { description = "Stormwind Keep", npc = "Highlord Bolvar Fordragon" }, items = {} },
+    { id = 7496, name = "Celebrating Good Times", side = "Alliance", requiredLevel = 60, objective = "Speak to Major Mattingly in Stormwind to choose your reward.", requires = { { id = 7495, name = "Victory for the Alliance" } }, start = { description = "Stormwind Keep", npc = "Highlord Bolvar Fordragon" }, turnIn = { description = "Valley of Heroes, Stormwind", npc = "Major Mattingly" }, items = {
+        { 18403 }, -- Dragonslayer's Signet
+        { 18404 }, -- Onyxia Tooth Pendant
+        { 18406 }, -- Onyxia Blood Talisman
+    } },
+    { id = 7509, name = "The Forging of Quel'Serrar", side = "Both", requiredLevel = 60, objective = "Heat the Unfired Ancient Blade in Onyxia's breath, then drive it into her corpse to temper it.", requires = { { id = 7508, name = "The Forging of Quel'Serrar" } }, start = { description = "Athenaeum, Dire Maul", npc = "Lorekeeper Lydros" }, turnIn = { description = "Athenaeum, Dire Maul", npc = "Lorekeeper Lydros" }, items = {
+        { 18348 }, -- Quel'Serrar
+    } },
+})
+
+Data:AddItemTokenRewards({
+    [18422] = { 18403, 18404, 18406 }, -- Head of Onyxia
+    [18423] = { 18403, 18404, 18406 }, -- Head of Onyxia
+})

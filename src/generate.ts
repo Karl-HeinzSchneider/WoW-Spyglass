@@ -224,6 +224,26 @@ function emitQuestDefinitions(quests: CuratedQuest[], ref: Reference, questsByID
   ].join("");
 }
 
+/** A raid boss's quest starter can open the reward choices from that quest and its listed follow-ups. */
+function raidQuestItemRewards(file: CuratedFile, questsByID: Map<number, CuratedQuest>): Map<number, Set<number>> {
+  const rewards = new Map<number, Set<number>>();
+  const questIDs = new Set(file.data.encounters.flatMap((encounter) => encounter.quests ?? []));
+  for (const id of questIDs) {
+    const quest = questsByID.get(id);
+    if (quest?.start?.item === undefined) continue;
+
+    const starter = quest.start.item;
+    const itemIDs = rewards.get(starter) ?? new Set<number>();
+    for (const questID of [id, ...(quest.followUps ?? [])]) {
+      for (const { item } of questsByID.get(questID)?.items ?? []) {
+        if (item !== undefined) itemIDs.add(item);
+      }
+    }
+    if (itemIDs.size > 0) rewards.set(starter, itemIDs);
+  }
+  return rewards;
+}
+
 function emitLoot(file: CuratedFile, ref: Reference, questsByID: Map<number, CuratedQuest>): string {
   const rel = sourceLabel(file.path);
   const out = [header(rel), "local Data = Spyglass.Data\n"];
@@ -250,6 +270,16 @@ function emitLoot(file: CuratedFile, ref: Reference, questsByID: Map<number, Cur
       out.push(emitQuest(questsByID.get(questID)!, ref, questsByID));
     }
     out.push("})\n");
+  }
+  if (ref.instances.get(file.data.map)?.type === "raid") {
+    const rewards = raidQuestItemRewards(file, questsByID);
+    if (rewards.size > 0) {
+      out.push("\nData:AddItemTokenRewards({\n");
+      for (const [starter, itemIDs] of rewards) {
+        out.push(`    [${starter}] = ${luaValue([...itemIDs])}, -- ${nameOf(ref, "items", starter)}\n`);
+      }
+      out.push("})\n");
+    }
   }
   return out.join("");
 }
