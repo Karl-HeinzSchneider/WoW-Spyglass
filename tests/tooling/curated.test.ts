@@ -362,6 +362,31 @@ test("unlisted prerequisite and follow-up quests ship without becoming dungeon q
   );
 });
 
+test("raid quest starters open the distinct rewards from their quest and listed follow-ups", () => {
+  const ref = {
+    ...dungeonChecker(false).ref,
+    items: new Map(),
+    recipes: new Map(),
+    skillLines: new Map(),
+    categories: new Map(),
+  };
+  const config: Config = { build: "test", locales: ["enUS"], excludeMaps: [], itemsPerFile: 100 };
+  const file = dungeonFile({
+    encounters: [{ id: 2747, quests: [25, 27], loot: [{ item: 100 }] }],
+    quests: [25, 26, 27],
+  });
+  const quests = questFile([
+    { id: 25, start: { item: 100 }, followUps: [26], items: [{ item: 200 }] },
+    { id: 26, items: [{ item: 200 }, { item: 201 }] },
+    { id: 27, start: { item: 101 }, items: [] },
+  ]);
+  const output = () => build(ref, [file], [quests], [], config).core.get("loot/test_dungeon.lua") ?? "";
+
+  assert.doesNotMatch(output(), /Data:AddItemTokenRewards/);
+  ref.instances.get(36)!.type = "raid";
+  assert.match(output(), /Data:AddItemTokenRewards\(\{\n    \[100\] = \{ 200, 201 \},[^\n]*\n\}\)/);
+});
+
 test("a split map: each file needs an id, a boss may be in one of them only, one in none is a warning", () => {
   const part = (slug: string, data: Partial<CuratedFile["data"]>): CuratedFile => ({
     ...dungeonFile({ trash: [], ...data }),

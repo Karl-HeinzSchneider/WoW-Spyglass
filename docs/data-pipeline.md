@@ -146,7 +146,8 @@ removes stale files and returns the number of changes. `npm run generate:check` 
   encounters that file lists; the English name of such a part is its file's `name`. Curated-only
   bosses use their negative NPC ids, and a curated encounter's `rare` flag is emitted with its boss metadata.
 - `loot/<slug>.lua` is written for every instance file `hasLoot` is true for: a boss's drops via
-  `AddBossLoot`, the trash via `AddTrashLoot`, the quests via `AddQuests`.
+  `AddBossLoot`, the trash via `AddTrashLoot`, the quests via `AddQuests`. For quests attached to raid
+  bosses, a starting item links to the rewards of that quest and its listed follow-ups via `AddItemTokenRewards`.
 - `quest-definitions.lua` is written when quest files define prerequisites or follow-ups not listed
   on any dungeon page. It registers those quests with `AddQuestDefinitions` so their details can open
   without adding them to a dungeon's quest list.

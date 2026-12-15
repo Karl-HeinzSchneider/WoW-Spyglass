@@ -319,9 +319,9 @@ set the database knows (`HasItems`) toggles it: the set's name (`Data:GetSetName
 per item of the set (`Data:GetSetItems`), in loot-list order (armor type, then slot), eight per
 line. The item tooltip on a slot shows the game's set bonuses.
 
-A plain click on a Forever Tier 1 token opens the same popup with its possible rewards.
-Each reward matches the token’s armor slot and belongs to one of its eligible classes.
-Hover over a reward icon for its item tooltip or over the title for the token tooltip.
+A plain click on a Forever Tier 1 token opens the same popup with the pieces that match its
+armor slot and eligible classes. Clicking the Head of Onyxia opens the three quest reward choices.
+Hover over a reward icon for its item tooltip or over the title for the starting item's tooltip.
 
 The set's name is hoverable (`TitleButton`, sized to the title): the tooltip is the set part of
 the clicked item's tooltip data (`C_TooltipInfo.GetItemByID`), copied line by line with the
