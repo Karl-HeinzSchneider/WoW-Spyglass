@@ -89,6 +89,7 @@ Data:AddBossLoot(3340, { -- Sylvestris Dusksong
     { 278547 }, -- Nighthunt Signet
     { 278298 }, -- Skywarden Pendant
     { 278537 }, -- Great-Horn Gauntlets
+    { 278499 }, -- Kindred Bands
 })
 
 Data:AddBossLoot(-250070, { -- Old Gloomlurker
@@ -202,6 +203,7 @@ Data:AddBossLoot(-250074, { -- Tracker Stillwind
     { 278502 }, -- Stillwind's Bindings
     { 278410 }, -- Spaulders of the King's Hunt
     { 16665 }, -- Tome of Tranquilizing Shot
+    { 278411 }, -- Legplates of Predatory Instinct
 })
 
 Data:AddBossLoot(3347, { -- Council of Thorns
@@ -209,8 +211,6 @@ Data:AddBossLoot(3347, { -- Council of Thorns
     { 278506 }, -- Ring of Root and Star
     { 279488 }, -- Nightsaber Leggings
     { 279490 }, -- Vanguard Greathelm
-    { 278269 }, -- Basaltus' Seal
-    { 278259 }, -- Phantom Commander Cloak
     { 278456 }, -- Rootbinder's Boots
     { 278443 }, -- Leggings of Ancient Council
     { 278407 }, -- Gloves of Flourishing Grace
@@ -230,8 +230,8 @@ Data:AddBossLoot(3348, { -- Nythus the Dreambound
     { 278473 }, -- Sky-Shorn Bracers
     { 278475 }, -- Gorget of Remorse
     { 278464 }, -- Gloves of Bitter Service
-    { 278441 }, -- Dreamless Sky Epaulets
     { 266151 }, -- Twisted Bough of the World Tree
+    { 278507 }, -- Dream Prison Shackles
 })
 
 Data:AddBossLoot(-250079, { -- The Wild King
@@ -265,4 +265,5 @@ Data:AddTrashLoot(2981, {
     { 279316 }, -- Pattern: Mana-infused Cord
     { 279318 }, -- Pattern: Fel Cape
     { 279302 }, -- Pattern: Outlaw's Collar
+    { 279519 }, -- Gift of Cenarius
 })

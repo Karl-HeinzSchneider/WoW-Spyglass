@@ -276,7 +276,36 @@
       "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\dellynar_songwood.blp",
       "displayID": 142070,
       "npc": 259911,
-      "loot": []
+      "loot": [
+        {
+          "item": 278943,
+          "name": "Bracers of Elsewhere"
+        },
+        {
+          "item": 278937,
+          "name": "Flickerstep Treads"
+        },
+        {
+          "item": 278975,
+          "name": "Inverted Stopwatch"
+        },
+        {
+          "item": 278941,
+          "name": "Songwood Grasps"
+        },
+        {
+          "item": 278671,
+          "name": "Parallax"
+        },
+        {
+          "item": 278940,
+          "name": "Circlet of Preserved Moments"
+        },
+        {
+          "item": 278945,
+          "name": "The Uncertain Circle"
+        }
+      ]
     },
     {
       "id": 3485,
@@ -284,7 +313,40 @@
       "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\ravus_and_darlissa.blp",
       "displayID": 105317,
       "npc": 259905,
-      "loot": []
+      "loot": [
+        {
+          "item": 278969,
+          "name": "Idol of Primal Attraction"
+        },
+        {
+          "item": 278670,
+          "name": "Edge of Obsession"
+        },
+        {
+          "item": 278964,
+          "name": "Darlissa's Embrace"
+        },
+        {
+          "item": 278916,
+          "name": "Waistguard of Hidden Splendor"
+        },
+        {
+          "item": 278967,
+          "name": "Kilt of Eternal Devotion"
+        },
+        {
+          "item": 279034,
+          "name": "Corrupted Gloves of the Warden"
+        },
+        {
+          "item": 279035,
+          "name": "Corrupted Gloves of the Sentinel"
+        },
+        {
+          "item": 279036,
+          "name": "Corrupted Gloves of the Harbinger"
+        }
+      ]
     },
     {
       "id": 3490,
@@ -292,7 +354,28 @@
       "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\sonya_darkhallow.blp",
       "displayID": 142071,
       "npc": 259912,
-      "loot": []
+      "loot": [
+        {
+          "item": 278977,
+          "name": "Nightwarden Bindings"
+        },
+        {
+          "item": 279037,
+          "name": "Corrupted Leggings of the Warden"
+        },
+        {
+          "item": 279038,
+          "name": "Corrupted Leggings of the Sentinel"
+        },
+        {
+          "item": 279039,
+          "name": "Corrupted Leggings of the Harbinger"
+        },
+        {
+          "item": 278957,
+          "name": "Buriza-Do Kyanon"
+        }
+      ]
     }
   ],
   "trash": [
@@ -399,6 +482,10 @@
     {
       "item": 278991,
       "name": "Ancient Verdict"
+    },
+    {
+      "item": 18291,
+      "name": "Schematic: Force Reactive Disk"
     }
   ]
 }

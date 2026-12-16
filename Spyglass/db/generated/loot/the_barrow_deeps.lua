@@ -73,6 +73,35 @@ Data:AddBossLoot(3484, { -- Amethrax
     { 277179 }, -- Corrupted Amethrax Shard
 })
 
+Data:AddBossLoot(3487, { -- Del'lynar Songwood
+    { 278943 }, -- #278943
+    { 278937 }, -- #278937
+    { 278975 }, -- #278975
+    { 278941 }, -- #278941
+    { 278671 }, -- #278671
+    { 278940 }, -- #278940
+    { 278945 }, -- #278945
+})
+
+Data:AddBossLoot(3485, { -- Ravus and Darlissa
+    { 278969 }, -- #278969
+    { 278670 }, -- #278670
+    { 278964 }, -- #278964
+    { 278916 }, -- #278916
+    { 278967 }, -- #278967
+    { 279034 }, -- Corrupted Gloves of the Warden
+    { 279035 }, -- Corrupted Gloves of the Sentinel
+    { 279036 }, -- Corrupted Gloves of the Harbinger
+})
+
+Data:AddBossLoot(3490, { -- Sonya Darkhallow
+    { 278977 }, -- #278977
+    { 279037 }, -- Corrupted Leggings of the Warden
+    { 279038 }, -- Corrupted Leggings of the Sentinel
+    { 279039 }, -- Corrupted Leggings of the Harbinger
+    { 278957 }, -- #278957
+})
+
 Data:AddTrashLoot(3052, {
     { 278992 }, -- Barrow Bastion
     { 279511 }, -- Rootsilk Cuffs
@@ -100,4 +129,5 @@ Data:AddTrashLoot(3052, {
     { 279316 }, -- Pattern: Mana-infused Cord
     { 279318 }, -- Pattern: Fel Cape
     { 278991 }, -- Ancient Verdict
+    { 18291 }, -- Schematic: Force Reactive Disk
 })

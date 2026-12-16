@@ -223,15 +223,17 @@
       "requiredLevel": 9,
       "xp": 2700,
       "objective": "Place the explosives beside the forge in the Deadmines.",
-      "description": "Use the Extra-Destructive Explosives to start this quest.",
+      "description": "Alba Fairmoon gives you the Extra-Destructive Explosives when you accept the quest.",
       "requires": [92752],
       "start": {
-        "item": 254553,
-        "description": "Use the Extra-Destructive Explosives quest-start item."
+        "npc": "Alba Fairmoon",
+        "location": [1436, 52.4, 53],
+        "description": "Sentinel Hill inn, Westfall"
       },
       "turnIn": {
         "npc": "Alba Fairmoon",
-        "description": "Alba Fairmoon, in the hills behind Moonbrook (at the Deadmines exit), Westfall"
+        "location": [1436, 38.7, 83.7],
+        "description": "At the Deadmines exit in the hills behind Moonbrook, Westfall"
       },
       "items": []
     },
@@ -397,10 +399,13 @@
       "description": "First quest of the Toxic Soil chain.",
       "start": {
         "npc": "Alba Fairmoon",
-        "location": [1436, 53, 53.3]
+        "location": [1436, 52.4, 53],
+        "description": "Sentinel Hill inn, Westfall"
       },
       "turnIn": {
-        "npc": "Alba Fairmoon"
+        "npc": "Alba Fairmoon",
+        "location": [1436, 52.4, 53],
+        "description": "Sentinel Hill inn, Westfall"
       },
       "items": []
     },
@@ -415,10 +420,13 @@
       "requires": [92742],
       "start": {
         "npc": "Alba Fairmoon",
-        "location": [1436, 53, 53.3]
+        "location": [1436, 52.4, 53],
+        "description": "Sentinel Hill inn, Westfall"
       },
       "turnIn": {
-        "npc": "Alba Fairmoon"
+        "npc": "Alba Fairmoon",
+        "location": [1436, 52.4, 53],
+        "description": "Sentinel Hill inn, Westfall"
       },
       "items": []
     },
@@ -433,10 +441,13 @@
       "requires": [92744],
       "start": {
         "npc": "Alba Fairmoon",
-        "location": [1436, 53, 53.3]
+        "location": [1436, 52.4, 53],
+        "description": "Sentinel Hill inn, Westfall"
       },
       "turnIn": {
-        "npc": "Alba Fairmoon"
+        "npc": "Alba Fairmoon",
+        "location": [1436, 52.4, 53],
+        "description": "Sentinel Hill inn, Westfall"
       },
       "items": []
     },
@@ -451,10 +462,13 @@
       "requires": [92745],
       "start": {
         "npc": "Alba Fairmoon",
-        "location": [1436, 53, 53.3]
+        "location": [1436, 52.4, 53],
+        "description": "Sentinel Hill inn, Westfall"
       },
       "turnIn": {
-        "npc": "Alba Fairmoon"
+        "npc": "Alba Fairmoon",
+        "location": [1436, 52.4, 53],
+        "description": "Sentinel Hill inn, Westfall"
       },
       "items": []
     },
@@ -468,7 +482,8 @@
       "requires": [92747],
       "start": {
         "npc": "Alba Fairmoon",
-        "location": [1436, 53, 53.3]
+        "location": [1436, 52.4, 53],
+        "description": "Sentinel Hill inn, Westfall"
       },
       "turnIn": {
         "npc": "Sprite Jumpsprocket",
