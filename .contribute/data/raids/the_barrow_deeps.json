@@ -376,6 +376,25 @@
           "name": "Buriza-Do Kyanon"
         }
       ]
+    },
+    {
+      "id": -259913,
+      "name": "Umbrinoth",
+      "npc": 259913,
+      "loot": [
+        {
+          "item": 278913,
+          "name": "Umbrinoth's Heart"
+        },
+        {
+          "item": 278946,
+          "name": "Deepburn Mantle"
+        },
+        {
+          "item": 278988,
+          "name": "Legionmaster's Handgrips"
+        }
+      ]
     }
   ],
   "trash": [
