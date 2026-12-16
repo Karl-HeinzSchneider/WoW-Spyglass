@@ -38,7 +38,7 @@ Data:AddQuests(3065, {
         { 279899 }, -- Catacomb Cloak
         { 279900 }, -- Deepgrave Trousers
     } },
-    { id = 96403, name = "Important Heirlooms", side = "Both", requiredLevel = 10, xp = 2950, objective = "Collect 8 Dwarven Heirlooms from the Hall of Thanes.", start = { description = "By the bridge / vault entrance in Ironforge.", location = { 1455, 43.5, 52 }, npc = "Thom Filch" }, turnIn = { description = "Thom Filch, near the dungeon entrance", location = { 1455, 32.6, 44.6 }, npc = "Thom Filch" }, items = {
+    { id = 96403, name = "Important Heirlooms", side = "Both", requiredLevel = 10, xp = 2950, objective = "Collect 8 Dwarven Heirlooms from the Hall of Thanes.", start = { description = "By the bridge / vault entrance in Ironforge.", location = { 1455, 32.2, 44.5 }, npc = "Thom Filch" }, turnIn = { description = "Thom Filch, near the dungeon entrance", location = { 1455, 32.6, 44.6 }, npc = "Thom Filch" }, items = {
         { 279898 }, -- Dwarven Tome
         { 280096 }, -- Tomb Robber's Gloves
     } },

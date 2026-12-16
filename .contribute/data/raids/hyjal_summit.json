@@ -342,6 +342,10 @@
         {
           "item": 278537,
           "name": "Great-Horn Gauntlets"
+        },
+        {
+          "item": 278499,
+          "name": "Kindred Bands"
         }
       ]
     },
@@ -776,6 +780,10 @@
         {
           "item": 16665,
           "name": "Tome of Tranquilizing Shot"
+        },
+        {
+          "item": 278411,
+          "name": "Legplates of Predatory Instinct"
         }
       ]
     },
@@ -799,14 +807,6 @@
         {
           "item": 279490,
           "name": "Vanguard Greathelm"
-        },
-        {
-          "item": 278269,
-          "name": "Basaltus' Seal"
-        },
-        {
-          "item": 278259,
-          "name": "Phantom Commander Cloak"
         },
         {
           "item": 278456,
@@ -882,12 +882,12 @@
           "name": "Gloves of Bitter Service"
         },
         {
-          "item": 278441,
-          "name": "Dreamless Sky Epaulets"
-        },
-        {
           "item": 266151,
           "name": "Twisted Bough of the World Tree"
+        },
+        {
+          "item": 278507,
+          "name": "Dream Prison Shackles"
         }
       ]
     },
@@ -1009,6 +1009,10 @@
     {
       "item": 279302,
       "name": "Pattern: Outlaw's Collar"
+    },
+    {
+      "item": 279519,
+      "name": "Gift of Cenarius"
     }
   ]
 }

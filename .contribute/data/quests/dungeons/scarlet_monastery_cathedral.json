@@ -165,7 +165,7 @@
       "side": "Alliance",
       "class": "Paladin",
       "requiredLevel": 35,
-      "objective": "Find the Torn Letter (a player reports it from a Burning Blade Summoner) and return to Katherine the Pure.",
+      "objective": "Loot the Torn Letter from a Burning Blade Summoner at the Mannoroc Coven, then bring it and the Broken Hammer to Katherine the Pure.",
       "requires": [96438],
       "start": {
         "location": [1443, 52.7, 84.8],

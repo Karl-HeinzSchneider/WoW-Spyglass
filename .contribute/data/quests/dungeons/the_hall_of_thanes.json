@@ -89,7 +89,7 @@
       "objective": "Collect 8 Dwarven Heirlooms from the Hall of Thanes.",
       "start": {
         "npc": "Thom Filch",
-        "location": [1455, 43.5, 52],
+        "location": [1455, 32.2, 44.5],
         "description": "By the bridge / vault entrance in Ironforge."
       },
       "turnIn": {
@@ -163,7 +163,7 @@
       "start": {
         "item": 274268,
         "location": [1426, 77, 60],
-        "description": "Dark Iron Map, dropped by Dark Iron Spies at Ironband's Compound, Dun Morogh"
+        "description": "Dark Iron Spies at Ironband's Compound in Dun Morogh drop the map. Look around 77.0, 60.0."
       },
       "turnIn": {
         "npc": "Earthseer Farsen",
