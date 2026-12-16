@@ -109,8 +109,9 @@ read from the tooltip's slot line through the hidden `SpyglassScanTooltip`
 (`scanEquipErrors`), which is exact for this client's proficiencies. Item and spell tooltips are
 followed by the node's `tooltip` lines (a list, or a function of the node).
 
-Shift-click on item or spell rows, popup slots, set titles, or info pane items inserts the
-link at the cursor in the active chat input and preserves its focus.
+Shift-click on item or spell rows, popup slots, set titles, or info pane items passes the
+link to Blizzard's `HandleModifiedItemClick`. If it returns false, Spyglass tries
+`ChatFrameUtil.InsertLink` and then inserts into the visible active chat box if needed.
 
 ### Item lists
 
