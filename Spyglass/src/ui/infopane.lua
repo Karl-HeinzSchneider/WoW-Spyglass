@@ -224,7 +224,7 @@ function SpyglassInfoPaneMixin:AddWidget(view, node, index, widget)
         frame:SetScript("OnClick", function()
             local link = select(2, C_Item.GetItemInfo(itemID))
             if link then
-                HandleModifiedItemClick(link)
+                app.ui.HandleModifiedLinkClick(link)
             end
         end)
     elseif widget.bar then

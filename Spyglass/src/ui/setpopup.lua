@@ -210,7 +210,7 @@ function SpyglassSetPopupMixin:LinkSet()
     end
     local _, link = C_Item.GetItemInfo(itemID)
     if link then
-        HandleModifiedItemClick(link)
+        app.ui.HandleModifiedLinkClick(link)
     else
         C_Item.RequestLoadItemDataByID(itemID)
     end

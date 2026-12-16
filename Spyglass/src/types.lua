@@ -31,6 +31,7 @@
 ---@field mainWindow Spyglass.MainWindow  # set in SpyglassMainWindowMixin:OnLoad
 ---@field recipePopup Spyglass.RecipePopup  # set in SpyglassRecipePopupMixin:OnLoad
 ---@field setPopup Spyglass.SetPopup  # set in SpyglassSetPopupMixin:OnLoad
+---@field HandleModifiedLinkClick fun(link: string): boolean  # inserts links from the browser (links.lua)
 ---@field HidePopups fun()  # hides the recipe and set popups (recipepopup.lua)
 ---@field modelPreview Spyglass.ModelPreview  # set in SpyglassModelPreviewMixin:OnLoad
 ---@field SetIconQuality fun(ring: Texture, quality?: Enum.ItemQuality)  # tints an icon's ring in the quality color, nil = plain (view.lua)

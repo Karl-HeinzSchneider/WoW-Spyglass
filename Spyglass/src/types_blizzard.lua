@@ -61,6 +61,12 @@ SidePanelTabButtonMixin = {} --[[@as SidePanelTabButtonMixin]]
 ---@field GetSkillLineInfoByID fun(skillLineID: number): SkillLineAttributes?
 C_SkillInfo = {} --[[@as C_SkillInfo]]
 
+-- Blizzard_ChatFrameBase: chat input and link insertion.
+---@class ChatFrameUtil
+---@field GetActiveWindow fun(): EditBox?
+---@field InsertLink fun(link: string): boolean
+ChatFrameUtil = {} --[[@as ChatFrameUtil]]
+
 -- ColoredProgressBarTemplate (Blizzard_SharedXML/Camelot/ProgressBars/ColoredProgressBar.lua):
 -- the character frame's skill and reputation bar.
 ---@class ColoredProgressBarMixin : Frame

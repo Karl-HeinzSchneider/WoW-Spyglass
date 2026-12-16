@@ -109,6 +109,10 @@ read from the tooltip's slot line through the hidden `SpyglassScanTooltip`
 (`scanEquipErrors`), which is exact for this client's proficiencies. Item and spell tooltips are
 followed by the node's `tooltip` lines (a list, or a function of the node).
 
+Shift-click on item or spell rows, popup slots, set titles, or info pane items passes the
+link to Blizzard's `HandleModifiedItemClick`. If it returns false, Spyglass tries
+`ChatFrameUtil.InsertLink` and then inserts into the visible active chat box if needed.
+
 ### Item lists
 
 On a weapon or armor row, a checkmark at the bottom right of the item icon means the
@@ -332,8 +336,9 @@ the set's name and items, and redraws when the item arrives. The client has no c
 set, so shift-click on the name links the clicked item instead, whose tooltip shows the set.
 
 `SpyglassItemSlotTemplate` / `SpyglassItemSlotMixin` is the 32px icon with count and quality
-border that every slot uses (`SetItem` / `SetSpell`, tooltip on hover, `HandleModifiedItemClick`
-on click, alt-click toggles the item in the active list). The background is the main window's pane atlas (`UI-Character-Info-General-BG`) under
+border shared by all popup slots (`SetItem` / `SetSpell`). Hover shows the tooltip,
+Shift-click inserts the link into the active chat input, and Alt-click toggles the item in the
+active list. The background is the main window's pane atlas (`UI-Character-Info-General-BG`) under
 the tooltip border, with the template's own translucent backdrop switched off. A popup redraws
 on `GET_ITEM_INFO_RECEIVED`; the view hides them on `Refresh` and on page changes, because their
 anchor row is reused.

@@ -477,7 +477,7 @@ function SpyglassListRowMixin:OnClick(button)
         end
     elseif node.onClick then
         node.onClick(node, button)
-    elseif self.link and HandleModifiedItemClick(self.link) then
+    elseif self.link and app.ui.HandleModifiedLinkClick(self.link) then
         -- Shift-click linked to chat, ctrl-click previewed in the dressing room, etc.
         return
     elseif app.api.IsFolder(node) then

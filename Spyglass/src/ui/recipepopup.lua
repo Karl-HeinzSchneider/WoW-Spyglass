@@ -104,7 +104,7 @@ function SpyglassItemSlotMixin:OnClick(button)
             self:OnEnter()
         end
     elseif self.link then
-        HandleModifiedItemClick(self.link)
+        app.ui.HandleModifiedLinkClick(self.link)
     elseif self.itemID then
         C_Item.RequestLoadItemDataByID(self.itemID)
     end
