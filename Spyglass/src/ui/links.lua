@@ -6,13 +6,15 @@ app.ui = app.ui or {}
 ---@param link string
 ---@return boolean handled
 function app.ui.HandleModifiedLinkClick(link)
-    if InCombatLockdown() and IsModifiedClick("CHATLINK") then
-        local editBox = ChatFrameUtil.GetActiveWindow()
-        if editBox then
-            -- Forever's InsertLink also refocuses the chat box, which can be blocked in combat.
-            editBox:Insert(link)
-            return true
-        end
+    if not IsModifiedClick("CHATLINK") then
+        return HandleModifiedItemClick(link)
     end
-    return HandleModifiedItemClick(link)
+
+    local editBox = ChatFrameUtil.GetActiveWindow()
+    if not editBox then
+        return false
+    end
+
+    editBox:Insert(link)
+    return true
 end

@@ -109,9 +109,8 @@ read from the tooltip's slot line through the hidden `SpyglassScanTooltip`
 (`scanEquipErrors`), which is exact for this client's proficiencies. Item and spell tooltips are
 followed by the node's `tooltip` lines (a list, or a function of the node).
 
-Shift-click inserts the link at the cursor in an open chat box. In combat, item and spell
-rows, popup slots, set titles, info pane items, and quest links insert into the active chat
-box directly and preserve its focus.
+Shift-click on item or spell rows, popup slots, set titles, or info pane items inserts the
+link at the cursor in the active chat input and preserves its focus.
 
 ### Item lists
 
@@ -284,8 +283,8 @@ registers itself with the character frame, so it can't be inherited): the title 
   class from `Data:GetQuest`), the title wrapped on the left, the progress on the right from
   `C_QuestLog` (`IsQuestFlaggedCompleted`, `IsOnQuest`, `ReadyForTurnIn` / `IsComplete`), from
   `app.questInfo` (`quests.lua`), which the list's quest banners use too. Each line is a button
-  that shows the game's quest tooltip on hover (`GameTooltip:SetHyperlink` with `GetQuestLink`).
-  Shift-click inserts the quest link into chat. The pane requests missing quest data
+  that behaves like a quest link in chat: hover shows the game's quest tooltip (`GameTooltip:SetHyperlink` with `GetQuestLink`), a modified click goes through
+  `HandleModifiedItemClick`. A quest the client hasn't loaded has no link yet; it is asked for
   once (`C_QuestLog.RequestLoadQuestByID`) and `QUEST_DATA_LOAD_RESULT` redraws the pane, until
   then the tooltip shows the curated title, id, `requiredLevel`, `objective` and optional
   `description` from `Data:GetQuest`. Curated start and turn-in details and prerequisite quests
@@ -336,8 +335,9 @@ the set's name and items, and redraws when the item arrives. The client has no c
 set, so shift-click on the name links the clicked item instead, whose tooltip shows the set.
 
 `SpyglassItemSlotTemplate` / `SpyglassItemSlotMixin` is the 32px icon with count and quality
-border that every slot uses (`SetItem` / `SetSpell`, tooltip on hover, the shared link handler
-on click, alt-click toggles the item in the active list). The background is the main window's pane atlas (`UI-Character-Info-General-BG`) under
+border shared by all popup slots (`SetItem` / `SetSpell`). Hover shows the tooltip,
+Shift-click inserts the link into the active chat input, and Alt-click toggles the item in the
+active list. The background is the main window's pane atlas (`UI-Character-Info-General-BG`) under
 the tooltip border, with the template's own translucent backdrop switched off. A popup redraws
 on `GET_ITEM_INFO_RECEIVED`; the view hides them on `Refresh` and on page changes, because their
 anchor row is reused.

@@ -197,6 +197,6 @@ end
 function Quests.HandleModifiedClick(questID)
     local link = Quests.Link(questID)
     if link then
-        app.ui.HandleModifiedLinkClick(link)
+        HandleModifiedItemClick(link)
     end
 end
