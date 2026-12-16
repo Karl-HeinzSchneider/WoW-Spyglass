@@ -1054,7 +1054,7 @@ Data:AddInstance(3052, {
     icon = "Interface\\Icons\\Achievement_Dungeon_ClassicRaider",
     background = 7963774,
     backgroundCoords = { 0, 1, 0.158, 0.842 },
-    bosses = { 3491, 3486, 3489, 3483, 3484, 3487, 3485, 3490 },
+    bosses = { 3491, 3486, 3489, 3483, 3484, 3487, 3485, 3490, -259913 },
 })
 Data:AddBoss(3491, { instanceID = 3052, order = 0, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\chillhowl.blp", displayID = 141938 }) -- Chillhowl
 Data:AddBoss(3486, { instanceID = 3052, order = 1, displayID = 145087 }) -- Elder Tangleclaw
@@ -1064,6 +1064,7 @@ Data:AddBoss(3484, { instanceID = 3052, order = 4, portrait = "Interface\\AddOns
 Data:AddBoss(3487, { instanceID = 3052, order = 5, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\dellynar_songwood.blp", displayID = 142070 }) -- Del'lynar Songwood
 Data:AddBoss(3485, { instanceID = 3052, order = 6, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\ravus_and_darlissa.blp", displayID = 105317 }) -- Ravus and Darlissa
 Data:AddBoss(3490, { instanceID = 3052, order = 7, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\sonya_darkhallow.blp", displayID = 142071 }) -- Sonya Darkhallow
+Data:AddBoss(-259913, { instanceID = 3052 }) -- Umbrinoth
 
 -- The Hall of Thanes
 Data:AddInstance(3065, {

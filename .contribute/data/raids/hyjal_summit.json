@@ -502,10 +502,6 @@
           "name": "Stagspeaker Sash"
         },
         {
-          "item": 278441,
-          "name": "Dreamless Sky Epaulets"
-        },
-        {
           "item": 278545,
           "name": "Dawnbloom Bracers"
         },
@@ -839,6 +835,10 @@
         {
           "item": 278447,
           "name": "Sacred Glade Talwar"
+        },
+        {
+          "item": 278458,
+          "name": "Bracers of Natural Order"
         }
       ]
     },
@@ -888,6 +888,14 @@
         {
           "item": 278507,
           "name": "Dream Prison Shackles"
+        },
+        {
+          "item": 278441,
+          "name": "Dreamless Sky Epaulets"
+        },
+        {
+          "item": 278448,
+          "name": "Lucid Slumber Leggings"
         }
       ]
     },
@@ -945,6 +953,26 @@
         {
           "item": 291869,
           "name": "Wild God's Blessing"
+        },
+        {
+          "item": 278486,
+          "name": "Mortal King Legguards"
+        },
+        {
+          "item": 280205,
+          "name": "Cloak of Wild Majesty"
+        },
+        {
+          "item": 280209,
+          "name": "Gloves of Stolen Divinity"
+        },
+        {
+          "item": 280210,
+          "name": "Ritualforged Breastplate"
+        },
+        {
+          "item": 280211,
+          "name": "Bracers of Borrowed Power"
         }
       ]
     }

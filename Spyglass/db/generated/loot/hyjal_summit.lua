@@ -130,7 +130,6 @@ Data:AddBossLoot(3345, { -- Gharalis the Abyssal
     { 280206 }, -- Abysswalker Greathammer
     { 278504 }, -- Gharalis' Nightmare
     { 279491 }, -- Stagspeaker Sash
-    { 278441 }, -- Dreamless Sky Epaulets
     { 278545 }, -- Dawnbloom Bracers
     { 279492 }, -- Boots of Gentle Rain
 })
@@ -219,6 +218,7 @@ Data:AddBossLoot(3347, { -- Council of Thorns
     { 278454 }, -- Astralthorn Dagger
     { 278409 }, -- Ashleaf Treads
     { 278447 }, -- Sacred Glade Talwar
+    { 278458 }, -- Bracers of Natural Order
 })
 
 Data:AddBossLoot(3348, { -- Nythus the Dreambound
@@ -232,6 +232,8 @@ Data:AddBossLoot(3348, { -- Nythus the Dreambound
     { 278464 }, -- Gloves of Bitter Service
     { 266151 }, -- Twisted Bough of the World Tree
     { 278507 }, -- Dream Prison Shackles
+    { 278441 }, -- Dreamless Sky Epaulets
+    { 278448 }, -- Lucid Slumber Leggings
 })
 
 Data:AddBossLoot(-250079, { -- The Wild King
@@ -247,6 +249,11 @@ Data:AddBossLoot(-250079, { -- The Wild King
     { 280207 }, -- Amalgamation Splitter
     { 278487 }, -- Wild God's Favor
     { 291869 }, -- Wild God's Blessing
+    { 278486 }, -- Mortal King Legguards
+    { 280205 }, -- Cloak of Wild Majesty
+    { 280209 }, -- Gloves of Stolen Divinity
+    { 280210 }, -- Ritualforged Breastplate
+    { 280211 }, -- Bracers of Borrowed Power
 })
 
 Data:AddTrashLoot(2981, {

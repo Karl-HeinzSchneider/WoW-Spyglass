@@ -102,6 +102,12 @@ Data:AddBossLoot(3490, { -- Sonya Darkhallow
     { 278957 }, -- #278957
 })
 
+Data:AddBossLoot(-259913, { -- Umbrinoth
+    { 278913 }, -- #278913
+    { 278946 }, -- #278946
+    { 278988 }, -- #278988
+})
+
 Data:AddTrashLoot(3052, {
     { 278992 }, -- Barrow Bastion
     { 279511 }, -- Rootsilk Cuffs
