@@ -12031,6 +12031,28 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "269027": {
+    "names": {
+      "enUS": "Sonya's Darkened Glaive"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 7,
+    "slot": "INVTYPE_WEAPON",
+    "bind": 1,
+    "icon": 7816729,
+    "sellPrice": 111878,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DAMAGE_PER_SECOND": 51.6,
+      "STAMINA": -11
+    }
+  },
   "269233": {
     "names": {
       "enUS": "Ashen Infused Crystal"

@@ -3,6 +3,7 @@ local Data = Spyglass.Data
 
 -- { quality, itemLevel, reqLevel, classID, subclassID, slot, bind, icon, stats, sellPrice, stackCount, setID, expansionID, craftingReagent }; see Data.ITEM.
 Data:AddItems({
+    [216635] = { 2, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 133595, nil, 0, 1, 0, 0, false },
     [216636] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 133448, nil, 0, 1, 0, 0, false },
     [216637] = { 1, 1, 0, 15, 0, "INVTYPE_NON_EQUIP_IGNORE", 0, 134070, nil, 2500, 99, 0, 0, false },
     [216645] = { 2, 1, 0, 5, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 136192, nil, 0, 1, 0, 0, false },
@@ -2502,5 +2503,4 @@ Data:AddItems({
     [250605] = { 2, 37, 32, 2, 6, "INVTYPE_2HWEAPON", 2, 135131, { AGILITY = 13, ATTACK_POWER = 10, DAMAGE_PER_SECOND = 25.61 }, 2501, 1, 0, 0, false },
     [250606] = { 2, 38, 33, 2, 4, "INVTYPE_WEAPONMAINHAND", 2, 133490, { DAMAGE_PER_SECOND = 20.6, SPELL_POWER = 5, STRENGTH = 4 }, 9416, 1, 0, 0, false },
     [250607] = { 2, 41, 36, 2, 15, "INVTYPE_WEAPON", 2, 135641, { ATTACK_POWER = 14, DAMAGE_PER_SECOND = 22.94 }, 11906, 1, 0, 0, false },
-    [250608] = { 2, 43, 38, 2, 5, "INVTYPE_2HWEAPON", 2, 133040, { AGILITY = 14, DAMAGE_PER_SECOND = 32.57, STRENGTH = 9 }, 4356, 1, 0, 0, false },
 })

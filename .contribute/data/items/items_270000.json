@@ -60542,6 +60542,32 @@
       "STAMINA": 5
     }
   },
+  "278556": {
+    "names": {
+      "enUS": "Sayaadstep Sandals"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 132570,
+    "sellPrice": 31667,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 25,
+      "RESISTANCE0_NAME": 74,
+      "SPELL_DAMAGE_DONE": 13,
+      "SPELL_HEALING_DONE": 37,
+      "SPIRIT": 11,
+      "STAMINA": 12
+    }
+  },
   "278567": {
     "names": {
       "enUS": "Stromgarde Hood"
@@ -60629,6 +60655,33 @@
       "INTELLECT": 10,
       "RESISTANCE0_NAME": 148,
       "SPELL_POWER": 26
+    }
+  },
+  "278608": {
+    "names": {
+      "enUS": "Demonhide Harness"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 132720,
+    "sellPrice": 57998,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 215,
+      "SPELL_DAMAGE_DONE": 15,
+      "SPELL_HEALING_DONE": 44,
+      "SPIRIT": 20,
+      "STAMINA": 23
     }
   },
   "278611": {
@@ -60966,6 +61019,27 @@
       "STAMINA": 24
     }
   },
+  "278665": {
+    "names": {
+      "enUS": "Riftbite"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 0,
+    "slot": "INVTYPE_WEAPON",
+    "bind": 1,
+    "icon": 7816730,
+    "sellPrice": 103970,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DAMAGE_PER_SECOND": 51.67
+    }
+  },
   "278666": {
     "names": {
       "enUS": "Crystalstring Hornbow"
@@ -61064,6 +61138,81 @@
       "HIT_RATING": 15,
       "INTELLECT": 15,
       "STAMINA": 23
+    }
+  },
+  "278670": {
+    "names": {
+      "enUS": "Edge of Obsession"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 15,
+    "slot": "INVTYPE_WEAPON",
+    "bind": 1,
+    "icon": 7869437,
+    "sellPrice": 108821,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 14,
+      "ATTACK_POWER_VS_DEMON": 33,
+      "DAMAGE_PER_SECOND": 51.67,
+      "STAMINA": 6
+    }
+  },
+  "278671": {
+    "names": {
+      "enUS": "Parallax"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 10,
+    "slot": "INVTYPE_2HWEAPON",
+    "bind": 1,
+    "icon": 135141,
+    "sellPrice": 136526,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DAMAGE_PER_SECOND": 49.84,
+      "HASTE_RATING": 20,
+      "INTELLECT": 25,
+      "MANA_REGENERATION": 4,
+      "SPELL_POWER": 98,
+      "STAMINA": 27
+    }
+  },
+  "278678": {
+    "names": {
+      "enUS": "Drazhuul, Harvester of Empires"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 6,
+    "slot": "INVTYPE_2HWEAPON",
+    "bind": 1,
+    "icon": 135126,
+    "sellPrice": 139997,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "ATTACK_POWER_VS_DEMON": 75,
+      "DAMAGE_PER_SECOND": 67.11,
+      "HIT_RATING": 16,
+      "STAMINA": 16,
+      "STRENGTH": 25
     }
   },
   "278744": {
@@ -61179,6 +61328,32 @@
       "SPELL_DAMAGE_DONE": 18,
       "SPELL_HEALING_DONE": 55,
       "SPIRIT": 23
+    }
+  },
+  "278916": {
+    "names": {
+      "enUS": "Waistguard of Hidden Splendor"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_WAIST",
+    "bind": 1,
+    "icon": 132517,
+    "sellPrice": 38301,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 28,
+      "INTELLECT": 9,
+      "RESISTANCE0_NAME": 445,
+      "SPELL_DAMAGE_DONE": 10,
+      "SPELL_HEALING_DONE": 29,
+      "STAMINA": 7
     }
   },
   "278918": {
@@ -61534,6 +61709,31 @@
       "STRENGTH": 19
     }
   },
+  "278937": {
+    "names": {
+      "enUS": "Flickerstep Treads"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 132553,
+    "sellPrice": 49353,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "ATTACK_POWER_VS_ELEMENTAL": 33,
+      "INTELLECT": 18,
+      "RESISTANCE0_NAME": 307,
+      "STAMINA": 14,
+      "STRENGTH": 22
+    }
+  },
   "278938": {
     "names": {
       "enUS": "Venomclasp Gauntlets"
@@ -61583,6 +61783,56 @@
       "STAMINA": 10
     }
   },
+  "278940": {
+    "names": {
+      "enUS": "Circlet of Preserved Moments"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 133076,
+    "sellPrice": 33113,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 26,
+      "RESISTANCE0_NAME": 87,
+      "SPELL_DAMAGE_DONE": 29,
+      "SPELL_HEALING_DONE": 86
+    }
+  },
+  "278941": {
+    "names": {
+      "enUS": "Songwood Grasps"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 132948,
+    "sellPrice": 27915,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HASTE_RATING": 10,
+      "HIT_RATING": 19,
+      "INTELLECT": 12,
+      "RESISTANCE0_NAME": 131,
+      "SPELL_POWER": 19,
+      "STAMINA": 12
+    }
+  },
   "278942": {
     "names": {
       "enUS": "Gravesilk Mantle"
@@ -61609,6 +61859,78 @@
       "STAMINA": 21
     }
   },
+  "278943": {
+    "names": {
+      "enUS": "Bracers of Elsewhere"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_WRIST",
+    "bind": 1,
+    "icon": 132604,
+    "sellPrice": 31087,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 8,
+      "RESISTANCE0_NAME": 195,
+      "SPELL_PENETRATION": 5,
+      "SPELL_POWER": 15,
+      "STAMINA": 11
+    }
+  },
+  "278944": {
+    "names": {
+      "enUS": "Waistguard of the Inexorable"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_WAIST",
+    "bind": 1,
+    "icon": 132523,
+    "sellPrice": 40365,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "ATTACK_POWER_VS_HUMANOID": 51,
+      "RESISTANCE0_NAME": 458,
+      "STAMINA": 17,
+      "STRENGTH": 19
+    }
+  },
+  "278945": {
+    "names": {
+      "enUS": "The Uncertain Circle"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_FINGER",
+    "bind": 1,
+    "icon": 133363,
+    "sellPrice": 41765,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 20,
+      "EXPERTISE_RATING": 9,
+      "STAMINA": 12
+    }
+  },
   "278947": {
     "names": {
       "enUS": "Hands of the Ancestors"
@@ -61632,6 +61954,28 @@
       "SPELL_DAMAGE_DONE": 18,
       "SPELL_HEALING_DONE": 53,
       "SPIRIT": 16
+    }
+  },
+  "278957": {
+    "names": {
+      "enUS": "Buriza-Do Kyanon"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 18,
+    "slot": "INVTYPE_RANGEDRIGHT",
+    "bind": 1,
+    "icon": 7826351,
+    "sellPrice": 81883,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 8,
+      "DAMAGE_PER_SECOND": 40.16
     }
   },
   "278958": {
@@ -61777,6 +62121,372 @@
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
+  },
+  "278964": {
+    "names": {
+      "enUS": "Darlissa's Embrace"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_ROBE",
+    "bind": 1,
+    "icon": 132658,
+    "sellPrice": 41601,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "RESISTANCE0_NAME": 107,
+      "SPELL_DAMAGE_VS_DEMON": 35,
+      "SPELL_PENETRATION": 6,
+      "SPELL_POWER": 30,
+      "STAMINA": 19
+    }
+  },
+  "278965": {
+    "names": {
+      "enUS": "Lover's Guile"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_WAIST",
+    "bind": 1,
+    "icon": 132514,
+    "sellPrice": 26309,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 21,
+      "HIT_RATING": 12,
+      "RESISTANCE0_NAME": 118,
+      "STAMINA": 16,
+      "STRENGTH": 12
+    }
+  },
+  "278966": {
+    "names": {
+      "enUS": "Footpads of Secret Trysts"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 132537,
+    "sellPrice": 39405,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 10,
+      "RESISTANCE0_NAME": 144,
+      "SPELL_POWER": 19,
+      "SPIRIT": 20,
+      "STAMINA": 11
+    }
+  },
+  "278967": {
+    "names": {
+      "enUS": "Kilt of Eternal Devotion"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_LEGS",
+    "bind": 1,
+    "icon": 134660,
+    "sellPrice": 63115,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "INTELLECT": 27,
+      "RESISTANCE0_NAME": 390,
+      "SPELL_DAMAGE_DONE": 15,
+      "SPELL_HEALING_DONE": 44,
+      "SPIRIT": 12,
+      "STAMINA": 16
+    }
+  },
+  "278968": {
+    "names": {
+      "enUS": "Mantle of Desire"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 135062,
+    "sellPrice": 55329,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HASTE_RATING": 10,
+      "INTELLECT": 12,
+      "RESISTANCE0_NAME": 594,
+      "SPELL_POWER": 14,
+      "STRENGTH": 29
+    }
+  },
+  "278969": {
+    "names": {
+      "enUS": "Idol of Primal Attraction"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 8,
+    "slot": "INVTYPE_RELIC",
+    "bind": 1,
+    "icon": 134912,
+    "sellPrice": 31797,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
+  "278971": {
+    "names": {
+      "enUS": "Gloves of Distant Self"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 132954,
+    "sellPrice": 21355,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 21,
+      "INTELLECT": 16,
+      "RESISTANCE0_NAME": 67,
+      "SPELL_POWER": 25
+    }
+  },
+  "278972": {
+    "names": {
+      "enUS": "Hood of Fractured Halls"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HEAD",
+    "bind": 1,
+    "icon": 133126,
+    "sellPrice": 44430,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 20,
+      "HIT_RATING": 17,
+      "INTELLECT": 11,
+      "RESISTANCE0_NAME": 175,
+      "STAMINA": 17,
+      "STRENGTH": 22
+    }
+  },
+  "278975": {
+    "names": {
+      "enUS": "Inverted Stopwatch"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_TRINKET",
+    "bind": 1,
+    "icon": 134377,
+    "sellPrice": 44492,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HASTE_RATING": 15
+    }
+  },
+  "278976": {
+    "names": {
+      "enUS": "Footpads of Final Judgment"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_FEET",
+    "bind": 1,
+    "icon": 132558,
+    "sellPrice": 36921,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "INTELLECT": 19,
+      "RESISTANCE0_NAME": 76,
+      "SPELL_DAMAGE_VS_HUMANOID": 30,
+      "SPELL_POWER": 21,
+      "STAMINA": 8
+    }
+  },
+  "278977": {
+    "names": {
+      "enUS": "Nightwarden Bindings"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_WRIST",
+    "bind": 1,
+    "icon": 7699543,
+    "sellPrice": 31125,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 19,
+      "HIT_RATING": 15,
+      "RESISTANCE0_NAME": 94,
+      "STAMINA": 10
+    }
+  },
+  "278978": {
+    "names": {
+      "enUS": "Bracers of Unending Watch"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_WRIST",
+    "bind": 1,
+    "icon": 132609,
+    "sellPrice": 37182,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HASTE_RATING": 13,
+      "INTELLECT": 10,
+      "RESISTANCE0_NAME": 201,
+      "SPELL_DAMAGE_DONE": 10,
+      "SPELL_HEALING_DONE": 29,
+      "STAMINA": 12
+    }
+  },
+  "278979": {
+    "names": {
+      "enUS": "Warden's Resolve"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_CHEST",
+    "bind": 1,
+    "icon": 132751,
+    "sellPrice": 87067,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "BLOCK_VALUE": 30,
+      "DEFENSE_SKILL_RATING": 10,
+      "RESISTANCE0_NAME": 814,
+      "STAMINA": 29,
+      "STRENGTH": 20
+    }
+  },
+  "278980": {
+    "names": {
+      "enUS": "Hunter's Trophy"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_NECK",
+    "bind": 1,
+    "icon": 133293,
+    "sellPrice": 49929,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 12,
+      "ATTACK_POWER_VS_HUMANOID": 33,
+      "HIT_RATING": 16,
+      "STAMINA": 11
+    }
+  },
+  "278981": {
+    "names": {
+      "enUS": "Signet of Darkhallow"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_FINGER",
+    "bind": 1,
+    "icon": 133358,
+    "sellPrice": 45336,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "HIT_RATING": 12,
+      "INTELLECT": 9,
+      "SPELL_PENETRATION": 3,
+      "SPELL_POWER": 16,
+      "STAMINA": 9
+    }
   },
   "278991": {
     "names": {
@@ -64786,6 +65496,78 @@
       "SPELL_POWER": 9,
       "STAMINA": 18,
       "STRENGTH": 26
+    }
+  },
+  "279498": {
+    "names": {
+      "enUS": "Locket of Forbidden Love"
+    },
+    "quality": 4,
+    "itemLevel": 75,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_NECK",
+    "bind": 1,
+    "icon": 133292,
+    "sellPrice": 54931,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 10,
+      "CRIT_RATING": 21,
+      "EXPERTISE_RATING": 10,
+      "STAMINA": 10
+    }
+  },
+  "279499": {
+    "names": {
+      "enUS": "Paradox Band"
+    },
+    "quality": 4,
+    "itemLevel": 75,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_FINGER",
+    "bind": 1,
+    "icon": 133352,
+    "sellPrice": 55135,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "ARCANE_DAMAGE_DONE": 37,
+      "STAMINA": 10
+    }
+  },
+  "279503": {
+    "names": {
+      "enUS": "Talons of the Iron Raven"
+    },
+    "quality": 4,
+    "itemLevel": 75,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 132947,
+    "sellPrice": 35246,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 10,
+      "DEFENSE_SKILL_RATING": 7,
+      "EXPERTISE_RATING": 20,
+      "RESISTANCE0_NAME": 139,
+      "STAMINA": 12,
+      "STRENGTH": 20
     }
   },
   "279505": {

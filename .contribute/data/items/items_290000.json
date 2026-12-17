@@ -97,5 +97,23 @@
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false
+  },
+  "294110": {
+    "names": {
+      "enUS": "Big Bauble Bag"
+    },
+    "quality": 3,
+    "itemLevel": 60,
+    "reqLevel": 0,
+    "classID": 1,
+    "subclassID": 0,
+    "slot": "INVTYPE_BAG",
+    "bind": 1,
+    "icon": 133645,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
   }
 }

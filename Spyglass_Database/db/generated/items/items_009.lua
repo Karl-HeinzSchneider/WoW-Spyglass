@@ -3,6 +3,7 @@ local Data = Spyglass.Data
 
 -- { quality, itemLevel, reqLevel, classID, subclassID, slot, bind, icon, stats, sellPrice, stackCount, setID, expansionID, craftingReagent }; see Data.ITEM.
 Data:AddItems({
+    [250608] = { 2, 43, 38, 2, 5, "INVTYPE_2HWEAPON", 2, 133040, { AGILITY = 14, DAMAGE_PER_SECOND = 32.57, STRENGTH = 9 }, 4356, 1, 0, 0, false },
     [250609] = { 2, 45, 40, 2, 13, "INVTYPE_WEAPON", 2, 134295, { AGILITY = 5, DAMAGE_PER_SECOND = 26.54, STRENGTH = 6 }, 4079, 1, 0, 0, false },
     [250610] = { 2, 45, 40, 2, 8, "INVTYPE_2HWEAPON", 2, 135324, { DAMAGE_PER_SECOND = 34.61, STAMINA = 15, STRENGTH = 9 }, 20470, 1, 0, 0, false },
     [250611] = { 2, 47, 42, 2, 15, "INVTYPE_WEAPON", 2, 135641, { AGILITY = 8, DAMAGE_PER_SECOND = 28.06 }, 4133, 1, 0, 0, false },
@@ -1740,6 +1741,7 @@ Data:AddItems({
     [269011] = { 1, 60, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 1500940, nil, 0, 20, 0, 0, false },
     [269013] = { 1, 60, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 2057577, nil, 0, 1, 0, 0, false },
     [269025] = { 2, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 134112, nil, 0, 20, 0, 0, false },
+    [269027] = { 4, 70, 60, 2, 7, "INVTYPE_WEAPON", 1, 7816729, { DAMAGE_PER_SECOND = 51.6, STAMINA = -11 }, 111878, 1, 0, 0, false },
     [269233] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 1003586, nil, 0, 1, 0, 0, false },
     [269244] = { 1, 60, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 134385, nil, 0, 5, 0, 0, false },
     [269246] = { 1, 60, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 454049, nil, 0, 5, 0, 0, false },
@@ -2501,6 +2503,4 @@ Data:AddItems({
     [272682] = { 4, 65, 60, 2, 5, "INVTYPE_2HWEAPON", 1, 133484, { DAMAGE_PER_SECOND = 61.58, INTELLECT = 24, SPELL_POWER = 24, STAMINA = 25, STRENGTH = 15 }, 0, 1, 0, 0, false },
     [272683] = { 4, 65, 60, 2, 15, "INVTYPE_WEAPONMAINHAND", 1, 135662, { CRIT_RATING = 14, DAMAGE_PER_SECOND = 31.5, INTELLECT = 7, SPELL_POWER = 94, STAMINA = 8 }, 0, 1, 0, 0, false },
     [272684] = { 4, 65, 60, 2, 7, "INVTYPE_WEAPON", 1, 135275, { ATTACK_POWER = 24, CRIT_RATING = 14, DAMAGE_PER_SECOND = 47.22, STAMINA = 2 }, 0, 1, 0, 0, false },
-    [272685] = { 4, 65, 60, 4, 0, "INVTYPE_HOLDABLE", 1, 133747, { INTELLECT = 14, SPELL_POWER = 18, STAMINA = 15 }, 0, 1, 0, 0, false },
-    [272686] = { 4, 65, 60, 4, 0, "INVTYPE_HOLDABLE", 1, 133746, { INTELLECT = 13, SPELL_DAMAGE_DONE = 9, SPELL_HEALING_DONE = 28, SPIRIT = 13, STAMINA = 13 }, 0, 1, 0, 0, false },
 })

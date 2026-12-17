@@ -74,32 +74,32 @@ Data:AddBossLoot(3484, { -- Amethrax
 })
 
 Data:AddBossLoot(3487, { -- Del'lynar Songwood
-    { 278943 }, -- #278943
-    { 278937 }, -- #278937
-    { 278975 }, -- #278975
-    { 278941 }, -- #278941
-    { 278671 }, -- #278671
-    { 278940 }, -- #278940
-    { 278945 }, -- #278945
+    { 278943 }, -- Bracers of Elsewhere
+    { 278937 }, -- Flickerstep Treads
+    { 278975 }, -- Inverted Stopwatch
+    { 278941 }, -- Songwood Grasps
+    { 278671 }, -- Parallax
+    { 278940 }, -- Circlet of Preserved Moments
+    { 278945 }, -- The Uncertain Circle
 })
 
 Data:AddBossLoot(3485, { -- Ravus and Darlissa
-    { 278969 }, -- #278969
-    { 278670 }, -- #278670
-    { 278964 }, -- #278964
-    { 278916 }, -- #278916
-    { 278967 }, -- #278967
+    { 278969 }, -- Idol of Primal Attraction
+    { 278670 }, -- Edge of Obsession
+    { 278964 }, -- Darlissa's Embrace
+    { 278916 }, -- Waistguard of Hidden Splendor
+    { 278967 }, -- Kilt of Eternal Devotion
     { 279034 }, -- Corrupted Gloves of the Warden
     { 279035 }, -- Corrupted Gloves of the Sentinel
     { 279036 }, -- Corrupted Gloves of the Harbinger
 })
 
 Data:AddBossLoot(3490, { -- Sonya Darkhallow
-    { 278977 }, -- #278977
+    { 278977 }, -- Nightwarden Bindings
     { 279037 }, -- Corrupted Leggings of the Warden
     { 279038 }, -- Corrupted Leggings of the Sentinel
     { 279039 }, -- Corrupted Leggings of the Harbinger
-    { 278957 }, -- #278957
+    { 278957 }, -- Buriza-Do Kyanon
 })
 
 Data:AddBossLoot(-259913, { -- Umbrinoth
