@@ -493,6 +493,14 @@
         {
           "item": 278985,
           "name": "Felbrand"
+        },
+        {
+          "item": 278923,
+          "name": "Grips of Tortured Worlds"
+        },
+        {
+          "item": 278608,
+          "name": "Demonhide Harness"
         }
       ]
     }
@@ -606,5 +614,6 @@
       "item": 18291,
       "name": "Schematic: Force Reactive Disk"
     }
-  ]
+  ],
+  "quests": [97252]
 }

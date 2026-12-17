@@ -508,6 +508,10 @@
         {
           "item": 279492,
           "name": "Boots of Gentle Rain"
+        },
+        {
+          "item": 278441,
+          "name": "Dreamless Sky Epaulets"
         }
       ]
     },
@@ -1033,6 +1037,10 @@
         {
           "item": 280212,
           "name": "Band of Fallen Ambition"
+        },
+        {
+          "item": 280603,
+          "name": "Gray Druid Moose Mount"
         }
       ]
     }

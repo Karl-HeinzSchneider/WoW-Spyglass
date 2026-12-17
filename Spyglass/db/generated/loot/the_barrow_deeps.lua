@@ -131,6 +131,8 @@ Data:AddBossLoot(-259913, { -- Umbrinoth
     { 278970 }, -- #278970
     { 278678 }, -- Drazhuul, Harvester of Empires
     { 278985 }, -- Felbrand
+    { 278923 }, -- #278923
+    { 278608 }, -- Demonhide Harness
 })
 
 Data:AddTrashLoot(3052, {
@@ -161,4 +163,10 @@ Data:AddTrashLoot(3052, {
     { 279318 }, -- Pattern: Fel Cape
     { 278991 }, -- Ancient Verdict
     { 18291 }, -- Schematic: Force Reactive Disk
+})
+
+Data:AddQuests(3052, {
+    { id = 97252, name = "Secret of the Barrow Deeps", side = "Both", requiredLevel = 60, objective = "Return to Thera Duskwhisper for the Brooch of the Wardens.", requires = { { id = 96266, name = "Secret of the Barrow Deeps" } }, start = { description = "Winterspring", location = { 1452, 52.9, 40.4 }, npc = "Thera Duskwhisper" }, turnIn = { description = "Winterspring", location = { 1452, 52.9, 40.4 }, npc = "Thera Duskwhisper" }, items = {
+        { 277136 }, -- Brooch of the Wardens
+    } },
 })
