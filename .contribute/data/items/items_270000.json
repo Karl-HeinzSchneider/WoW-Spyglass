@@ -11500,7 +11500,7 @@
       "enUS": "Premier High Warlord's Blade"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 7,
@@ -11513,10 +11513,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.24,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.66,
+      "STAMINA": 14
     }
   },
   "272453": {
@@ -12529,7 +12529,7 @@
       "enUS": "Premier Warlord's Magus Cowl"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -12544,9 +12544,9 @@
     "stats": {
       "CRIT_RATING": 14,
       "INTELLECT": 15,
-      "RESISTANCE0_NAME": 81,
+      "RESISTANCE0_NAME": 85,
       "SPELL_POWER": 14,
-      "STAMINA": 37
+      "STAMINA": 38
     }
   },
   "272499": {
@@ -12554,7 +12554,7 @@
       "enUS": "Premier General's Magus Trousers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -12568,10 +12568,10 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 7,
-      "INTELLECT": 17,
-      "RESISTANCE0_NAME": 88,
-      "SPELL_POWER": 18,
-      "STAMINA": 34
+      "INTELLECT": 18,
+      "RESISTANCE0_NAME": 94,
+      "SPELL_POWER": 19,
+      "STAMINA": 35
     }
   },
   "272500": {
@@ -12579,7 +12579,7 @@
       "enUS": "Premier Warlord's Magus Raiment"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -12592,11 +12592,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 100,
-      "SPELL_POWER": 18,
-      "STAMINA": 34
+      "CRIT_RATING": 15,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 107,
+      "SPELL_POWER": 19,
+      "STAMINA": 35
     }
   },
   "272501": {
@@ -12604,7 +12604,7 @@
       "enUS": "Premier General's Magus Amice"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -12618,9 +12618,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 17,
-      "RESISTANCE0_NAME": 75,
+      "RESISTANCE0_NAME": 78,
       "SPELL_POWER": 12,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272502": {
@@ -12628,7 +12628,7 @@
       "enUS": "Premier Legionnaire's Magus Sash"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -12642,9 +12642,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 15,
-      "RESISTANCE0_NAME": 56,
+      "RESISTANCE0_NAME": 59,
       "SPELL_POWER": 14,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272503": {
@@ -12652,7 +12652,7 @@
       "enUS": "Premier Legionnaire's Magus Cuffs"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -12666,9 +12666,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 44,
+      "RESISTANCE0_NAME": 46,
       "SPELL_POWER": 12,
-      "STAMINA": 20
+      "STAMINA": 21
     }
   },
   "272504": {
@@ -12676,7 +12676,7 @@
       "enUS": "Premier Centurion's Magus Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -12690,9 +12690,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 15,
-      "RESISTANCE0_NAME": 69,
+      "RESISTANCE0_NAME": 72,
       "SPELL_POWER": 14,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272505": {
@@ -12700,7 +12700,7 @@
       "enUS": "Premier Champion's Magus Handguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -12714,9 +12714,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 15,
-      "RESISTANCE0_NAME": 63,
+      "RESISTANCE0_NAME": 65,
       "SPELL_POWER": 14,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272506": {
@@ -12724,7 +12724,7 @@
       "enUS": "Premier Warlord's Mortarplate Armor"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -12737,10 +12737,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 738,
-      "STAMINA": 34,
-      "STRENGTH": 21
+      "CRIT_RATING": 15,
+      "RESISTANCE0_NAME": 792,
+      "STAMINA": 35,
+      "STRENGTH": 22
     }
   },
   "272507": {
@@ -12748,7 +12748,7 @@
       "enUS": "Premier Warlord's Mortarplate Headpiece"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -12762,8 +12762,8 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 669,
-      "STAMINA": 34,
+      "RESISTANCE0_NAME": 697,
+      "STAMINA": 35,
       "STRENGTH": 18
     }
   },
@@ -12772,7 +12772,7 @@
       "enUS": "Premier General's Mortarplate Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -12785,10 +12785,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 13,
-      "RESISTANCE0_NAME": 646,
-      "STAMINA": 34,
-      "STRENGTH": 21
+      "AGILITY": 14,
+      "RESISTANCE0_NAME": 693,
+      "STAMINA": 35,
+      "STRENGTH": 22
     }
   },
   "272509": {
@@ -12796,7 +12796,7 @@
       "enUS": "Premier General's Mortarplate Shoulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -12810,8 +12810,8 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 553,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 578,
+      "STAMINA": 27,
       "STRENGTH": 14
     }
   },
@@ -12820,7 +12820,7 @@
       "enUS": "Premier Centurion's Mortarplate Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -12833,9 +12833,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 11,
-      "RESISTANCE0_NAME": 507,
-      "STAMINA": 28,
+      "AGILITY": 12,
+      "RESISTANCE0_NAME": 530,
+      "STAMINA": 29,
       "STRENGTH": 13
     }
   },
@@ -12844,7 +12844,7 @@
       "enUS": "Premier Legionnaire's Mortarplate Armguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -12857,8 +12857,8 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "RESISTANCE0_NAME": 323,
-      "STAMINA": 21,
+      "RESISTANCE0_NAME": 337,
+      "STAMINA": 22,
       "STRENGTH": 13
     }
   },
@@ -12867,7 +12867,7 @@
       "enUS": "Premier Legionnaire's Mortarplate Girdle"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -12881,8 +12881,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 10,
-      "RESISTANCE0_NAME": 415,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 433,
+      "STAMINA": 27,
       "STRENGTH": 17
     }
   },
@@ -12891,7 +12891,7 @@
       "enUS": "Premier Champion's Mortarplate Gauntlets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -12905,8 +12905,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 14,
-      "RESISTANCE0_NAME": 461,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 482,
+      "STAMINA": 27,
       "STRENGTH": 14
     }
   },
@@ -12915,7 +12915,7 @@
       "enUS": "Premier Warlord's Dragonhide Hauberk"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -12928,11 +12928,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
+      "CRIT_RATING": 15,
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 197,
-      "STAMINA": 37,
-      "STRENGTH": 12
+      "RESISTANCE0_NAME": 210,
+      "STAMINA": 39,
+      "STRENGTH": 13
     }
   },
   "272515": {
@@ -12940,7 +12940,7 @@
       "enUS": "Premier Warlord's Dragonhide Helmet"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -12954,9 +12954,9 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 9,
-      "RESISTANCE0_NAME": 210,
-      "STAMINA": 37,
-      "STRENGTH": 18
+      "RESISTANCE0_NAME": 218,
+      "STAMINA": 38,
+      "STRENGTH": 19
     }
   },
   "272516": {
@@ -12964,7 +12964,7 @@
       "enUS": "Premier General's Dragonhide Epaulets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -12979,8 +12979,8 @@
     "stats": {
       "AGILITY": 8,
       "INTELLECT": 6,
-      "RESISTANCE0_NAME": 188,
-      "STAMINA": 28,
+      "RESISTANCE0_NAME": 195,
+      "STAMINA": 29,
       "STRENGTH": 12
     }
   },
@@ -12989,7 +12989,7 @@
       "enUS": "Premier General's Dragonhide Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13003,10 +13003,10 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 11,
-      "DODGE_RATING": 12,
-      "RESISTANCE0_NAME": 173,
-      "STAMINA": 34,
-      "STRENGTH": 17
+      "DODGE_RATING": 13,
+      "RESISTANCE0_NAME": 184,
+      "STAMINA": 35,
+      "STRENGTH": 18
     }
   },
   "272518": {
@@ -13014,7 +13014,7 @@
       "enUS": "Premier Legionnaire's Dragonhide Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13028,8 +13028,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 7,
-      "RESISTANCE0_NAME": 86,
-      "STAMINA": 20,
+      "RESISTANCE0_NAME": 90,
+      "STAMINA": 21,
       "STRENGTH": 12
     }
   },
@@ -13038,7 +13038,7 @@
       "enUS": "Premier Centurion's Dragonhide Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13053,8 +13053,8 @@
     "stats": {
       "AGILITY": 10,
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 136,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 141,
+      "STAMINA": 27,
       "STRENGTH": 14
     }
   },
@@ -13063,7 +13063,7 @@
       "enUS": "Premier Champion's Dragonhide Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13077,8 +13077,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 10,
-      "RESISTANCE0_NAME": 163,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 169,
+      "STAMINA": 27,
       "STRENGTH": 16
     }
   },
@@ -13087,7 +13087,7 @@
       "enUS": "Premier Legionnaire's Dragonhide Belt"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13102,8 +13102,8 @@
     "stats": {
       "AGILITY": 10,
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 111,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 115,
+      "STAMINA": 27,
       "STRENGTH": 14
     }
   },
@@ -13112,7 +13112,7 @@
       "enUS": "Premier Legionnaire's Shadowhide Girdle"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13126,8 +13126,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 17,
-      "RESISTANCE0_NAME": 111,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 115,
+      "STAMINA": 27,
       "STRENGTH": 10
     }
   },
@@ -13136,7 +13136,7 @@
       "enUS": "Premier Centurion's Shadowhide Treads"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13149,9 +13149,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 20,
-      "RESISTANCE0_NAME": 176,
-      "STAMINA": 26
+      "AGILITY": 21,
+      "RESISTANCE0_NAME": 182,
+      "STAMINA": 27
     }
   },
   "272524": {
@@ -13159,7 +13159,7 @@
       "enUS": "Premier Legionnaire's Shadowhide Armsplints"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13173,8 +13173,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 13,
-      "RESISTANCE0_NAME": 86,
-      "STAMINA": 21
+      "RESISTANCE0_NAME": 90,
+      "STAMINA": 22
     }
   },
   "272525": {
@@ -13182,7 +13182,7 @@
       "enUS": "Premier Champion's Shadowhide Mitts"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13195,10 +13195,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 28,
+      "ATTACK_POWER": 29,
       "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 123,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 128,
+      "STAMINA": 27
     }
   },
   "272526": {
@@ -13206,7 +13206,7 @@
       "enUS": "Premier Warlord's Shadowhide Helm"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13222,8 +13222,8 @@
       "ATTACK_POWER": 16,
       "CRIT_RATING": 14,
       "DODGE_RATING": 12,
-      "RESISTANCE0_NAME": 160,
-      "STAMINA": 37
+      "RESISTANCE0_NAME": 167,
+      "STAMINA": 38
     }
   },
   "272527": {
@@ -13231,7 +13231,7 @@
       "enUS": "Premier General's Shadowhide Spaulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13244,10 +13244,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 28,
+      "ATTACK_POWER": 29,
       "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 148,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 154,
+      "STAMINA": 27
     }
   },
   "272528": {
@@ -13255,7 +13255,7 @@
       "enUS": "Premier Warlord's Shadowhide Breastplate"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13268,10 +13268,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 32,
-      "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 197,
-      "STAMINA": 37
+      "ATTACK_POWER": 33,
+      "CRIT_RATING": 15,
+      "RESISTANCE0_NAME": 210,
+      "STAMINA": 39
     }
   },
   "272529": {
@@ -13279,7 +13279,7 @@
       "enUS": "Premier General's Shadowhide Legguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -13292,10 +13292,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 17,
-      "DODGE_RATING": 12,
-      "RESISTANCE0_NAME": 173,
-      "STAMINA": 37
+      "AGILITY": 18,
+      "DODGE_RATING": 13,
+      "RESISTANCE0_NAME": 184,
+      "STAMINA": 39
     }
   },
   "272530": {
@@ -13303,7 +13303,7 @@
       "enUS": "Premier Warlord's Chain Chestpiece"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13316,11 +13316,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 18,
-      "ATTACK_POWER": 24,
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 416,
-      "STAMINA": 34
+      "AGILITY": 19,
+      "ATTACK_POWER": 25,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 446,
+      "STAMINA": 35
     }
   },
   "272531": {
@@ -13328,7 +13328,7 @@
       "enUS": "Premier Warlord's Chain Helmet"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13342,10 +13342,10 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 18,
-      "ATTACK_POWER": 24,
+      "ATTACK_POWER": 25,
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 338,
-      "STAMINA": 34
+      "RESISTANCE0_NAME": 353,
+      "STAMINA": 35
     }
   },
   "272532": {
@@ -13353,7 +13353,7 @@
       "enUS": "Premier General's Chain Legguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13366,11 +13366,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 17,
-      "DODGE_RATING": 12,
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 364,
-      "STAMINA": 34
+      "AGILITY": 18,
+      "DODGE_RATING": 13,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 390,
+      "STAMINA": 35
     }
   },
   "272533": {
@@ -13378,7 +13378,7 @@
       "enUS": "Premier General's Chain Shoulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13392,9 +13392,9 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 17,
-      "ATTACK_POWER": 18,
-      "RESISTANCE0_NAME": 312,
-      "STAMINA": 26
+      "ATTACK_POWER": 19,
+      "RESISTANCE0_NAME": 326,
+      "STAMINA": 27
     }
   },
   "272534": {
@@ -13402,7 +13402,7 @@
       "enUS": "Premier Centurion's Chain Sabatons"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13416,10 +13416,10 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 14,
-      "ATTACK_POWER": 18,
+      "ATTACK_POWER": 19,
       "INTELLECT": 7,
-      "RESISTANCE0_NAME": 286,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 298,
+      "STAMINA": 27
     }
   },
   "272535": {
@@ -13427,7 +13427,7 @@
       "enUS": "Premier Legionnaire's Chain Wristguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13442,8 +13442,8 @@
     "stats": {
       "ATTACK_POWER": 12,
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 182,
-      "STAMINA": 21
+      "RESISTANCE0_NAME": 190,
+      "STAMINA": 22
     }
   },
   "272536": {
@@ -13451,7 +13451,7 @@
       "enUS": "Premier Champion's Chain Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13465,10 +13465,10 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 10,
-      "ATTACK_POWER": 18,
+      "ATTACK_POWER": 19,
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 260,
-      "STAMINA": 27
+      "RESISTANCE0_NAME": 271,
+      "STAMINA": 28
     }
   },
   "272537": {
@@ -13476,7 +13476,7 @@
       "enUS": "Premier Legionnaire's Chain Girdle"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13491,8 +13491,8 @@
     "stats": {
       "AGILITY": 17,
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 234,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 244,
+      "STAMINA": 27
     }
   },
   "272538": {
@@ -13500,7 +13500,7 @@
       "enUS": "Premier Centurion's Linked Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13514,9 +13514,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 286,
+      "RESISTANCE0_NAME": 298,
       "SPELL_POWER": 12,
-      "STAMINA": 21,
+      "STAMINA": 22,
       "STRENGTH": 13
     }
   },
@@ -13525,7 +13525,7 @@
       "enUS": "Premier Champion's Linked Gauntlets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13539,9 +13539,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 260,
+      "RESISTANCE0_NAME": 271,
       "SPELL_POWER": 14,
-      "STAMINA": 26,
+      "STAMINA": 27,
       "STRENGTH": 11
     }
   },
@@ -13550,7 +13550,7 @@
       "enUS": "Premier Legionnaire's Linked Waistband"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13564,8 +13564,8 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 234,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 244,
+      "STAMINA": 27,
       "STRENGTH": 15
     }
   },
@@ -13574,7 +13574,7 @@
       "enUS": "Premier Legionnaire's Linked Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13588,8 +13588,8 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 7,
-      "RESISTANCE0_NAME": 182,
-      "STAMINA": 20,
+      "RESISTANCE0_NAME": 190,
+      "STAMINA": 21,
       "STRENGTH": 12
     }
   },
@@ -13598,7 +13598,7 @@
       "enUS": "Premier Warlord's Linked Armor"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13611,11 +13611,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
+      "CRIT_RATING": 15,
       "INTELLECT": 11,
-      "RESISTANCE0_NAME": 416,
-      "STAMINA": 34,
-      "STRENGTH": 16
+      "RESISTANCE0_NAME": 446,
+      "STAMINA": 35,
+      "STRENGTH": 17
     }
   },
   "272543": {
@@ -13623,7 +13623,7 @@
       "enUS": "Premier Warlord's Linked Helm"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13638,8 +13638,8 @@
     "stats": {
       "CRIT_RATING": 14,
       "INTELLECT": 11,
-      "RESISTANCE0_NAME": 338,
-      "STAMINA": 34,
+      "RESISTANCE0_NAME": 353,
+      "STAMINA": 35,
       "STRENGTH": 16
     }
   },
@@ -13648,7 +13648,7 @@
       "enUS": "Premier General's Linked Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13661,11 +13661,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DODGE_RATING": 12,
+      "DODGE_RATING": 13,
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 364,
-      "STAMINA": 34,
-      "STRENGTH": 18
+      "RESISTANCE0_NAME": 390,
+      "STAMINA": 35,
+      "STRENGTH": 19
     }
   },
   "272545": {
@@ -13673,7 +13673,7 @@
       "enUS": "Premier General's Linked Spaulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -13687,9 +13687,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 312,
+      "RESISTANCE0_NAME": 326,
       "SPELL_POWER": 14,
-      "STAMINA": 26,
+      "STAMINA": 27,
       "STRENGTH": 12
     }
   },
@@ -13842,7 +13842,7 @@
       "enUS": "Premier Centurion's Felweave Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -13855,10 +13855,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 69,
-      "SPELL_POWER": 18,
-      "STAMINA": 26
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 72,
+      "SPELL_POWER": 19,
+      "STAMINA": 27
     }
   },
   "272555": {
@@ -13866,7 +13866,7 @@
       "enUS": "Premier Legionnaire's Felweave Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -13880,9 +13880,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 44,
+      "RESISTANCE0_NAME": 46,
       "SPELL_POWER": 12,
-      "STAMINA": 20
+      "STAMINA": 21
     }
   },
   "272556": {
@@ -13890,7 +13890,7 @@
       "enUS": "Premier Champion's Felweave Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -13904,9 +13904,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 17,
-      "RESISTANCE0_NAME": 63,
+      "RESISTANCE0_NAME": 65,
       "SPELL_POWER": 12,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272557": {
@@ -13914,7 +13914,7 @@
       "enUS": "Premier Legionnaire's Felweave Belt"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -13928,9 +13928,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 17,
-      "RESISTANCE0_NAME": 56,
+      "RESISTANCE0_NAME": 59,
       "SPELL_POWER": 12,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272558": {
@@ -13938,7 +13938,7 @@
       "enUS": "Premier General's Felweave Mantle"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -13953,9 +13953,9 @@
     "stats": {
       "CRIT_RATING": 7,
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 75,
+      "RESISTANCE0_NAME": 78,
       "SPELL_POWER": 14,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272559": {
@@ -13963,7 +13963,7 @@
       "enUS": "Premier Warlord's Felweave Hood"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -13977,9 +13977,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 20,
-      "RESISTANCE0_NAME": 121,
+      "RESISTANCE0_NAME": 126,
       "SPELL_POWER": 16,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "272560": {
@@ -13987,7 +13987,7 @@
       "enUS": "Premier Warlord's Felweave Robe"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -14001,10 +14001,10 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 7,
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 100,
-      "SPELL_POWER": 23,
-      "STAMINA": 34
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 107,
+      "SPELL_POWER": 24,
+      "STAMINA": 35
     }
   },
   "272561": {
@@ -14012,7 +14012,7 @@
       "enUS": "Premier General's Felweave Pants"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -14025,10 +14025,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 20,
-      "RESISTANCE0_NAME": 88,
-      "SPELL_POWER": 18,
-      "STAMINA": 34
+      "INTELLECT": 21,
+      "RESISTANCE0_NAME": 94,
+      "SPELL_POWER": 19,
+      "STAMINA": 35
     }
   },
   "272562": {
@@ -14228,7 +14228,7 @@
       "enUS": "Premier Centurion's Satin Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -14242,9 +14242,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 13,
-      "RESISTANCE0_NAME": 69,
-      "SPELL_POWER": 19,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 72,
+      "SPELL_POWER": 20,
+      "STAMINA": 27
     }
   },
   "272571": {
@@ -14252,7 +14252,7 @@
       "enUS": "Premier Legionnaire's Satin Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -14266,9 +14266,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 44,
+      "RESISTANCE0_NAME": 46,
       "SPELL_POWER": 12,
-      "STAMINA": 20
+      "STAMINA": 21
     }
   },
   "272572": {
@@ -14276,7 +14276,7 @@
       "enUS": "Premier Champion's Satin Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -14290,9 +14290,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 15,
-      "RESISTANCE0_NAME": 63,
+      "RESISTANCE0_NAME": 65,
       "SPELL_POWER": 14,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272573": {
@@ -14300,7 +14300,7 @@
       "enUS": "Premier Legionnaire's Satin Cinch"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -14314,9 +14314,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 17,
-      "RESISTANCE0_NAME": 56,
+      "RESISTANCE0_NAME": 59,
       "SPELL_POWER": 11,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272574": {
@@ -14324,7 +14324,7 @@
       "enUS": "Premier General's Satin Mantle"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -14338,9 +14338,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 75,
+      "RESISTANCE0_NAME": 78,
       "SPELL_POWER": 16,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272575": {
@@ -14348,7 +14348,7 @@
       "enUS": "Premier Warlord's Satin Cowl"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -14363,9 +14363,9 @@
     "stats": {
       "CRIT_RATING": 7,
       "INTELLECT": 17,
-      "RESISTANCE0_NAME": 81,
+      "RESISTANCE0_NAME": 85,
       "SPELL_POWER": 19,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "272576": {
@@ -14373,7 +14373,7 @@
       "enUS": "Premier Warlord's Satin Robes"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -14386,10 +14386,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 16,
-      "RESISTANCE0_NAME": 140,
-      "SPELL_POWER": 21,
-      "STAMINA": 34
+      "INTELLECT": 17,
+      "RESISTANCE0_NAME": 149,
+      "SPELL_POWER": 22,
+      "STAMINA": 35
     }
   },
   "272577": {
@@ -14397,7 +14397,7 @@
       "enUS": "Premier General's Satin Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -14411,10 +14411,10 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 7,
-      "INTELLECT": 18,
-      "RESISTANCE0_NAME": 88,
-      "SPELL_POWER": 18,
-      "STAMINA": 34
+      "INTELLECT": 19,
+      "RESISTANCE0_NAME": 94,
+      "SPELL_POWER": 19,
+      "STAMINA": 35
     }
   },
   "272578": {
@@ -14563,7 +14563,7 @@
       "enUS": "Premier High Warlord's Shield Wall"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 6,
@@ -14576,9 +14576,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "RESISTANCE0_NAME": 2468,
-      "STAMINA": 21,
-      "STRENGTH": 9
+      "RESISTANCE0_NAME": 2575,
+      "STAMINA": 19,
+      "STRENGTH": 11
     }
   },
   "272592": {
@@ -14586,7 +14586,7 @@
       "enUS": "Premier High Warlord's Cleaver"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 0,
@@ -14599,10 +14599,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.24,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.66,
+      "STAMINA": 14
     }
   },
   "272593": {
@@ -14610,7 +14610,7 @@
       "enUS": "Premier High Warlord's Battle Axe"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 1,
@@ -14624,9 +14624,9 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 61.58,
-      "STAMINA": 35,
-      "STRENGTH": 23
+      "DAMAGE_PER_SECOND": 64.61,
+      "STAMINA": 36,
+      "STRENGTH": 19
     }
   },
   "272594": {
@@ -14634,7 +14634,7 @@
       "enUS": "Premier High Warlord's Recurve"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 2,
@@ -14647,9 +14647,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 32,
-      "DAMAGE_PER_SECOND": 36.94,
-      "STAMINA": 6
+      "ATTACK_POWER": 20,
+      "DAMAGE_PER_SECOND": 38.61,
+      "STAMINA": 10
     }
   },
   "272595": {
@@ -14657,7 +14657,7 @@
       "enUS": "Premier High Warlord's Crossbow"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 18,
@@ -14670,9 +14670,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 32,
-      "DAMAGE_PER_SECOND": 36.9,
-      "STAMINA": 6
+      "ATTACK_POWER": 20,
+      "DAMAGE_PER_SECOND": 38.79,
+      "STAMINA": 10
     }
   },
   "272596": {
@@ -14680,7 +14680,7 @@
       "enUS": "Premier High Warlord's Razor"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 15,
@@ -14693,10 +14693,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.25,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.75,
+      "STAMINA": 14
     }
   },
   "272597": {
@@ -14704,7 +14704,7 @@
       "enUS": "Premier High Warlord's Right Claw"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 13,
@@ -14717,10 +14717,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.24,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.66,
+      "STAMINA": 14
     }
   },
   "272598": {
@@ -14728,7 +14728,7 @@
       "enUS": "Premier High Warlord's Left Claw"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 13,
@@ -14741,10 +14741,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.24,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.66,
+      "STAMINA": 14
     }
   },
   "272599": {
@@ -14752,7 +14752,7 @@
       "enUS": "Premier High Warlord's Street Sweeper"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 3,
@@ -14765,9 +14765,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 32,
-      "DAMAGE_PER_SECOND": 36.9,
-      "STAMINA": 6
+      "ATTACK_POWER": 20,
+      "DAMAGE_PER_SECOND": 38.79,
+      "STAMINA": 10
     }
   },
   "272600": {
@@ -14775,7 +14775,7 @@
       "enUS": "Premier High Warlord's Bludgeon"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 4,
@@ -14788,10 +14788,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.24,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.66,
+      "STAMINA": 14
     }
   },
   "272601": {
@@ -14799,7 +14799,7 @@
       "enUS": "Premier High Warlord's Pulverizer"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 5,
@@ -14813,9 +14813,9 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 61.58,
-      "STAMINA": 35,
-      "STRENGTH": 23
+      "DAMAGE_PER_SECOND": 64.61,
+      "STAMINA": 36,
+      "STRENGTH": 19
     }
   },
   "272602": {
@@ -14823,7 +14823,7 @@
       "enUS": "Premier High Warlord's Pig Sticker"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 6,
@@ -14837,9 +14837,9 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 61.58,
-      "STAMINA": 35,
-      "STRENGTH": 23
+      "DAMAGE_PER_SECOND": 64.61,
+      "STAMINA": 36,
+      "STRENGTH": 19
     }
   },
   "272603": {
@@ -14847,7 +14847,7 @@
       "enUS": "Premier High Warlord's War Staff"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 10,
@@ -14860,11 +14860,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 45.67,
-      "INTELLECT": 20,
-      "SPELL_PENETRATION": 5,
-      "SPELL_POWER": 94,
-      "STAMINA": 36
+      "DAMAGE_PER_SECOND": 48,
+      "INTELLECT": 18,
+      "SPELL_PENETRATION": 10,
+      "SPELL_POWER": 96,
+      "STAMINA": 37
     }
   },
   "272604": {
@@ -14872,7 +14872,7 @@
       "enUS": "Premier High Warlord's Greatsword"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 8,
@@ -14886,9 +14886,9 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 61.58,
-      "STAMINA": 35,
-      "STRENGTH": 23
+      "DAMAGE_PER_SECOND": 64.61,
+      "STAMINA": 36,
+      "STRENGTH": 19
     }
   },
   "272606": {
@@ -15668,7 +15668,7 @@
       "enUS": "Premier High Warlord's Battle Mace"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 4,
@@ -15681,12 +15681,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 31.55,
+      "DAMAGE_PER_SECOND": 33.1,
       "INTELLECT": 7,
-      "MANA_REGENERATION": 5,
-      "SPELL_DAMAGE_DONE": 58,
-      "SPELL_HEALING_DONE": 176,
-      "STAMINA": 12
+      "MANA_REGENERATION": 4,
+      "SPELL_DAMAGE_DONE": 60,
+      "SPELL_HEALING_DONE": 180,
+      "STAMINA": 14
     }
   },
   "272682": {
@@ -15694,7 +15694,7 @@
       "enUS": "Premier High Warlord's Destroyer"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 5,
@@ -15707,11 +15707,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 61.58,
-      "INTELLECT": 24,
-      "SPELL_POWER": 24,
-      "STAMINA": 25,
-      "STRENGTH": 15
+      "DAMAGE_PER_SECOND": 64.61,
+      "INTELLECT": 21,
+      "SPELL_POWER": 25,
+      "STAMINA": 26,
+      "STRENGTH": 14
     }
   },
   "272683": {
@@ -15719,7 +15719,7 @@
       "enUS": "Premier High Warlord's Spellblade"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 15,
@@ -15732,11 +15732,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 31.5,
-      "INTELLECT": 7,
-      "SPELL_POWER": 94,
-      "STAMINA": 8
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 33,
+      "INTELLECT": 11,
+      "SPELL_POWER": 96,
+      "STAMINA": 14
     }
   },
   "272684": {
@@ -15744,7 +15744,7 @@
       "enUS": "Premier High Warlord's Quickblade"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 7,
@@ -15757,10 +15757,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.22,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.72,
+      "STAMINA": 14
     }
   },
   "272685": {
@@ -15768,7 +15768,7 @@
       "enUS": "Premier High Warlord's Tome of Destruction"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -15781,9 +15781,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 14,
-      "SPELL_POWER": 18,
-      "STAMINA": 15
+      "INTELLECT": 12,
+      "SPELL_POWER": 15,
+      "STAMINA": 19
     }
   },
   "272686": {
@@ -15791,7 +15791,7 @@
       "enUS": "Premier High Warlord's Tome of Mending"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -15804,11 +15804,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 13,
-      "SPELL_DAMAGE_DONE": 9,
-      "SPELL_HEALING_DONE": 28,
-      "SPIRIT": 13,
-      "STAMINA": 13
+      "INTELLECT": 12,
+      "SPELL_DAMAGE_DONE": 6,
+      "SPELL_HEALING_DONE": 18,
+      "SPIRIT": 12,
+      "STAMINA": 12
     }
   },
   "272693": {
@@ -15816,7 +15816,7 @@
       "enUS": "Premier Grand Marshal's Longsword"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 7,
@@ -15829,10 +15829,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.24,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.66,
+      "STAMINA": 14
     }
   },
   "272694": {
@@ -17022,7 +17022,7 @@
       "enUS": "Premier Knight-Champion's Silk Footwraps"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -17036,9 +17036,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 15,
-      "RESISTANCE0_NAME": 69,
+      "RESISTANCE0_NAME": 72,
       "SPELL_POWER": 14,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272747": {
@@ -17046,7 +17046,7 @@
       "enUS": "Premier Knight-Captain's Silk Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -17060,9 +17060,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 44,
+      "RESISTANCE0_NAME": 46,
       "SPELL_POWER": 12,
-      "STAMINA": 20
+      "STAMINA": 21
     }
   },
   "272748": {
@@ -17070,7 +17070,7 @@
       "enUS": "Premier Knight-Captain's Silk Sash"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -17084,9 +17084,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 15,
-      "RESISTANCE0_NAME": 56,
+      "RESISTANCE0_NAME": 59,
       "SPELL_POWER": 14,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272749": {
@@ -17094,7 +17094,7 @@
       "enUS": "Premier Lieutenant Commander's Silk Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -17108,9 +17108,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 15,
-      "RESISTANCE0_NAME": 63,
+      "RESISTANCE0_NAME": 65,
       "SPELL_POWER": 14,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272750": {
@@ -17118,7 +17118,7 @@
       "enUS": "Premier Field Marshal's Silk Coronet"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -17133,9 +17133,9 @@
     "stats": {
       "CRIT_RATING": 14,
       "INTELLECT": 15,
-      "RESISTANCE0_NAME": 81,
+      "RESISTANCE0_NAME": 85,
       "SPELL_POWER": 14,
-      "STAMINA": 37
+      "STAMINA": 38
     }
   },
   "272751": {
@@ -17143,7 +17143,7 @@
       "enUS": "Premier Marshal's Silk Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -17157,10 +17157,10 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 7,
-      "INTELLECT": 17,
-      "RESISTANCE0_NAME": 88,
-      "SPELL_POWER": 18,
-      "STAMINA": 34
+      "INTELLECT": 18,
+      "RESISTANCE0_NAME": 94,
+      "SPELL_POWER": 19,
+      "STAMINA": 35
     }
   },
   "272752": {
@@ -17168,7 +17168,7 @@
       "enUS": "Premier Field Marshal's Silk Vestments"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -17181,11 +17181,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 100,
-      "SPELL_POWER": 18,
-      "STAMINA": 34
+      "CRIT_RATING": 15,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 107,
+      "SPELL_POWER": 19,
+      "STAMINA": 35
     }
   },
   "272753": {
@@ -17193,7 +17193,7 @@
       "enUS": "Premier Marshal's Silk Spaulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -17207,9 +17207,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 17,
-      "RESISTANCE0_NAME": 75,
+      "RESISTANCE0_NAME": 78,
       "SPELL_POWER": 12,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272754": {
@@ -17217,7 +17217,7 @@
       "enUS": "Premier Knight-Captain's Beasthide Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17231,8 +17231,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 7,
-      "RESISTANCE0_NAME": 86,
-      "STAMINA": 20,
+      "RESISTANCE0_NAME": 90,
+      "STAMINA": 21,
       "STRENGTH": 12
     }
   },
@@ -17241,7 +17241,7 @@
       "enUS": "Premier Knight-Champion's Leather Footguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17254,9 +17254,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 20,
-      "RESISTANCE0_NAME": 176,
-      "STAMINA": 26
+      "AGILITY": 21,
+      "RESISTANCE0_NAME": 182,
+      "STAMINA": 27
     }
   },
   "272756": {
@@ -17264,7 +17264,7 @@
       "enUS": "Premier Knight-Captain's Beasthide Waistguard"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17279,8 +17279,8 @@
     "stats": {
       "AGILITY": 10,
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 111,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 115,
+      "STAMINA": 27,
       "STRENGTH": 14
     }
   },
@@ -17289,7 +17289,7 @@
       "enUS": "Premier Lieutenant Commander's Beasthide Gauntlets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17303,8 +17303,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 10,
-      "RESISTANCE0_NAME": 163,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 169,
+      "STAMINA": 27,
       "STRENGTH": 16
     }
   },
@@ -17313,7 +17313,7 @@
       "enUS": "Premier Marshal's Beasthide Spaulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17328,8 +17328,8 @@
     "stats": {
       "AGILITY": 8,
       "INTELLECT": 6,
-      "RESISTANCE0_NAME": 188,
-      "STAMINA": 28,
+      "RESISTANCE0_NAME": 195,
+      "STAMINA": 29,
       "STRENGTH": 12
     }
   },
@@ -17338,7 +17338,7 @@
       "enUS": "Premier Marshal's Beasthide Legguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17352,10 +17352,10 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 11,
-      "DODGE_RATING": 12,
-      "RESISTANCE0_NAME": 173,
-      "STAMINA": 34,
-      "STRENGTH": 17
+      "DODGE_RATING": 13,
+      "RESISTANCE0_NAME": 184,
+      "STAMINA": 35,
+      "STRENGTH": 18
     }
   },
   "272760": {
@@ -17363,7 +17363,7 @@
       "enUS": "Premier Field Marshal's Beasthide Helmet"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17377,8 +17377,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 9,
-      "RESISTANCE0_NAME": 210,
-      "STAMINA": 37,
+      "RESISTANCE0_NAME": 218,
+      "STAMINA": 38,
       "STRENGTH": 18
     }
   },
@@ -17387,7 +17387,7 @@
       "enUS": "Premier Field Marshal's Beasthide Breastplate"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17400,11 +17400,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
+      "CRIT_RATING": 15,
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 197,
-      "STAMINA": 37,
-      "STRENGTH": 12
+      "RESISTANCE0_NAME": 210,
+      "STAMINA": 39,
+      "STRENGTH": 13
     }
   },
   "272762": {
@@ -17412,7 +17412,7 @@
       "enUS": "Premier Field Marshal's Leather Chestpiece"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17425,10 +17425,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 32,
-      "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 197,
-      "STAMINA": 37
+      "ATTACK_POWER": 33,
+      "CRIT_RATING": 15,
+      "RESISTANCE0_NAME": 210,
+      "STAMINA": 39
     }
   },
   "272763": {
@@ -17436,7 +17436,7 @@
       "enUS": "Premier Lieutenant Commander's Leather Handgrips"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17449,10 +17449,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 28,
+      "ATTACK_POWER": 29,
       "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 123,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 128,
+      "STAMINA": 27
     }
   },
   "272764": {
@@ -17460,7 +17460,7 @@
       "enUS": "Premier Field Marshal's Leather Mask"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17476,8 +17476,8 @@
       "ATTACK_POWER": 16,
       "CRIT_RATING": 14,
       "DODGE_RATING": 12,
-      "RESISTANCE0_NAME": 160,
-      "STAMINA": 37
+      "RESISTANCE0_NAME": 167,
+      "STAMINA": 38
     }
   },
   "272765": {
@@ -17485,7 +17485,7 @@
       "enUS": "Premier Marshal's Leather Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17498,10 +17498,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 17,
-      "DODGE_RATING": 12,
-      "RESISTANCE0_NAME": 173,
-      "STAMINA": 37
+      "AGILITY": 18,
+      "DODGE_RATING": 13,
+      "RESISTANCE0_NAME": 184,
+      "STAMINA": 39
     }
   },
   "272766": {
@@ -17509,7 +17509,7 @@
       "enUS": "Premier Marshal's Leather Epaulets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17522,10 +17522,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 28,
+      "ATTACK_POWER": 29,
       "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 148,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 154,
+      "STAMINA": 27
     }
   },
   "272767": {
@@ -17533,7 +17533,7 @@
       "enUS": "Premier Knight-Captain's Leather Cinch"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17547,8 +17547,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 17,
-      "RESISTANCE0_NAME": 111,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 115,
+      "STAMINA": 27,
       "STRENGTH": 10
     }
   },
@@ -17557,7 +17557,7 @@
       "enUS": "Premier Knight-Champion's Beasthide Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17572,8 +17572,8 @@
     "stats": {
       "AGILITY": 10,
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 136,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 141,
+      "STAMINA": 27,
       "STRENGTH": 14
     }
   },
@@ -17582,7 +17582,7 @@
       "enUS": "Premier Knight-Captain's Leather Armsplints"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -17596,8 +17596,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 13,
-      "RESISTANCE0_NAME": 86,
-      "STAMINA": 21
+      "RESISTANCE0_NAME": 90,
+      "STAMINA": 22
     }
   },
   "272770": {
@@ -17605,7 +17605,7 @@
       "enUS": "Premier Knight-Captain's Chainmail Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -17620,8 +17620,8 @@
     "stats": {
       "ATTACK_POWER": 12,
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 182,
-      "STAMINA": 21
+      "RESISTANCE0_NAME": 190,
+      "STAMINA": 22
     }
   },
   "272771": {
@@ -17629,7 +17629,7 @@
       "enUS": "Premier Knight-Champion's Chainmail Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -17643,10 +17643,10 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 14,
-      "ATTACK_POWER": 18,
+      "ATTACK_POWER": 19,
       "INTELLECT": 7,
-      "RESISTANCE0_NAME": 286,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 298,
+      "STAMINA": 27
     }
   },
   "272772": {
@@ -17654,7 +17654,7 @@
       "enUS": "Premier Lieutenant Commander's Chainmail Grips"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -17668,10 +17668,10 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 10,
-      "ATTACK_POWER": 18,
+      "ATTACK_POWER": 19,
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 260,
-      "STAMINA": 27
+      "RESISTANCE0_NAME": 271,
+      "STAMINA": 28
     }
   },
   "272773": {
@@ -17679,7 +17679,7 @@
       "enUS": "Premier Knight-Captain's Chainmail Girdle"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -17694,8 +17694,8 @@
     "stats": {
       "AGILITY": 17,
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 234,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 244,
+      "STAMINA": 27
     }
   },
   "272774": {
@@ -17703,7 +17703,7 @@
       "enUS": "Premier Field Marshal's Chainmail Helm"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -17717,10 +17717,10 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 18,
-      "ATTACK_POWER": 24,
+      "ATTACK_POWER": 25,
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 338,
-      "STAMINA": 34
+      "RESISTANCE0_NAME": 353,
+      "STAMINA": 35
     }
   },
   "272775": {
@@ -17728,7 +17728,7 @@
       "enUS": "Premier Field Marshal's Chainmail Breastplate"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -17741,11 +17741,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 18,
-      "ATTACK_POWER": 24,
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 416,
-      "STAMINA": 34
+      "AGILITY": 19,
+      "ATTACK_POWER": 25,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 446,
+      "STAMINA": 35
     }
   },
   "272776": {
@@ -17753,7 +17753,7 @@
       "enUS": "Premier Marshal's Chainmail Legguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -17766,11 +17766,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 17,
-      "DODGE_RATING": 12,
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 364,
-      "STAMINA": 34
+      "AGILITY": 18,
+      "DODGE_RATING": 13,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 390,
+      "STAMINA": 35
     }
   },
   "272777": {
@@ -17778,7 +17778,7 @@
       "enUS": "Premier Marshal's Chainmail Spaulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -17792,9 +17792,9 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 17,
-      "ATTACK_POWER": 18,
-      "RESISTANCE0_NAME": 312,
-      "STAMINA": 26
+      "ATTACK_POWER": 19,
+      "RESISTANCE0_NAME": 326,
+      "STAMINA": 27
     }
   },
   "272778": {
@@ -17802,7 +17802,7 @@
       "enUS": "Premier Knight-Captain's Chevalier Armguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -17816,8 +17816,8 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 7,
-      "RESISTANCE0_NAME": 323,
-      "STAMINA": 20,
+      "RESISTANCE0_NAME": 337,
+      "STAMINA": 21,
       "STRENGTH": 12
     }
   },
@@ -17826,7 +17826,7 @@
       "enUS": "Premier Knight-Captain's Chevalier Belt"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -17840,8 +17840,8 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 415,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 433,
+      "STAMINA": 27,
       "STRENGTH": 17
     }
   },
@@ -17850,7 +17850,7 @@
       "enUS": "Premier Lieutenant Commander's Chevalier Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -17865,9 +17865,9 @@
     "stats": {
       "CRIT_RATING": 7,
       "INTELLECT": 7,
-      "RESISTANCE0_NAME": 461,
+      "RESISTANCE0_NAME": 482,
       "SPELL_POWER": 7,
-      "STAMINA": 26,
+      "STAMINA": 27,
       "STRENGTH": 13
     }
   },
@@ -17876,7 +17876,7 @@
       "enUS": "Premier Knight-Champion's Chevalier Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -17890,9 +17890,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 507,
+      "RESISTANCE0_NAME": 530,
       "SPELL_POWER": 14,
-      "STAMINA": 26,
+      "STAMINA": 27,
       "STRENGTH": 12
     }
   },
@@ -17901,7 +17901,7 @@
       "enUS": "Premier Field Marshal's Chevalier Chestplate"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -17914,11 +17914,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 738,
-      "STAMINA": 34,
-      "STRENGTH": 15
+      "CRIT_RATING": 15,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 792,
+      "STAMINA": 35,
+      "STRENGTH": 16
     }
   },
   "272783": {
@@ -17926,7 +17926,7 @@
       "enUS": "Premier Field Marshal's Chevalier Faceguard"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -17941,9 +17941,9 @@
     "stats": {
       "CRIT_RATING": 14,
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 599,
+      "RESISTANCE0_NAME": 626,
       "SPELL_POWER": 14,
-      "STAMINA": 34,
+      "STAMINA": 35,
       "STRENGTH": 12
     }
   },
@@ -17952,7 +17952,7 @@
       "enUS": "Premier Marshal's Chevalier Legplates"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -17965,11 +17965,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 646,
-      "SPELL_POWER": 14,
-      "STAMINA": 34,
-      "STRENGTH": 15
+      "CRIT_RATING": 15,
+      "RESISTANCE0_NAME": 693,
+      "SPELL_POWER": 15,
+      "STAMINA": 35,
+      "STRENGTH": 16
     }
   },
   "272785": {
@@ -17977,7 +17977,7 @@
       "enUS": "Premier Marshal's Chevalier Pauldrons"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -17991,9 +17991,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 553,
+      "RESISTANCE0_NAME": 578,
       "SPELL_POWER": 14,
-      "STAMINA": 26,
+      "STAMINA": 27,
       "STRENGTH": 12
     }
   },
@@ -18002,7 +18002,7 @@
       "enUS": "Premier Field Marshal's Plate Armor"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -18015,10 +18015,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 738,
-      "STAMINA": 34,
-      "STRENGTH": 21
+      "CRIT_RATING": 15,
+      "RESISTANCE0_NAME": 792,
+      "STAMINA": 35,
+      "STRENGTH": 22
     }
   },
   "272787": {
@@ -18026,7 +18026,7 @@
       "enUS": "Premier Field Marshal's Plate Helm"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -18040,8 +18040,8 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 669,
-      "STAMINA": 34,
+      "RESISTANCE0_NAME": 697,
+      "STAMINA": 35,
       "STRENGTH": 18
     }
   },
@@ -18050,7 +18050,7 @@
       "enUS": "Premier Marshal's Plate Legguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -18063,10 +18063,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 13,
-      "RESISTANCE0_NAME": 646,
-      "STAMINA": 34,
-      "STRENGTH": 21
+      "AGILITY": 14,
+      "RESISTANCE0_NAME": 693,
+      "STAMINA": 35,
+      "STRENGTH": 22
     }
   },
   "272789": {
@@ -18074,7 +18074,7 @@
       "enUS": "Premier Marshal's Plate Shoulderguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -18088,8 +18088,8 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 553,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 578,
+      "STAMINA": 27,
       "STRENGTH": 14
     }
   },
@@ -18098,7 +18098,7 @@
       "enUS": "Premier Knight-Captain's Plate Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -18111,8 +18111,8 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "RESISTANCE0_NAME": 323,
-      "STAMINA": 21,
+      "RESISTANCE0_NAME": 337,
+      "STAMINA": 22,
       "STRENGTH": 13
     }
   },
@@ -18121,7 +18121,7 @@
       "enUS": "Premier Knight-Captain's Plate Girdle"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -18135,8 +18135,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 10,
-      "RESISTANCE0_NAME": 415,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 433,
+      "STAMINA": 27,
       "STRENGTH": 17
     }
   },
@@ -18145,7 +18145,7 @@
       "enUS": "Premier Knight-Champion's Plate Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -18158,9 +18158,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "AGILITY": 11,
-      "RESISTANCE0_NAME": 507,
-      "STAMINA": 28,
+      "AGILITY": 12,
+      "RESISTANCE0_NAME": 530,
+      "STAMINA": 29,
       "STRENGTH": 13
     }
   },
@@ -18169,7 +18169,7 @@
       "enUS": "Premier Lieutenant Commander's Plate Gauntlets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -18183,8 +18183,8 @@
     "craftingReagent": false,
     "stats": {
       "AGILITY": 14,
-      "RESISTANCE0_NAME": 461,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 482,
+      "STAMINA": 27,
       "STRENGTH": 14
     }
   },
@@ -18337,7 +18337,7 @@
       "enUS": "Premier Field Marshal's Dreadweave Coronal"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18351,9 +18351,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 20,
-      "RESISTANCE0_NAME": 121,
+      "RESISTANCE0_NAME": 126,
       "SPELL_POWER": 16,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "272803": {
@@ -18361,7 +18361,7 @@
       "enUS": "Premier Marshal's Dreadweave Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18374,10 +18374,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 20,
-      "RESISTANCE0_NAME": 88,
-      "SPELL_POWER": 18,
-      "STAMINA": 34
+      "INTELLECT": 21,
+      "RESISTANCE0_NAME": 94,
+      "SPELL_POWER": 19,
+      "STAMINA": 35
     }
   },
   "272804": {
@@ -18385,7 +18385,7 @@
       "enUS": "Premier Marshal's Dreadweave Shoulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18400,9 +18400,9 @@
     "stats": {
       "CRIT_RATING": 7,
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 75,
+      "RESISTANCE0_NAME": 78,
       "SPELL_POWER": 14,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272805": {
@@ -18410,7 +18410,7 @@
       "enUS": "Premier Field Marshal's Dreadweave Robe"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18424,10 +18424,10 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 7,
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 100,
-      "SPELL_POWER": 23,
-      "STAMINA": 34
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 107,
+      "SPELL_POWER": 24,
+      "STAMINA": 35
     }
   },
   "272806": {
@@ -18435,7 +18435,7 @@
       "enUS": "Premier Knight-Captain's Dreadweave Cuffs"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18449,9 +18449,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 44,
+      "RESISTANCE0_NAME": 46,
       "SPELL_POWER": 12,
-      "STAMINA": 20
+      "STAMINA": 21
     }
   },
   "272807": {
@@ -18459,7 +18459,7 @@
       "enUS": "Premier Knight-Champion's Dreadweave Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18473,9 +18473,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 69,
-      "SPELL_POWER": 18,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 72,
+      "SPELL_POWER": 19,
+      "STAMINA": 27
     }
   },
   "272808": {
@@ -18483,7 +18483,7 @@
       "enUS": "Premier Lieutenant Commander's Dreadweave Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18497,9 +18497,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 17,
-      "RESISTANCE0_NAME": 63,
+      "RESISTANCE0_NAME": 65,
       "SPELL_POWER": 12,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272809": {
@@ -18507,7 +18507,7 @@
       "enUS": "Premier Knight-Captain's Dreadweave Sash"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18521,9 +18521,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 17,
-      "RESISTANCE0_NAME": 56,
+      "RESISTANCE0_NAME": 59,
       "SPELL_POWER": 12,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272810": {
@@ -18723,7 +18723,7 @@
       "enUS": "Premier Field Marshal's Voidcloth Headdress"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18738,9 +18738,9 @@
     "stats": {
       "CRIT_RATING": 7,
       "INTELLECT": 17,
-      "RESISTANCE0_NAME": 81,
+      "RESISTANCE0_NAME": 85,
       "SPELL_POWER": 19,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "272819": {
@@ -18748,7 +18748,7 @@
       "enUS": "Premier Marshal's Voidcloth Pants"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18762,10 +18762,10 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 7,
-      "INTELLECT": 18,
-      "RESISTANCE0_NAME": 88,
-      "SPELL_POWER": 18,
-      "STAMINA": 34
+      "INTELLECT": 19,
+      "RESISTANCE0_NAME": 94,
+      "SPELL_POWER": 19,
+      "STAMINA": 35
     }
   },
   "272820": {
@@ -18773,7 +18773,7 @@
       "enUS": "Premier Marshal's Voidcloth Mantle"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18787,9 +18787,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 75,
+      "RESISTANCE0_NAME": 78,
       "SPELL_POWER": 16,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272821": {
@@ -18797,7 +18797,7 @@
       "enUS": "Premier Field Marshal's Voidcloth Vestments"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18810,10 +18810,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 16,
-      "RESISTANCE0_NAME": 140,
-      "SPELL_POWER": 21,
-      "STAMINA": 34
+      "INTELLECT": 17,
+      "RESISTANCE0_NAME": 149,
+      "SPELL_POWER": 22,
+      "STAMINA": 35
     }
   },
   "272822": {
@@ -18821,7 +18821,7 @@
       "enUS": "Premier Knight-Captain's Voidcloth Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18835,9 +18835,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 44,
+      "RESISTANCE0_NAME": 46,
       "SPELL_POWER": 12,
-      "STAMINA": 20
+      "STAMINA": 21
     }
   },
   "272823": {
@@ -18845,7 +18845,7 @@
       "enUS": "Premier Knight-Champion's Voidcloth Sandals"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18859,9 +18859,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 13,
-      "RESISTANCE0_NAME": 69,
-      "SPELL_POWER": 19,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 72,
+      "SPELL_POWER": 20,
+      "STAMINA": 27
     }
   },
   "272824": {
@@ -18869,7 +18869,7 @@
       "enUS": "Premier Lieutenant Commander's Voidcloth Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18883,9 +18883,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 15,
-      "RESISTANCE0_NAME": 63,
+      "RESISTANCE0_NAME": 65,
       "SPELL_POWER": 14,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272825": {
@@ -18893,7 +18893,7 @@
       "enUS": "Premier Knight-Captain's Voidcloth Sash"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -18907,9 +18907,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 17,
-      "RESISTANCE0_NAME": 56,
+      "RESISTANCE0_NAME": 59,
       "SPELL_POWER": 11,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "272828": {
@@ -19013,7 +19013,7 @@
       "enUS": "Premier Grand Marshal's Aegis"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 6,
@@ -19026,9 +19026,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "RESISTANCE0_NAME": 2468,
-      "STAMINA": 21,
-      "STRENGTH": 9
+      "RESISTANCE0_NAME": 2575,
+      "STAMINA": 19,
+      "STRENGTH": 11
     }
   },
   "272839": {
@@ -19036,7 +19036,7 @@
       "enUS": "Premier Grand Marshal's Handaxe"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 0,
@@ -19049,10 +19049,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.24,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.66,
+      "STAMINA": 14
     }
   },
   "272840": {
@@ -19060,7 +19060,7 @@
       "enUS": "Premier Grand Marshal's Sunderer"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 1,
@@ -19074,9 +19074,9 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 61.58,
-      "STAMINA": 35,
-      "STRENGTH": 23
+      "DAMAGE_PER_SECOND": 64.61,
+      "STAMINA": 36,
+      "STRENGTH": 19
     }
   },
   "272841": {
@@ -19084,7 +19084,7 @@
       "enUS": "Premier Grand Marshal's Bullseye"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 2,
@@ -19097,9 +19097,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 32,
-      "DAMAGE_PER_SECOND": 36.94,
-      "STAMINA": 6
+      "ATTACK_POWER": 20,
+      "DAMAGE_PER_SECOND": 38.61,
+      "STAMINA": 10
     }
   },
   "272842": {
@@ -19107,7 +19107,7 @@
       "enUS": "Premier Grand Marshal's Repeater"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 18,
@@ -19120,9 +19120,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 32,
-      "DAMAGE_PER_SECOND": 36.9,
-      "STAMINA": 6
+      "ATTACK_POWER": 20,
+      "DAMAGE_PER_SECOND": 38.79,
+      "STAMINA": 10
     }
   },
   "272843": {
@@ -19130,7 +19130,7 @@
       "enUS": "Premier Grand Marshal's Dirk"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 15,
@@ -19143,10 +19143,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.25,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.75,
+      "STAMINA": 14
     }
   },
   "272844": {
@@ -19154,7 +19154,7 @@
       "enUS": "Premier Grand Marshal's Right Hand Blade"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 13,
@@ -19167,10 +19167,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.24,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.66,
+      "STAMINA": 14
     }
   },
   "272845": {
@@ -19178,7 +19178,7 @@
       "enUS": "Premier Grand Marshal's Left Hand Blade"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 13,
@@ -19191,10 +19191,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.24,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.66,
+      "STAMINA": 14
     }
   },
   "272846": {
@@ -19202,7 +19202,7 @@
       "enUS": "Premier Grand Marshal's Hand Cannon"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 3,
@@ -19215,9 +19215,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 32,
-      "DAMAGE_PER_SECOND": 36.9,
-      "STAMINA": 6
+      "ATTACK_POWER": 20,
+      "DAMAGE_PER_SECOND": 38.79,
+      "STAMINA": 10
     }
   },
   "272847": {
@@ -19225,7 +19225,7 @@
       "enUS": "Premier Grand Marshal's Punisher"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 4,
@@ -19238,10 +19238,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.24,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.66,
+      "STAMINA": 14
     }
   },
   "272848": {
@@ -19249,7 +19249,7 @@
       "enUS": "Premier Grand Marshal's Battle Hammer"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 5,
@@ -19263,9 +19263,9 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 61.58,
-      "STAMINA": 35,
-      "STRENGTH": 23
+      "DAMAGE_PER_SECOND": 64.61,
+      "STAMINA": 36,
+      "STRENGTH": 19
     }
   },
   "272849": {
@@ -19273,7 +19273,7 @@
       "enUS": "Premier Grand Marshal's Glaive"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 6,
@@ -19287,9 +19287,9 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 61.58,
-      "STAMINA": 35,
-      "STRENGTH": 23
+      "DAMAGE_PER_SECOND": 64.61,
+      "STAMINA": 36,
+      "STRENGTH": 19
     }
   },
   "272850": {
@@ -19297,7 +19297,7 @@
       "enUS": "Premier Grand Marshal's Stave"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 10,
@@ -19310,11 +19310,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 45.67,
-      "INTELLECT": 20,
-      "SPELL_PENETRATION": 5,
-      "SPELL_POWER": 94,
-      "STAMINA": 36
+      "DAMAGE_PER_SECOND": 48,
+      "INTELLECT": 18,
+      "SPELL_PENETRATION": 10,
+      "SPELL_POWER": 96,
+      "STAMINA": 37
     }
   },
   "272851": {
@@ -19322,7 +19322,7 @@
       "enUS": "Premier Grand Marshal's Claymore"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 8,
@@ -19336,9 +19336,9 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 61.58,
-      "STAMINA": 35,
-      "STRENGTH": 23
+      "DAMAGE_PER_SECOND": 64.61,
+      "STAMINA": 36,
+      "STRENGTH": 19
     }
   },
   "272852": {
@@ -19449,7 +19449,7 @@
       "enUS": "Premier Grand Marshal's Mageblade"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 15,
@@ -19462,11 +19462,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 31.5,
-      "INTELLECT": 7,
-      "SPELL_POWER": 94,
-      "STAMINA": 8
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 33,
+      "INTELLECT": 11,
+      "SPELL_POWER": 96,
+      "STAMINA": 14
     }
   },
   "272857": {
@@ -19474,7 +19474,7 @@
       "enUS": "Premier Grand Marshal's Warhammer"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 4,
@@ -19487,12 +19487,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 31.55,
+      "DAMAGE_PER_SECOND": 33.1,
       "INTELLECT": 7,
-      "MANA_REGENERATION": 5,
-      "SPELL_DAMAGE_DONE": 58,
-      "SPELL_HEALING_DONE": 176,
-      "STAMINA": 12
+      "MANA_REGENERATION": 4,
+      "SPELL_DAMAGE_DONE": 60,
+      "SPELL_HEALING_DONE": 180,
+      "STAMINA": 14
     }
   },
   "272858": {
@@ -19500,7 +19500,7 @@
       "enUS": "Premier Grand Marshal's Demolisher"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 5,
@@ -19513,11 +19513,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 61.58,
-      "INTELLECT": 24,
-      "SPELL_POWER": 24,
-      "STAMINA": 25,
-      "STRENGTH": 15
+      "DAMAGE_PER_SECOND": 64.61,
+      "INTELLECT": 21,
+      "SPELL_POWER": 25,
+      "STAMINA": 26,
+      "STRENGTH": 14
     }
   },
   "272859": {
@@ -19525,7 +19525,7 @@
       "enUS": "Premier Grand Marshal's Swiftblade"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 7,
@@ -19538,10 +19538,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 24,
-      "CRIT_RATING": 14,
-      "DAMAGE_PER_SECOND": 47.22,
-      "STAMINA": 2
+      "ATTACK_POWER": 21,
+      "CRIT_RATING": 7,
+      "DAMAGE_PER_SECOND": 49.72,
+      "STAMINA": 14
     }
   },
   "272925": {
@@ -21959,7 +21959,7 @@
       "enUS": "Premier Knight-Captain's Luminous Armguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -21973,10 +21973,10 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 323,
+      "RESISTANCE0_NAME": 337,
       "SPELL_DAMAGE_DONE": 6,
-      "SPELL_HEALING_DONE": 18,
-      "STAMINA": 20
+      "SPELL_HEALING_DONE": 19,
+      "STAMINA": 21
     }
   },
   "273328": {
@@ -21984,7 +21984,7 @@
       "enUS": "Premier Knight-Captain's Luminous Belt"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -21999,10 +21999,10 @@
     "stats": {
       "INTELLECT": 11,
       "MANA_REGENERATION": 4,
-      "RESISTANCE0_NAME": 415,
+      "RESISTANCE0_NAME": 433,
       "SPELL_DAMAGE_DONE": 8,
-      "SPELL_HEALING_DONE": 24,
-      "STAMINA": 26
+      "SPELL_HEALING_DONE": 25,
+      "STAMINA": 27
     }
   },
   "273329": {
@@ -22010,7 +22010,7 @@
       "enUS": "Premier Lieutenant Commander's Luminous Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -22024,10 +22024,10 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 461,
+      "RESISTANCE0_NAME": 482,
       "SPELL_DAMAGE_DONE": 8,
-      "SPELL_HEALING_DONE": 26,
-      "STAMINA": 28
+      "SPELL_HEALING_DONE": 27,
+      "STAMINA": 29
     }
   },
   "273330": {
@@ -22035,7 +22035,7 @@
       "enUS": "Premier Knight-Champion's Luminous Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -22050,10 +22050,10 @@
     "stats": {
       "INTELLECT": 11,
       "MANA_REGENERATION": 4,
-      "RESISTANCE0_NAME": 507,
+      "RESISTANCE0_NAME": 530,
       "SPELL_DAMAGE_DONE": 8,
-      "SPELL_HEALING_DONE": 26,
-      "STAMINA": 26
+      "SPELL_HEALING_DONE": 27,
+      "STAMINA": 27
     }
   },
   "273331": {
@@ -22061,7 +22061,7 @@
       "enUS": "Premier Field Marshal's Luminous Chestplate"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -22075,12 +22075,12 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 7,
-      "INTELLECT": 13,
+      "INTELLECT": 14,
       "MANA_REGENERATION": 5,
-      "RESISTANCE0_NAME": 738,
+      "RESISTANCE0_NAME": 792,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
-      "STAMINA": 33
+      "SPELL_HEALING_DONE": 34,
+      "STAMINA": 34
     }
   },
   "273332": {
@@ -22088,7 +22088,7 @@
       "enUS": "Premier Field Marshal's Luminous Faceguard"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -22103,10 +22103,10 @@
     "stats": {
       "INTELLECT": 15,
       "MANA_REGENERATION": 5,
-      "RESISTANCE0_NAME": 599,
+      "RESISTANCE0_NAME": 626,
       "SPELL_DAMAGE_DONE": 10,
-      "SPELL_HEALING_DONE": 29,
-      "STAMINA": 34
+      "SPELL_HEALING_DONE": 30,
+      "STAMINA": 35
     }
   },
   "273333": {
@@ -22114,7 +22114,7 @@
       "enUS": "Premier Marshal's Luminous Legplates"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -22128,11 +22128,11 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 7,
-      "INTELLECT": 18,
-      "RESISTANCE0_NAME": 646,
+      "INTELLECT": 19,
+      "RESISTANCE0_NAME": 693,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
-      "STAMINA": 34
+      "SPELL_HEALING_DONE": 34,
+      "STAMINA": 35
     }
   },
   "273334": {
@@ -22140,7 +22140,7 @@
       "enUS": "Premier Marshal's Luminous Pauldrons"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -22155,10 +22155,10 @@
     "stats": {
       "INTELLECT": 12,
       "MANA_REGENERATION": 4,
-      "RESISTANCE0_NAME": 553,
+      "RESISTANCE0_NAME": 578,
       "SPELL_DAMAGE_DONE": 8,
-      "SPELL_HEALING_DONE": 24,
-      "STAMINA": 26
+      "SPELL_HEALING_DONE": 25,
+      "STAMINA": 27
     }
   },
   "273336": {
@@ -22166,7 +22166,7 @@
       "enUS": "Premier Centurion's Mail Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22181,9 +22181,9 @@
     "stats": {
       "CRIT_RATING": 14,
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 286,
+      "RESISTANCE0_NAME": 298,
       "SPELL_POWER": 10,
-      "STAMINA": 21
+      "STAMINA": 22
     }
   },
   "273337": {
@@ -22191,7 +22191,7 @@
       "enUS": "Premier Champion's Mail Gauntlets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22205,9 +22205,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 260,
-      "SPELL_POWER": 16,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 271,
+      "SPELL_POWER": 17,
+      "STAMINA": 27
     }
   },
   "273338": {
@@ -22215,7 +22215,7 @@
       "enUS": "Premier Legionnaire's Mail Waistband"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22228,10 +22228,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 18,
-      "RESISTANCE0_NAME": 234,
+      "INTELLECT": 19,
+      "RESISTANCE0_NAME": 244,
       "SPELL_POWER": 14,
-      "STAMINA": 28
+      "STAMINA": 29
     }
   },
   "273339": {
@@ -22239,7 +22239,7 @@
       "enUS": "Premier Legionnaire's Mail Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22253,9 +22253,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 182,
+      "RESISTANCE0_NAME": 190,
       "SPELL_POWER": 12,
-      "STAMINA": 20
+      "STAMINA": 21
     }
   },
   "273340": {
@@ -22263,7 +22263,7 @@
       "enUS": "Premier Warlord's Mail Armor"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22276,11 +22276,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 14,
-      "RESISTANCE0_NAME": 416,
-      "SPELL_POWER": 16,
-      "STAMINA": 34
+      "CRIT_RATING": 15,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 446,
+      "SPELL_POWER": 17,
+      "STAMINA": 35
     }
   },
   "273341": {
@@ -22288,7 +22288,7 @@
       "enUS": "Premier Warlord's Mail Helm"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22303,9 +22303,9 @@
     "stats": {
       "CRIT_RATING": 14,
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 338,
+      "RESISTANCE0_NAME": 353,
       "SPELL_POWER": 16,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "273342": {
@@ -22313,7 +22313,7 @@
       "enUS": "Premier General's Mail Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22326,11 +22326,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 14,
-      "RESISTANCE0_NAME": 364,
-      "SPELL_POWER": 16,
-      "STAMINA": 34
+      "CRIT_RATING": 15,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 390,
+      "SPELL_POWER": 17,
+      "STAMINA": 35
     }
   },
   "273343": {
@@ -22338,7 +22338,7 @@
       "enUS": "Premier General's Mail Spaulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22352,9 +22352,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 312,
+      "RESISTANCE0_NAME": 326,
       "SPELL_POWER": 14,
-      "STAMINA": 28
+      "STAMINA": 29
     }
   },
   "273344": {
@@ -22362,7 +22362,7 @@
       "enUS": "Premier Centurion's Ringmail Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22376,10 +22376,10 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 286,
+      "RESISTANCE0_NAME": 298,
       "SPELL_DAMAGE_DONE": 10,
-      "SPELL_HEALING_DONE": 31,
-      "STAMINA": 21
+      "SPELL_HEALING_DONE": 32,
+      "STAMINA": 22
     }
   },
   "273345": {
@@ -22387,7 +22387,7 @@
       "enUS": "Premier Champion's Ringmail Gauntlets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22401,11 +22401,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 260,
+      "RESISTANCE0_NAME": 271,
       "SPELL_DAMAGE_DONE": 8,
-      "SPELL_HEALING_DONE": 26,
+      "SPELL_HEALING_DONE": 27,
       "SPIRIT": 11,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273346": {
@@ -22413,7 +22413,7 @@
       "enUS": "Premier Legionnaire's Ringmail Waistband"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22427,11 +22427,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 234,
+      "RESISTANCE0_NAME": 244,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 11,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273347": {
@@ -22439,7 +22439,7 @@
       "enUS": "Premier Legionnaire's Ringmail Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22453,10 +22453,10 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 182,
+      "RESISTANCE0_NAME": 190,
       "SPELL_DAMAGE_DONE": 6,
-      "SPELL_HEALING_DONE": 18,
-      "STAMINA": 20
+      "SPELL_HEALING_DONE": 19,
+      "STAMINA": 21
     }
   },
   "273348": {
@@ -22464,7 +22464,7 @@
       "enUS": "Premier Warlord's Ringmail Armor"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22477,12 +22477,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 14,
-      "RESISTANCE0_NAME": 416,
+      "CRIT_RATING": 15,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 446,
       "SPELL_DAMAGE_DONE": 10,
-      "SPELL_HEALING_DONE": 31,
-      "STAMINA": 34
+      "SPELL_HEALING_DONE": 32,
+      "STAMINA": 35
     }
   },
   "273349": {
@@ -22490,7 +22490,7 @@
       "enUS": "Premier Warlord's Ringmail Helm"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22504,11 +22504,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 11,
-      "RESISTANCE0_NAME": 338,
+      "RESISTANCE0_NAME": 353,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
+      "SPELL_HEALING_DONE": 34,
       "SPIRIT": 10,
-      "STAMINA": 37
+      "STAMINA": 38
     }
   },
   "273350": {
@@ -22516,7 +22516,7 @@
       "enUS": "Premier General's Ringmail Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22529,12 +22529,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 14,
-      "RESISTANCE0_NAME": 364,
+      "CRIT_RATING": 15,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 390,
       "SPELL_DAMAGE_DONE": 10,
-      "SPELL_HEALING_DONE": 31,
-      "STAMINA": 34
+      "SPELL_HEALING_DONE": 32,
+      "STAMINA": 35
     }
   },
   "273351": {
@@ -22542,7 +22542,7 @@
       "enUS": "Premier General's Ringmail Spaulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -22556,11 +22556,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 13,
-      "RESISTANCE0_NAME": 312,
+      "RESISTANCE0_NAME": 326,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 9,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273352": {
@@ -23446,7 +23446,7 @@
       "enUS": "Premier Knight-Captain's Lunarhide Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23460,9 +23460,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 86,
+      "RESISTANCE0_NAME": 90,
       "SPELL_POWER": 7,
-      "STAMINA": 21
+      "STAMINA": 22
     }
   },
   "273390": {
@@ -23470,7 +23470,7 @@
       "enUS": "Premier Knight-Captain's Lunarhide Waistguard"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23484,9 +23484,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 111,
+      "RESISTANCE0_NAME": 115,
       "SPELL_POWER": 11,
-      "STAMINA": 28
+      "STAMINA": 29
     }
   },
   "273391": {
@@ -23494,7 +23494,7 @@
       "enUS": "Premier Lieutenant Commander's Lunarhide Gauntlets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23508,9 +23508,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 123,
-      "SPELL_POWER": 11,
-      "STAMINA": 28
+      "RESISTANCE0_NAME": 128,
+      "SPELL_POWER": 12,
+      "STAMINA": 29
     }
   },
   "273392": {
@@ -23518,7 +23518,7 @@
       "enUS": "Premier Marshal's Lunarhide Spaulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23532,9 +23532,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 11,
-      "RESISTANCE0_NAME": 218,
+      "RESISTANCE0_NAME": 226,
       "SPELL_POWER": 11,
-      "STAMINA": 28
+      "STAMINA": 29
     }
   },
   "273393": {
@@ -23542,7 +23542,7 @@
       "enUS": "Premier Marshal's Lunarhide Legguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23555,11 +23555,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 15,
-      "RESISTANCE0_NAME": 173,
-      "SPELL_POWER": 14,
-      "STAMINA": 34
+      "CRIT_RATING": 15,
+      "INTELLECT": 16,
+      "RESISTANCE0_NAME": 184,
+      "SPELL_POWER": 15,
+      "STAMINA": 35
     }
   },
   "273394": {
@@ -23567,7 +23567,7 @@
       "enUS": "Premier Field Marshal's Lunarhide Helmet"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23581,9 +23581,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 18,
-      "RESISTANCE0_NAME": 160,
+      "RESISTANCE0_NAME": 167,
       "SPELL_POWER": 13,
-      "STAMINA": 37
+      "STAMINA": 38
     }
   },
   "273395": {
@@ -23591,7 +23591,7 @@
       "enUS": "Premier Field Marshal's Lunarhide Breastplate"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23604,11 +23604,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 15,
-      "RESISTANCE0_NAME": 197,
-      "SPELL_POWER": 14,
-      "STAMINA": 34
+      "CRIT_RATING": 15,
+      "INTELLECT": 16,
+      "RESISTANCE0_NAME": 210,
+      "SPELL_POWER": 15,
+      "STAMINA": 35
     }
   },
   "273396": {
@@ -23616,7 +23616,7 @@
       "enUS": "Premier Knight-Champion's Lunarhide Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23630,9 +23630,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 136,
+      "RESISTANCE0_NAME": 141,
       "SPELL_POWER": 11,
-      "STAMINA": 28
+      "STAMINA": 29
     }
   },
   "273397": {
@@ -23640,7 +23640,7 @@
       "enUS": "Premier Knight-Captain's Dreamhide Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23654,10 +23654,10 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 86,
+      "RESISTANCE0_NAME": 90,
       "SPELL_DAMAGE_DONE": 6,
-      "SPELL_HEALING_DONE": 18,
-      "STAMINA": 20
+      "SPELL_HEALING_DONE": 19,
+      "STAMINA": 21
     }
   },
   "273398": {
@@ -23665,7 +23665,7 @@
       "enUS": "Premier Knight-Captain's Dreamhide Waistguard"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23679,11 +23679,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 111,
+      "RESISTANCE0_NAME": 115,
       "SPELL_DAMAGE_DONE": 6,
-      "SPELL_HEALING_DONE": 18,
+      "SPELL_HEALING_DONE": 19,
       "SPIRIT": 12,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273399": {
@@ -23691,7 +23691,7 @@
       "enUS": "Premier Lieutenant Commander's Dreamhide Gauntlets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23705,11 +23705,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 123,
+      "RESISTANCE0_NAME": 128,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 8,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273400": {
@@ -23717,7 +23717,7 @@
       "enUS": "Premier Marshal's Dreamhide Spaulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23731,11 +23731,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 148,
+      "RESISTANCE0_NAME": 154,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 7,
-      "STAMINA": 28
+      "STAMINA": 29
     }
   },
   "273401": {
@@ -23743,7 +23743,7 @@
       "enUS": "Premier Marshal's Dreamhide Legguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23756,12 +23756,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 14,
-      "RESISTANCE0_NAME": 173,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 184,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
+      "SPELL_HEALING_DONE": 34,
       "SPIRIT": 5,
-      "STAMINA": 37
+      "STAMINA": 39
     }
   },
   "273402": {
@@ -23769,7 +23769,7 @@
       "enUS": "Premier Field Marshal's Dreamhide Helmet"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23783,11 +23783,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 160,
+      "RESISTANCE0_NAME": 167,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
+      "SPELL_HEALING_DONE": 34,
       "SPIRIT": 13,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "273403": {
@@ -23795,7 +23795,7 @@
       "enUS": "Premier Field Marshal's Dreamhide Breastplate"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23808,12 +23808,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 197,
-      "SPELL_DAMAGE_DONE": 15,
-      "SPELL_HEALING_DONE": 44,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 210,
+      "SPELL_DAMAGE_DONE": 16,
+      "SPELL_HEALING_DONE": 46,
       "SPIRIT": 8,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "273404": {
@@ -23821,7 +23821,7 @@
       "enUS": "Premier Knight-Champion's Dreamhide Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23835,11 +23835,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 136,
+      "RESISTANCE0_NAME": 141,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 8,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273405": {
@@ -23847,7 +23847,7 @@
       "enUS": "Premier Warlord's Wyrmhide Hauberk"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23860,11 +23860,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 15,
-      "RESISTANCE0_NAME": 197,
-      "SPELL_POWER": 14,
-      "STAMINA": 34
+      "CRIT_RATING": 15,
+      "INTELLECT": 16,
+      "RESISTANCE0_NAME": 210,
+      "SPELL_POWER": 15,
+      "STAMINA": 35
     }
   },
   "273406": {
@@ -23872,7 +23872,7 @@
       "enUS": "Premier Warlord's Wyrmhide Helmet"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23886,9 +23886,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 18,
-      "RESISTANCE0_NAME": 160,
+      "RESISTANCE0_NAME": 167,
       "SPELL_POWER": 13,
-      "STAMINA": 37
+      "STAMINA": 38
     }
   },
   "273407": {
@@ -23896,7 +23896,7 @@
       "enUS": "Premier General's Wyrmhide Epaulets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23910,9 +23910,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 11,
-      "RESISTANCE0_NAME": 218,
+      "RESISTANCE0_NAME": 226,
       "SPELL_POWER": 11,
-      "STAMINA": 28
+      "STAMINA": 29
     }
   },
   "273408": {
@@ -23920,7 +23920,7 @@
       "enUS": "Premier General's Wyrmhide Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23933,11 +23933,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 15,
-      "RESISTANCE0_NAME": 173,
-      "SPELL_POWER": 14,
-      "STAMINA": 34
+      "CRIT_RATING": 15,
+      "INTELLECT": 16,
+      "RESISTANCE0_NAME": 184,
+      "SPELL_POWER": 15,
+      "STAMINA": 35
     }
   },
   "273409": {
@@ -23945,7 +23945,7 @@
       "enUS": "Premier Legionnaire's Wyrmhide Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23959,9 +23959,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 86,
+      "RESISTANCE0_NAME": 90,
       "SPELL_POWER": 7,
-      "STAMINA": 21
+      "STAMINA": 22
     }
   },
   "273410": {
@@ -23969,7 +23969,7 @@
       "enUS": "Premier Centurion's Wyrmhide Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -23983,9 +23983,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 136,
+      "RESISTANCE0_NAME": 141,
       "SPELL_POWER": 11,
-      "STAMINA": 28
+      "STAMINA": 29
     }
   },
   "273411": {
@@ -23993,7 +23993,7 @@
       "enUS": "Premier Champion's Wyrmhide Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -24007,9 +24007,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 123,
-      "SPELL_POWER": 11,
-      "STAMINA": 28
+      "RESISTANCE0_NAME": 128,
+      "SPELL_POWER": 12,
+      "STAMINA": 29
     }
   },
   "273412": {
@@ -24017,7 +24017,7 @@
       "enUS": "Premier Legionnaire's Wyrmhide Belt"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -24031,9 +24031,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 111,
+      "RESISTANCE0_NAME": 115,
       "SPELL_POWER": 11,
-      "STAMINA": 28
+      "STAMINA": 29
     }
   },
   "273413": {
@@ -24041,7 +24041,7 @@
       "enUS": "Premier Warlord's Kodohide Hauberk"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -24054,12 +24054,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 197,
-      "SPELL_DAMAGE_DONE": 15,
-      "SPELL_HEALING_DONE": 44,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 210,
+      "SPELL_DAMAGE_DONE": 16,
+      "SPELL_HEALING_DONE": 46,
       "SPIRIT": 8,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "273414": {
@@ -24067,7 +24067,7 @@
       "enUS": "Premier Warlord's Kodohide Helmet"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -24081,11 +24081,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 160,
+      "RESISTANCE0_NAME": 167,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
+      "SPELL_HEALING_DONE": 34,
       "SPIRIT": 13,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "273415": {
@@ -24093,7 +24093,7 @@
       "enUS": "Premier General's Kodohide Epaulets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -24107,11 +24107,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 148,
+      "RESISTANCE0_NAME": 154,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 7,
-      "STAMINA": 28
+      "STAMINA": 29
     }
   },
   "273416": {
@@ -24119,7 +24119,7 @@
       "enUS": "Premier General's Kodohide Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -24132,12 +24132,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 14,
-      "RESISTANCE0_NAME": 173,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 184,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
+      "SPELL_HEALING_DONE": 34,
       "SPIRIT": 5,
-      "STAMINA": 37
+      "STAMINA": 39
     }
   },
   "273417": {
@@ -24145,7 +24145,7 @@
       "enUS": "Premier Legionnaire's Kodohide Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -24159,10 +24159,10 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 86,
+      "RESISTANCE0_NAME": 90,
       "SPELL_DAMAGE_DONE": 6,
-      "SPELL_HEALING_DONE": 18,
-      "STAMINA": 20
+      "SPELL_HEALING_DONE": 19,
+      "STAMINA": 21
     }
   },
   "273418": {
@@ -24170,7 +24170,7 @@
       "enUS": "Premier Centurion's Kodohide Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -24184,11 +24184,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 136,
+      "RESISTANCE0_NAME": 141,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 8,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273419": {
@@ -24196,7 +24196,7 @@
       "enUS": "Premier Champion's Kodohide Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -24210,11 +24210,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 123,
+      "RESISTANCE0_NAME": 128,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 8,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273420": {
@@ -24222,7 +24222,7 @@
       "enUS": "Premier Legionnaire's Kodohide Belt"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 2,
@@ -24236,11 +24236,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 111,
+      "RESISTANCE0_NAME": 115,
       "SPELL_DAMAGE_DONE": 6,
-      "SPELL_HEALING_DONE": 18,
+      "SPELL_HEALING_DONE": 19,
       "SPIRIT": 12,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273421": {
@@ -24248,7 +24248,7 @@
       "enUS": "Premier Field Marshal's Mooncloth Headdress"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24262,11 +24262,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 81,
+      "RESISTANCE0_NAME": 85,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
+      "SPELL_HEALING_DONE": 34,
       "SPIRIT": 13,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "273422": {
@@ -24274,7 +24274,7 @@
       "enUS": "Premier Marshal's Mooncloth Pants"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24287,12 +24287,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 17,
-      "RESISTANCE0_NAME": 88,
+      "INTELLECT": 18,
+      "RESISTANCE0_NAME": 94,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
+      "SPELL_HEALING_DONE": 34,
       "SPIRIT": 8,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "273423": {
@@ -24300,7 +24300,7 @@
       "enUS": "Premier Marshal's Mooncloth Mantle"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24314,11 +24314,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 75,
+      "RESISTANCE0_NAME": 78,
       "SPELL_DAMAGE_DONE": 9,
-      "SPELL_HEALING_DONE": 26,
+      "SPELL_HEALING_DONE": 27,
       "SPIRIT": 10,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273424": {
@@ -24326,7 +24326,7 @@
       "enUS": "Premier Field Marshal's Mooncloth Vestments"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24339,12 +24339,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 14,
-      "RESISTANCE0_NAME": 100,
-      "SPELL_DAMAGE_DONE": 13,
-      "SPELL_HEALING_DONE": 40,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 107,
+      "SPELL_DAMAGE_DONE": 14,
+      "SPELL_HEALING_DONE": 42,
       "SPIRIT": 9,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "273425": {
@@ -24352,7 +24352,7 @@
       "enUS": "Premier Knight-Captain's Mooncloth Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24366,10 +24366,10 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 44,
+      "RESISTANCE0_NAME": 46,
       "SPELL_DAMAGE_DONE": 6,
-      "SPELL_HEALING_DONE": 18,
-      "STAMINA": 20
+      "SPELL_HEALING_DONE": 19,
+      "STAMINA": 21
     }
   },
   "273426": {
@@ -24377,7 +24377,7 @@
       "enUS": "Premier Knight-Champion's Mooncloth Sandals"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24391,11 +24391,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 69,
+      "RESISTANCE0_NAME": 72,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 11,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273427": {
@@ -24403,7 +24403,7 @@
       "enUS": "Premier Lieutenant Commander's Mooncloth Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24416,11 +24416,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 63,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 65,
       "SPELL_DAMAGE_DONE": 9,
-      "SPELL_HEALING_DONE": 26,
-      "STAMINA": 28
+      "SPELL_HEALING_DONE": 27,
+      "STAMINA": 29
     }
   },
   "273428": {
@@ -24428,7 +24428,7 @@
       "enUS": "Premier Knight-Captain's Mooncloth Sash"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24442,11 +24442,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 56,
+      "RESISTANCE0_NAME": 59,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 11,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273429": {
@@ -24454,7 +24454,7 @@
       "enUS": "Premier Centurion's Silken Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24468,11 +24468,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 69,
+      "RESISTANCE0_NAME": 72,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 11,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273430": {
@@ -24480,7 +24480,7 @@
       "enUS": "Premier Legionnaire's Silken Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24494,10 +24494,10 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 44,
+      "RESISTANCE0_NAME": 46,
       "SPELL_DAMAGE_DONE": 6,
-      "SPELL_HEALING_DONE": 18,
-      "STAMINA": 20
+      "SPELL_HEALING_DONE": 19,
+      "STAMINA": 21
     }
   },
   "273431": {
@@ -24505,7 +24505,7 @@
       "enUS": "Premier Champion's Silken Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24518,11 +24518,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 63,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 65,
       "SPELL_DAMAGE_DONE": 9,
-      "SPELL_HEALING_DONE": 26,
-      "STAMINA": 28
+      "SPELL_HEALING_DONE": 27,
+      "STAMINA": 29
     }
   },
   "273432": {
@@ -24530,7 +24530,7 @@
       "enUS": "Premier Legionnaire's Silken Cinch"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24544,11 +24544,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 56,
+      "RESISTANCE0_NAME": 59,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 11,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273433": {
@@ -24556,7 +24556,7 @@
       "enUS": "Premier General's Silken Mantle"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24570,11 +24570,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 75,
+      "RESISTANCE0_NAME": 78,
       "SPELL_DAMAGE_DONE": 9,
-      "SPELL_HEALING_DONE": 26,
+      "SPELL_HEALING_DONE": 27,
       "SPIRIT": 10,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "273434": {
@@ -24582,7 +24582,7 @@
       "enUS": "Premier Warlord's Silken Cowl"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24596,11 +24596,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 81,
+      "RESISTANCE0_NAME": 85,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
+      "SPELL_HEALING_DONE": 34,
       "SPIRIT": 13,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "273435": {
@@ -24608,7 +24608,7 @@
       "enUS": "Premier Warlord's Silken Robes"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24621,12 +24621,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 14,
-      "RESISTANCE0_NAME": 100,
-      "SPELL_DAMAGE_DONE": 13,
-      "SPELL_HEALING_DONE": 40,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 107,
+      "SPELL_DAMAGE_DONE": 14,
+      "SPELL_HEALING_DONE": 42,
       "SPIRIT": 9,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "273436": {
@@ -24634,7 +24634,7 @@
       "enUS": "Premier General's Silken Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 1,
@@ -24647,12 +24647,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 17,
-      "RESISTANCE0_NAME": 88,
+      "INTELLECT": 18,
+      "RESISTANCE0_NAME": 94,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
+      "SPELL_HEALING_DONE": 34,
       "SPIRIT": 8,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "273443": {
@@ -33261,7 +33261,7 @@
       "enUS": "Premier Knight-Champion's Flatmail Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33275,9 +33275,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 286,
+      "RESISTANCE0_NAME": 298,
       "SPELL_POWER": 12,
-      "STAMINA": 21,
+      "STAMINA": 22,
       "STRENGTH": 13
     }
   },
@@ -33286,7 +33286,7 @@
       "enUS": "Premier Lieutenant Commander's Flatmail Gauntlets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33300,9 +33300,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 260,
+      "RESISTANCE0_NAME": 271,
       "SPELL_POWER": 14,
-      "STAMINA": 26,
+      "STAMINA": 27,
       "STRENGTH": 11
     }
   },
@@ -33311,7 +33311,7 @@
       "enUS": "Premier Knight-Captain's Flatmail Waistband"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33325,8 +33325,8 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 234,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 244,
+      "STAMINA": 27,
       "STRENGTH": 15
     }
   },
@@ -33335,7 +33335,7 @@
       "enUS": "Premier Knight-Captain's Flatmail Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33349,8 +33349,8 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 7,
-      "RESISTANCE0_NAME": 182,
-      "STAMINA": 20,
+      "RESISTANCE0_NAME": 190,
+      "STAMINA": 21,
       "STRENGTH": 12
     }
   },
@@ -33359,7 +33359,7 @@
       "enUS": "Premier Field Marshal's Flatmail Armor"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33372,11 +33372,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
+      "CRIT_RATING": 15,
       "INTELLECT": 11,
-      "RESISTANCE0_NAME": 416,
-      "STAMINA": 34,
-      "STRENGTH": 16
+      "RESISTANCE0_NAME": 446,
+      "STAMINA": 35,
+      "STRENGTH": 17
     }
   },
   "274188": {
@@ -33384,7 +33384,7 @@
       "enUS": "Premier Field Marshal's Flatmail Helm"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33399,8 +33399,8 @@
     "stats": {
       "CRIT_RATING": 14,
       "INTELLECT": 11,
-      "RESISTANCE0_NAME": 338,
-      "STAMINA": 34,
+      "RESISTANCE0_NAME": 353,
+      "STAMINA": 35,
       "STRENGTH": 16
     }
   },
@@ -33409,7 +33409,7 @@
       "enUS": "Premier Marshal's Flatmail Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33422,11 +33422,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DODGE_RATING": 12,
+      "DODGE_RATING": 13,
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 364,
-      "STAMINA": 34,
-      "STRENGTH": 18
+      "RESISTANCE0_NAME": 390,
+      "STAMINA": 35,
+      "STRENGTH": 19
     }
   },
   "274190": {
@@ -33434,7 +33434,7 @@
       "enUS": "Premier Marshal's Flatmail Spaulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33448,9 +33448,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 312,
+      "RESISTANCE0_NAME": 326,
       "SPELL_POWER": 14,
-      "STAMINA": 26,
+      "STAMINA": 27,
       "STRENGTH": 12
     }
   },
@@ -33607,7 +33607,7 @@
       "enUS": "Premier Knight-Champion's Scalemail Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33622,9 +33622,9 @@
     "stats": {
       "CRIT_RATING": 14,
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 286,
+      "RESISTANCE0_NAME": 298,
       "SPELL_POWER": 10,
-      "STAMINA": 21
+      "STAMINA": 22
     }
   },
   "274199": {
@@ -33632,7 +33632,7 @@
       "enUS": "Premier Lieutenant Commander's Scalemail Gauntlets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33646,9 +33646,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 260,
-      "SPELL_POWER": 16,
-      "STAMINA": 26
+      "RESISTANCE0_NAME": 271,
+      "SPELL_POWER": 17,
+      "STAMINA": 27
     }
   },
   "274200": {
@@ -33656,7 +33656,7 @@
       "enUS": "Premier Knight-Captain's Scalemail Waistband"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33669,10 +33669,10 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 18,
-      "RESISTANCE0_NAME": 234,
+      "INTELLECT": 19,
+      "RESISTANCE0_NAME": 244,
       "SPELL_POWER": 14,
-      "STAMINA": 28
+      "STAMINA": 29
     }
   },
   "274201": {
@@ -33680,7 +33680,7 @@
       "enUS": "Premier Knight-Captain's Scalemail Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33694,9 +33694,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 182,
+      "RESISTANCE0_NAME": 190,
       "SPELL_POWER": 12,
-      "STAMINA": 20
+      "STAMINA": 21
     }
   },
   "274202": {
@@ -33704,7 +33704,7 @@
       "enUS": "Premier Field Marshal's Scalemail Armor"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33717,11 +33717,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 14,
-      "RESISTANCE0_NAME": 416,
-      "SPELL_POWER": 16,
-      "STAMINA": 34
+      "CRIT_RATING": 15,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 446,
+      "SPELL_POWER": 17,
+      "STAMINA": 35
     }
   },
   "274203": {
@@ -33729,7 +33729,7 @@
       "enUS": "Premier Field Marshal's Scalemail Helm"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33744,9 +33744,9 @@
     "stats": {
       "CRIT_RATING": 14,
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 338,
+      "RESISTANCE0_NAME": 353,
       "SPELL_POWER": 16,
-      "STAMINA": 34
+      "STAMINA": 35
     }
   },
   "274204": {
@@ -33754,7 +33754,7 @@
       "enUS": "Premier Marshal's Scalemail Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33767,11 +33767,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 14,
-      "RESISTANCE0_NAME": 364,
-      "SPELL_POWER": 16,
-      "STAMINA": 34
+      "CRIT_RATING": 15,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 390,
+      "SPELL_POWER": 17,
+      "STAMINA": 35
     }
   },
   "274205": {
@@ -33779,7 +33779,7 @@
       "enUS": "Premier Marshal's Scalemail Spaulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33793,9 +33793,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 312,
+      "RESISTANCE0_NAME": 326,
       "SPELL_POWER": 14,
-      "STAMINA": 28
+      "STAMINA": 29
     }
   },
   "274206": {
@@ -33803,7 +33803,7 @@
       "enUS": "Premier Knight-Champion's Linkmail Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33817,10 +33817,10 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 14,
-      "RESISTANCE0_NAME": 286,
+      "RESISTANCE0_NAME": 298,
       "SPELL_DAMAGE_DONE": 10,
-      "SPELL_HEALING_DONE": 31,
-      "STAMINA": 21
+      "SPELL_HEALING_DONE": 32,
+      "STAMINA": 22
     }
   },
   "274207": {
@@ -33828,7 +33828,7 @@
       "enUS": "Premier Lieutenant Commander's Linkmail Gauntlets"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33842,11 +33842,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 260,
+      "RESISTANCE0_NAME": 271,
       "SPELL_DAMAGE_DONE": 8,
-      "SPELL_HEALING_DONE": 26,
+      "SPELL_HEALING_DONE": 27,
       "SPIRIT": 11,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "274208": {
@@ -33854,7 +33854,7 @@
       "enUS": "Premier Knight-Captain's Linkmail Waistband"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33868,11 +33868,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 234,
+      "RESISTANCE0_NAME": 244,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 11,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "274209": {
@@ -33880,7 +33880,7 @@
       "enUS": "Premier Knight-Captain's Linkmail Bracers"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33894,10 +33894,10 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 182,
+      "RESISTANCE0_NAME": 190,
       "SPELL_DAMAGE_DONE": 6,
-      "SPELL_HEALING_DONE": 18,
-      "STAMINA": 20
+      "SPELL_HEALING_DONE": 19,
+      "STAMINA": 21
     }
   },
   "274210": {
@@ -33905,7 +33905,7 @@
       "enUS": "Premier Field Marshal's Linkmail Armor"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33918,12 +33918,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 14,
-      "RESISTANCE0_NAME": 416,
+      "CRIT_RATING": 15,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 446,
       "SPELL_DAMAGE_DONE": 10,
-      "SPELL_HEALING_DONE": 31,
-      "STAMINA": 34
+      "SPELL_HEALING_DONE": 32,
+      "STAMINA": 35
     }
   },
   "274211": {
@@ -33931,7 +33931,7 @@
       "enUS": "Premier Field Marshal's Linkmail Helm"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33945,11 +33945,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 11,
-      "RESISTANCE0_NAME": 338,
+      "RESISTANCE0_NAME": 353,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
+      "SPELL_HEALING_DONE": 34,
       "SPIRIT": 10,
-      "STAMINA": 37
+      "STAMINA": 38
     }
   },
   "274212": {
@@ -33957,7 +33957,7 @@
       "enUS": "Premier Marshal's Linkmail Leggings"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33970,12 +33970,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 14,
-      "RESISTANCE0_NAME": 364,
+      "CRIT_RATING": 15,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 390,
       "SPELL_DAMAGE_DONE": 10,
-      "SPELL_HEALING_DONE": 31,
-      "STAMINA": 34
+      "SPELL_HEALING_DONE": 32,
+      "STAMINA": 35
     }
   },
   "274213": {
@@ -33983,7 +33983,7 @@
       "enUS": "Premier Marshal's Linkmail Spaulders"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 3,
@@ -33997,11 +33997,11 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 13,
-      "RESISTANCE0_NAME": 312,
+      "RESISTANCE0_NAME": 326,
       "SPELL_DAMAGE_DONE": 7,
-      "SPELL_HEALING_DONE": 22,
+      "SPELL_HEALING_DONE": 23,
       "SPIRIT": 9,
-      "STAMINA": 26
+      "STAMINA": 27
     }
   },
   "274214": {
@@ -34486,7 +34486,7 @@
       "enUS": "Premier Legionnaire's Scaled Armguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34500,8 +34500,8 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 7,
-      "RESISTANCE0_NAME": 323,
-      "STAMINA": 20,
+      "RESISTANCE0_NAME": 337,
+      "STAMINA": 21,
       "STRENGTH": 12
     }
   },
@@ -34510,7 +34510,7 @@
       "enUS": "Premier Legionnaire's Scaled Belt"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34524,8 +34524,8 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 10,
-      "RESISTANCE0_NAME": 415,
-      "STAMINA": 26,
+      "RESISTANCE0_NAME": 433,
+      "STAMINA": 27,
       "STRENGTH": 17
     }
   },
@@ -34534,7 +34534,7 @@
       "enUS": "Premier Champion's Scaled Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34549,9 +34549,9 @@
     "stats": {
       "CRIT_RATING": 7,
       "INTELLECT": 7,
-      "RESISTANCE0_NAME": 461,
+      "RESISTANCE0_NAME": 482,
       "SPELL_POWER": 7,
-      "STAMINA": 26,
+      "STAMINA": 27,
       "STRENGTH": 13
     }
   },
@@ -34560,7 +34560,7 @@
       "enUS": "Premier Centurion's Scaled Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34574,9 +34574,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 507,
+      "RESISTANCE0_NAME": 530,
       "SPELL_POWER": 14,
-      "STAMINA": 26,
+      "STAMINA": 27,
       "STRENGTH": 12
     }
   },
@@ -34585,7 +34585,7 @@
       "enUS": "Premier Warlord's Scaled Chestplate"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34598,11 +34598,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "INTELLECT": 12,
-      "RESISTANCE0_NAME": 738,
-      "STAMINA": 34,
-      "STRENGTH": 15
+      "CRIT_RATING": 15,
+      "INTELLECT": 13,
+      "RESISTANCE0_NAME": 792,
+      "STAMINA": 35,
+      "STRENGTH": 16
     }
   },
   "274239": {
@@ -34610,7 +34610,7 @@
       "enUS": "Premier Warlord's Scaled Faceguard"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34625,9 +34625,9 @@
     "stats": {
       "CRIT_RATING": 14,
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 599,
+      "RESISTANCE0_NAME": 626,
       "SPELL_POWER": 14,
-      "STAMINA": 34,
+      "STAMINA": 35,
       "STRENGTH": 12
     }
   },
@@ -34636,7 +34636,7 @@
       "enUS": "Premier General's Scaled Legplates"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34649,11 +34649,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "CRIT_RATING": 14,
-      "RESISTANCE0_NAME": 646,
-      "SPELL_POWER": 14,
-      "STAMINA": 34,
-      "STRENGTH": 15
+      "CRIT_RATING": 15,
+      "RESISTANCE0_NAME": 693,
+      "SPELL_POWER": 15,
+      "STAMINA": 35,
+      "STRENGTH": 16
     }
   },
   "274241": {
@@ -34661,7 +34661,7 @@
       "enUS": "Premier General's Scaled Pauldrons"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34675,9 +34675,9 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 8,
-      "RESISTANCE0_NAME": 553,
+      "RESISTANCE0_NAME": 578,
       "SPELL_POWER": 14,
-      "STAMINA": 26,
+      "STAMINA": 27,
       "STRENGTH": 12
     }
   },
@@ -34789,7 +34789,7 @@
       "enUS": "Premier Legionnaire's Lamellar Armguards"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34803,10 +34803,10 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 323,
+      "RESISTANCE0_NAME": 337,
       "SPELL_DAMAGE_DONE": 6,
-      "SPELL_HEALING_DONE": 18,
-      "STAMINA": 20
+      "SPELL_HEALING_DONE": 19,
+      "STAMINA": 21
     }
   },
   "274249": {
@@ -34814,7 +34814,7 @@
       "enUS": "Premier Legionnaire's Lamellar Belt"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34829,10 +34829,10 @@
     "stats": {
       "INTELLECT": 11,
       "MANA_REGENERATION": 4,
-      "RESISTANCE0_NAME": 415,
+      "RESISTANCE0_NAME": 433,
       "SPELL_DAMAGE_DONE": 8,
-      "SPELL_HEALING_DONE": 24,
-      "STAMINA": 26
+      "SPELL_HEALING_DONE": 25,
+      "STAMINA": 27
     }
   },
   "274250": {
@@ -34840,7 +34840,7 @@
       "enUS": "Premier Champion's Lamellar Gloves"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34854,10 +34854,10 @@
     "craftingReagent": false,
     "stats": {
       "INTELLECT": 12,
-      "RESISTANCE0_NAME": 461,
+      "RESISTANCE0_NAME": 482,
       "SPELL_DAMAGE_DONE": 8,
-      "SPELL_HEALING_DONE": 26,
-      "STAMINA": 28
+      "SPELL_HEALING_DONE": 27,
+      "STAMINA": 29
     }
   },
   "274251": {
@@ -34865,7 +34865,7 @@
       "enUS": "Premier Centurion's Lamellar Boots"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34880,10 +34880,10 @@
     "stats": {
       "INTELLECT": 11,
       "MANA_REGENERATION": 4,
-      "RESISTANCE0_NAME": 507,
+      "RESISTANCE0_NAME": 530,
       "SPELL_DAMAGE_DONE": 8,
-      "SPELL_HEALING_DONE": 26,
-      "STAMINA": 26
+      "SPELL_HEALING_DONE": 27,
+      "STAMINA": 27
     }
   },
   "274252": {
@@ -34891,7 +34891,7 @@
       "enUS": "Premier Warlord's Lamellar Chestplate"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34905,12 +34905,12 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 7,
-      "INTELLECT": 13,
+      "INTELLECT": 14,
       "MANA_REGENERATION": 5,
-      "RESISTANCE0_NAME": 738,
+      "RESISTANCE0_NAME": 792,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
-      "STAMINA": 33
+      "SPELL_HEALING_DONE": 34,
+      "STAMINA": 34
     }
   },
   "274253": {
@@ -34918,7 +34918,7 @@
       "enUS": "Premier Warlord's Lamellar Faceguard"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34933,10 +34933,10 @@
     "stats": {
       "INTELLECT": 15,
       "MANA_REGENERATION": 5,
-      "RESISTANCE0_NAME": 599,
+      "RESISTANCE0_NAME": 626,
       "SPELL_DAMAGE_DONE": 10,
-      "SPELL_HEALING_DONE": 29,
-      "STAMINA": 34
+      "SPELL_HEALING_DONE": 30,
+      "STAMINA": 35
     }
   },
   "274254": {
@@ -34944,7 +34944,7 @@
       "enUS": "Premier General's Lamellar Legplates"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34958,11 +34958,11 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 7,
-      "INTELLECT": 18,
-      "RESISTANCE0_NAME": 646,
+      "INTELLECT": 19,
+      "RESISTANCE0_NAME": 693,
       "SPELL_DAMAGE_DONE": 11,
-      "SPELL_HEALING_DONE": 33,
-      "STAMINA": 34
+      "SPELL_HEALING_DONE": 34,
+      "STAMINA": 35
     }
   },
   "274255": {
@@ -34970,7 +34970,7 @@
       "enUS": "Premier General's Lamellar Pauldrons"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 4,
@@ -34985,10 +34985,10 @@
     "stats": {
       "INTELLECT": 12,
       "MANA_REGENERATION": 4,
-      "RESISTANCE0_NAME": 553,
+      "RESISTANCE0_NAME": 578,
       "SPELL_DAMAGE_DONE": 8,
-      "SPELL_HEALING_DONE": 24,
-      "STAMINA": 26
+      "SPELL_HEALING_DONE": 25,
+      "STAMINA": 27
     }
   },
   "274256": {
@@ -40839,7 +40839,7 @@
       "enUS": "Premier Emboldened Shoulder Seal"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -40857,7 +40857,7 @@
       "enUS": "Premier Emboldened Chest Seal"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -40875,7 +40875,7 @@
       "enUS": "Premier Emboldened Hands Seal"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -40893,7 +40893,7 @@
       "enUS": "Premier Emboldened Wrist Seal"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -40911,7 +40911,7 @@
       "enUS": "Premier Emboldened Head Seal"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -40929,7 +40929,7 @@
       "enUS": "Premier Emboldened Legs Seal"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -40947,7 +40947,7 @@
       "enUS": "Premier Emboldened Feet Seal"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -40965,7 +40965,7 @@
       "enUS": "Premier Emboldened Belt Seal"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -44105,7 +44105,7 @@
       "enUS": "Warden's Signet of Ferocity"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -44118,9 +44118,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "ATTACK_POWER": 34,
+      "ATTACK_POWER": 35,
       "HIT_RATING": 10,
-      "STAMINA": 14
+      "STAMINA": 15
     }
   },
   "275982": {
@@ -44128,7 +44128,7 @@
       "enUS": "Warden's Signet of Brilliance"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -44142,8 +44142,8 @@
     "craftingReagent": false,
     "stats": {
       "CRIT_RATING": 14,
-      "SPELL_POWER": 17,
-      "STAMINA": 12
+      "SPELL_POWER": 18,
+      "STAMINA": 13
     }
   },
   "275983": {
@@ -44151,7 +44151,7 @@
       "enUS": "Warden's Signet of Resolve"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -44164,9 +44164,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "SPELL_DAMAGE_DONE": 12,
-      "SPELL_HEALING_DONE": 37,
-      "SPIRIT": 14,
+      "SPELL_DAMAGE_DONE": 13,
+      "SPELL_HEALING_DONE": 39,
+      "SPIRIT": 15,
       "STAMINA": 10
     }
   },
@@ -44175,7 +44175,7 @@
       "enUS": "Warden's Signet of Vigilance"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -44190,7 +44190,7 @@
     "stats": {
       "DEFENSE_SKILL_RATING": 8,
       "EXPERTISE_RATING": 10,
-      "STAMINA": 18
+      "STAMINA": 19
     }
   },
   "275985": {
@@ -54997,7 +54997,7 @@
       "enUS": "Premier Grand Marshal's Tome of Restoration"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -55010,11 +55010,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 13,
-      "SPELL_DAMAGE_DONE": 9,
-      "SPELL_HEALING_DONE": 28,
-      "SPIRIT": 13,
-      "STAMINA": 13
+      "INTELLECT": 12,
+      "SPELL_DAMAGE_DONE": 6,
+      "SPELL_HEALING_DONE": 18,
+      "SPIRIT": 12,
+      "STAMINA": 12
     }
   },
   "278158": {
@@ -55022,7 +55022,7 @@
       "enUS": "Premier Grand Marshal's Tome of Power"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 0,
@@ -55035,9 +55035,9 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 14,
-      "SPELL_POWER": 18,
-      "STAMINA": 15
+      "INTELLECT": 12,
+      "SPELL_POWER": 15,
+      "STAMINA": 19
     }
   },
   "278159": {
@@ -59155,7 +59155,7 @@
       "enUS": "Premier Grand Marshal's Barricade"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 6,
@@ -59168,11 +59168,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 9,
-      "RESISTANCE0_NAME": 2468,
+      "INTELLECT": 12,
+      "RESISTANCE0_NAME": 2575,
       "SPELL_DAMAGE_DONE": 6,
       "SPELL_HEALING_DONE": 18,
-      "STAMINA": 21
+      "STAMINA": 19
     }
   },
   "278469": {
@@ -59180,7 +59180,7 @@
       "enUS": "Premier High Warlord's Barricade"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 68,
     "reqLevel": 60,
     "classID": 4,
     "subclassID": 6,
@@ -59193,11 +59193,11 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "INTELLECT": 9,
-      "RESISTANCE0_NAME": 2468,
+      "INTELLECT": 12,
+      "RESISTANCE0_NAME": 2575,
       "SPELL_DAMAGE_DONE": 6,
       "SPELL_HEALING_DONE": 18,
-      "STAMINA": 21
+      "STAMINA": 19
     }
   },
   "278473": {

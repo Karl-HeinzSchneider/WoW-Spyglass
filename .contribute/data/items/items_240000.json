@@ -8529,11 +8529,11 @@
     "slot": "INVTYPE_NON_EQUIP_IGNORE",
     "bind": 0,
     "icon": 133996,
-    "sellPrice": 150,
+    "sellPrice": 100,
     "stackCount": 20,
     "setID": 0,
     "expansionID": 0,
-    "craftingReagent": true
+    "craftingReagent": false
   },
   "249802": {
     "names": {
