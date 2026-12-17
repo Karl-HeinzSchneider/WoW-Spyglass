@@ -61458,6 +61458,31 @@
       "STRENGTH": 11
     }
   },
+  "278924": {
+    "names": {
+      "enUS": "Mooncrusher Handguards"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_HAND",
+    "bind": 1,
+    "icon": 132942,
+    "sellPrice": 31113,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 8,
+      "EXPERTISE_RATING": 11,
+      "RESISTANCE0_NAME": 194,
+      "STAMINA": 22,
+      "STRENGTH": 17
+    }
+  },
   "278927": {
     "names": {
       "enUS": "Purified Loop"
@@ -61954,6 +61979,31 @@
       "SPELL_DAMAGE_DONE": 18,
       "SPELL_HEALING_DONE": 53,
       "SPIRIT": 16
+    }
+  },
+  "278951": {
+    "names": {
+      "enUS": "Darklash Girdle"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 3,
+    "slot": "INVTYPE_WAIST",
+    "bind": 1,
+    "icon": 132505,
+    "sellPrice": 35324,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 22,
+      "CRIT_RATING": 14,
+      "INTELLECT": 15,
+      "RESISTANCE0_NAME": 258,
+      "STAMINA": 15
     }
   },
   "278957": {
@@ -62486,6 +62536,32 @@
       "SPELL_PENETRATION": 3,
       "SPELL_POWER": 16,
       "STAMINA": 9
+    }
+  },
+  "278985": {
+    "names": {
+      "enUS": "Felbrand"
+    },
+    "quality": 4,
+    "itemLevel": 70,
+    "reqLevel": 60,
+    "classID": 2,
+    "subclassID": 7,
+    "slot": "INVTYPE_WEAPONMAINHAND",
+    "bind": 1,
+    "icon": 135341,
+    "sellPrice": 104392,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "DAMAGE_PER_SECOND": 34.17,
+      "HASTE_RATING": 18,
+      "SPELL_DAMAGE_DONE": 61,
+      "SPELL_HEALING_DONE": 184,
+      "SPIRIT": -10
     }
   },
   "278991": {
