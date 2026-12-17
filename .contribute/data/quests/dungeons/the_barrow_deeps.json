@@ -1,0 +1,66 @@
+{
+  "quests": [
+    {
+      "id": 96265,
+      "name": "Secret of the Barrow Deeps",
+      "side": "Both",
+      "requiredLevel": 60,
+      "objective": "Bring the Corrupted Gemstone to Thera Duskwhisper.",
+      "description": "Requires Honored with The Watchers. Give all five Corrupted Shards from the first five Barrow Deeps bosses to one player to combine. The completed gemstone cannot be traded.",
+      "start": {
+        "item": 277154,
+        "description": "Combine the five Corrupted Shards."
+      },
+      "turnIn": {
+        "npc": "Thera Duskwhisper",
+        "location": [1452, 52.9, 40.4],
+        "description": "Winterspring"
+      },
+      "items": []
+    },
+    {
+      "id": 96266,
+      "name": "Secret of the Barrow Deeps",
+      "side": "Both",
+      "requiredLevel": 60,
+      "objective": "Bring two Arcanite Bars, one Greater Eternal Essence, and one Intricate Filigree to Thera Duskwhisper.",
+      "description": "Requires Honored with The Watchers. Nelanna Keeneye in Winterspring sells the Intricate Filigree for 200 gold.",
+      "requires": [96265],
+      "start": {
+        "npc": "Thera Duskwhisper",
+        "location": [1452, 52.9, 40.4],
+        "description": "Winterspring"
+      },
+      "turnIn": {
+        "npc": "Thera Duskwhisper",
+        "location": [1452, 52.9, 40.4],
+        "description": "Winterspring"
+      },
+      "items": []
+    },
+    {
+      "id": 97252,
+      "name": "Secret of the Barrow Deeps",
+      "side": "Both",
+      "requiredLevel": 60,
+      "objective": "Return to Thera Duskwhisper for the Brooch of the Wardens.",
+      "requires": [96266],
+      "start": {
+        "npc": "Thera Duskwhisper",
+        "location": [1452, 52.9, 40.4],
+        "description": "Winterspring"
+      },
+      "turnIn": {
+        "npc": "Thera Duskwhisper",
+        "location": [1452, 52.9, 40.4],
+        "description": "Winterspring"
+      },
+      "items": [
+        {
+          "item": 277136,
+          "name": "Brooch of the Wardens"
+        }
+      ]
+    }
+  ]
+}

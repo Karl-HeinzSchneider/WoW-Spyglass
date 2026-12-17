@@ -369,7 +369,7 @@
       "requiredLevel": 47,
       "xp": 525,
       "objective": "Return to Gatekeeper Rageroar at Ursolan.",
-      "requires": [86796],
+      "requires": [86777, 86792],
       "start": {
         "npc": "Korsa",
         "location": [1447, 62.9, 21.1],

@@ -307,6 +307,26 @@
       "items": []
     },
     {
+      "id": 5582,
+      "name": "Healthy Dragon Scale",
+      "side": "Both",
+      "requiredLevel": 55,
+      "xp": 0,
+      "objective": "Bring a Healthy Dragon Scale to Betina Bigglezink at Light's Hope Chapel.",
+      "description": "Repeatable. Each turn-in grants 50 Argent Dawn reputation.",
+      "requires": [5529],
+      "start": {
+        "item": 13920,
+        "description": "Plagued Hatchlings in Rattlegore’s room can drop the scale after you turn in Plagued Hatchlings."
+      },
+      "turnIn": {
+        "npc": "Betina Bigglezink",
+        "location": [1423, 73.7, 50.5],
+        "description": "Light's Hope Chapel, Eastern Plaguelands"
+      },
+      "items": []
+    },
+    {
       "id": 5531,
       "name": "Betina Bigglezink",
       "requiredLevel": 57,

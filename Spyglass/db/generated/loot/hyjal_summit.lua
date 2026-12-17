@@ -132,6 +132,7 @@ Data:AddBossLoot(3345, { -- Gharalis the Abyssal
     { 279491 }, -- Stagspeaker Sash
     { 278545 }, -- Dawnbloom Bracers
     { 279492 }, -- Boots of Gentle Rain
+    { 278441 }, -- Dreamless Sky Epaulets
 })
 
 Data:AddBossLoot(-250077, { -- Kathris the Haunted
@@ -269,6 +270,7 @@ Data:AddBossLoot(-250079, { -- The Wild King
     { 280208 }, -- Bracers of the Unmade King
     { 278478 }, -- Temerabor, Greatsword of Reckoning
     { 280212 }, -- Band of Fallen Ambition
+    { 280603 }, -- #280603
 })
 
 Data:AddTrashLoot(2981, {
