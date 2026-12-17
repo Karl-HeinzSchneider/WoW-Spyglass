@@ -167,6 +167,7 @@ Data:AddBossLoot(-249787, { -- Anara Chillwind
     { 278524 }, -- Moon Guard Warhelm
     { 278538 }, -- Oath of Elune
     { 279487 }, -- Shoulders of the First Priestess
+    { 278540 }, -- Starlight Throwing Knives
 })
 
 Data:AddBossLoot(3342, { -- Elder Minderel
@@ -188,6 +189,7 @@ Data:AddBossLoot(3342, { -- Elder Minderel
     { 278323 }, -- Great Bear's Mark
     { 278321 }, -- Snowdrift Bindings
     { 278544 }, -- Wildfang Chainmail
+    { 278223 }, -- Fang of the Forlorn
 })
 
 Data:AddBossLoot(-250074, { -- Tracker Stillwind
@@ -203,6 +205,7 @@ Data:AddBossLoot(-250074, { -- Tracker Stillwind
     { 278410 }, -- Spaulders of the King's Hunt
     { 16665 }, -- Tome of Tranquilizing Shot
     { 278411 }, -- Legplates of Predatory Instinct
+    { 278393 }, -- Primeval Beast Girdle
 })
 
 Data:AddBossLoot(3347, { -- Council of Thorns
@@ -219,6 +222,11 @@ Data:AddBossLoot(3347, { -- Council of Thorns
     { 278409 }, -- Ashleaf Treads
     { 278447 }, -- Sacred Glade Talwar
     { 278458 }, -- Bracers of Natural Order
+    { 278392 }, -- Grovemender's Cinch
+    { 278446 }, -- Cloak of the Verdant Conclave
+    { 278459 }, -- Direclaw Greaves
+    { 278460 }, -- Idol of the Wild Court
+    { 278522 }, -- Footpads of the Sisterhood
 })
 
 Data:AddBossLoot(3348, { -- Nythus the Dreambound
@@ -234,6 +242,9 @@ Data:AddBossLoot(3348, { -- Nythus the Dreambound
     { 278507 }, -- Dream Prison Shackles
     { 278441 }, -- Dreamless Sky Epaulets
     { 278448 }, -- Lucid Slumber Leggings
+    { 278444 }, -- Boots of Emerald Lightning
+    { 278476 }, -- Bark of the Scale
+    { 266152 }, -- Bough of the World Tree
 })
 
 Data:AddBossLoot(-250079, { -- The Wild King
@@ -254,6 +265,9 @@ Data:AddBossLoot(-250079, { -- The Wild King
     { 280209 }, -- Gloves of Stolen Divinity
     { 280210 }, -- Ritualforged Breastplate
     { 280211 }, -- Bracers of Borrowed Power
+    { 278495 }, -- King's Covenant
+    { 280208 }, -- Bracers of the Unmade King
+    { 278478 }, -- Temerabor, Greatsword of Reckoning
 })
 
 Data:AddTrashLoot(2981, {

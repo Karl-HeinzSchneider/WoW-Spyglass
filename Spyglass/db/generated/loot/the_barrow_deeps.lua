@@ -74,7 +74,6 @@ Data:AddBossLoot(3484, { -- Amethrax
 })
 
 Data:AddBossLoot(3487, { -- Del'lynar Songwood
-    { 278943 }, -- Bracers of Elsewhere
     { 278937 }, -- Flickerstep Treads
     { 278975 }, -- Inverted Stopwatch
     { 278941 }, -- Songwood Grasps
@@ -92,6 +91,10 @@ Data:AddBossLoot(3485, { -- Ravus and Darlissa
     { 279034 }, -- Corrupted Gloves of the Warden
     { 279035 }, -- Corrupted Gloves of the Sentinel
     { 279036 }, -- Corrupted Gloves of the Harbinger
+    { 279498 }, -- Locket of Forbidden Love
+    { 278965 }, -- Lover's Guile
+    { 278966 }, -- Footpads of Secret Trysts
+    { 278968 }, -- Mantle of Desire
 })
 
 Data:AddBossLoot(3490, { -- Sonya Darkhallow
@@ -100,6 +103,9 @@ Data:AddBossLoot(3490, { -- Sonya Darkhallow
     { 279038 }, -- Corrupted Leggings of the Sentinel
     { 279039 }, -- Corrupted Leggings of the Harbinger
     { 278957 }, -- Buriza-Do Kyanon
+    { 278981 }, -- Signet of Darkhallow
+    { 269027 }, -- Sonya's Darkened Glaive
+    { 278943 }, -- Bracers of Elsewhere
 })
 
 Data:AddBossLoot(-259913, { -- Umbrinoth

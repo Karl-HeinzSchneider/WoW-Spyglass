@@ -642,6 +642,10 @@
         {
           "item": 279487,
           "name": "Shoulders of the First Priestess"
+        },
+        {
+          "item": 278540,
+          "name": "Starlight Throwing Knives"
         }
       ]
     },
@@ -723,6 +727,10 @@
         {
           "item": 278544,
           "name": "Wildfang Chainmail"
+        },
+        {
+          "item": 278223,
+          "name": "Fang of the Forlorn"
         }
       ]
     },
@@ -780,6 +788,10 @@
         {
           "item": 278411,
           "name": "Legplates of Predatory Instinct"
+        },
+        {
+          "item": 278393,
+          "name": "Primeval Beast Girdle"
         }
       ]
     },
@@ -839,6 +851,26 @@
         {
           "item": 278458,
           "name": "Bracers of Natural Order"
+        },
+        {
+          "item": 278392,
+          "name": "Grovemender's Cinch"
+        },
+        {
+          "item": 278446,
+          "name": "Cloak of the Verdant Conclave"
+        },
+        {
+          "item": 278459,
+          "name": "Direclaw Greaves"
+        },
+        {
+          "item": 278460,
+          "name": "Idol of the Wild Court"
+        },
+        {
+          "item": 278522,
+          "name": "Footpads of the Sisterhood"
         }
       ]
     },
@@ -896,6 +928,18 @@
         {
           "item": 278448,
           "name": "Lucid Slumber Leggings"
+        },
+        {
+          "item": 278444,
+          "name": "Boots of Emerald Lightning"
+        },
+        {
+          "item": 278476,
+          "name": "Bark of the Scale"
+        },
+        {
+          "item": 266152,
+          "name": "Bough of the World Tree"
         }
       ]
     },
@@ -973,6 +1017,18 @@
         {
           "item": 280211,
           "name": "Bracers of Borrowed Power"
+        },
+        {
+          "item": 278495,
+          "name": "King's Covenant"
+        },
+        {
+          "item": 280208,
+          "name": "Bracers of the Unmade King"
+        },
+        {
+          "item": 278478,
+          "name": "Temerabor, Greatsword of Reckoning"
         }
       ]
     }
