@@ -300,6 +300,22 @@
         {
           "item": 278945,
           "name": "The Uncertain Circle"
+        },
+        {
+          "item": 279499,
+          "name": "Paradox Band"
+        },
+        {
+          "item": 278665,
+          "name": "Riftbite"
+        },
+        {
+          "item": 278943,
+          "name": "Bracers of Elsewhere"
+        },
+        {
+          "item": 278971,
+          "name": "Gloves of Distant Self"
         }
       ]
     },
@@ -357,6 +373,10 @@
         {
           "item": 278968,
           "name": "Mantle of Desire"
+        },
+        {
+          "item": 278556,
+          "name": "Sayaadstep Sandals"
         }
       ]
     },
@@ -396,8 +416,28 @@
           "name": "Sonya's Darkened Glaive"
         },
         {
-          "item": 278943,
-          "name": "Bracers of Elsewhere"
+          "item": 279503,
+          "name": "Talons of the Iron Raven"
+        },
+        {
+          "item": 278944,
+          "name": "Waistguard of the Inexorable"
+        },
+        {
+          "item": 278976,
+          "name": "Footpads of Final Judgment"
+        },
+        {
+          "item": 278978,
+          "name": "Bracers of Unending Watch"
+        },
+        {
+          "item": 278979,
+          "name": "Warden's Resolve"
+        },
+        {
+          "item": 278980,
+          "name": "Hunter's Trophy"
         }
       ]
     },
@@ -417,6 +457,42 @@
         {
           "item": 278988,
           "name": "Legionmaster's Handgrips"
+        },
+        {
+          "item": 278613,
+          "name": "Pit Lord Pauldrons"
+        },
+        {
+          "item": 278655,
+          "name": "Felclaw Gauntlets"
+        },
+        {
+          "item": 278924,
+          "name": "Mooncrusher Handguards"
+        },
+        {
+          "item": 278925,
+          "name": "Skullforged Pauldrons"
+        },
+        {
+          "item": 278951,
+          "name": "Darklash Girdle"
+        },
+        {
+          "item": 278956,
+          "name": "Doomseer Breastplate"
+        },
+        {
+          "item": 278970,
+          "name": "Legwraps of Gathering Flame"
+        },
+        {
+          "item": 278678,
+          "name": "Drazhuul, Harvester of Empires"
+        },
+        {
+          "item": 278985,
+          "name": "Felbrand"
         }
       ]
     }

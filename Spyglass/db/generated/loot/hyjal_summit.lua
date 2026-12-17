@@ -268,6 +268,7 @@ Data:AddBossLoot(-250079, { -- The Wild King
     { 278495 }, -- King's Covenant
     { 280208 }, -- Bracers of the Unmade King
     { 278478 }, -- Temerabor, Greatsword of Reckoning
+    { 280212 }, -- Band of Fallen Ambition
 })
 
 Data:AddTrashLoot(2981, {
