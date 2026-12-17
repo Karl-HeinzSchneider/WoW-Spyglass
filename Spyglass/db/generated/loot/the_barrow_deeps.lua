@@ -80,6 +80,10 @@ Data:AddBossLoot(3487, { -- Del'lynar Songwood
     { 278671 }, -- Parallax
     { 278940 }, -- Circlet of Preserved Moments
     { 278945 }, -- The Uncertain Circle
+    { 279499 }, -- Paradox Band
+    { 278665 }, -- Riftbite
+    { 278943 }, -- Bracers of Elsewhere
+    { 278971 }, -- Gloves of Distant Self
 })
 
 Data:AddBossLoot(3485, { -- Ravus and Darlissa
@@ -95,6 +99,7 @@ Data:AddBossLoot(3485, { -- Ravus and Darlissa
     { 278965 }, -- Lover's Guile
     { 278966 }, -- Footpads of Secret Trysts
     { 278968 }, -- Mantle of Desire
+    { 278556 }, -- Sayaadstep Sandals
 })
 
 Data:AddBossLoot(3490, { -- Sonya Darkhallow
@@ -105,13 +110,27 @@ Data:AddBossLoot(3490, { -- Sonya Darkhallow
     { 278957 }, -- Buriza-Do Kyanon
     { 278981 }, -- Signet of Darkhallow
     { 269027 }, -- Sonya's Darkened Glaive
-    { 278943 }, -- Bracers of Elsewhere
+    { 279503 }, -- Talons of the Iron Raven
+    { 278944 }, -- Waistguard of the Inexorable
+    { 278976 }, -- Footpads of Final Judgment
+    { 278978 }, -- Bracers of Unending Watch
+    { 278979 }, -- Warden's Resolve
+    { 278980 }, -- Hunter's Trophy
 })
 
 Data:AddBossLoot(-259913, { -- Umbrinoth
     { 278913 }, -- #278913
     { 278946 }, -- #278946
     { 278988 }, -- #278988
+    { 278613 }, -- #278613
+    { 278655 }, -- #278655
+    { 278924 }, -- Mooncrusher Handguards
+    { 278925 }, -- #278925
+    { 278951 }, -- Darklash Girdle
+    { 278956 }, -- #278956
+    { 278970 }, -- #278970
+    { 278678 }, -- Drazhuul, Harvester of Empires
+    { 278985 }, -- Felbrand
 })
 
 Data:AddTrashLoot(3052, {
