@@ -278,10 +278,6 @@
       "npc": 259911,
       "loot": [
         {
-          "item": 278943,
-          "name": "Bracers of Elsewhere"
-        },
-        {
           "item": 278937,
           "name": "Flickerstep Treads"
         },
@@ -345,6 +341,22 @@
         {
           "item": 279036,
           "name": "Corrupted Gloves of the Harbinger"
+        },
+        {
+          "item": 279498,
+          "name": "Locket of Forbidden Love"
+        },
+        {
+          "item": 278965,
+          "name": "Lover's Guile"
+        },
+        {
+          "item": 278966,
+          "name": "Footpads of Secret Trysts"
+        },
+        {
+          "item": 278968,
+          "name": "Mantle of Desire"
         }
       ]
     },
@@ -374,6 +386,18 @@
         {
           "item": 278957,
           "name": "Buriza-Do Kyanon"
+        },
+        {
+          "item": 278981,
+          "name": "Signet of Darkhallow"
+        },
+        {
+          "item": 269027,
+          "name": "Sonya's Darkened Glaive"
+        },
+        {
+          "item": 278943,
+          "name": "Bracers of Elsewhere"
         }
       ]
     },
