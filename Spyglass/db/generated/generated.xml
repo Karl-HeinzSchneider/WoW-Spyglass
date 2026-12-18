@@ -87,6 +87,7 @@
 	<Script file="recipes\engineering.lua" />
 	<Script file="recipes\first_aid.lua" />
 	<Script file="recipes\fishing.lua" />
+	<Script file="recipes\freelance_crafting.lua" />
 	<Script file="recipes\herbalism.lua" />
 	<Script file="recipes\leatherworking.lua" />
 	<Script file="recipes\mining.lua" />
