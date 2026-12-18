@@ -438,11 +438,15 @@
         {
           "item": 278980,
           "name": "Hunter's Trophy"
+        },
+        {
+          "item": 276786,
+          "name": "Quel'Shalla, the Perfect Darkness"
         }
       ]
     },
     {
-      "id": -259913,
+      "id": 3488,
       "name": "Umbrinoth",
       "npc": 259913,
       "loot": [
@@ -501,6 +505,30 @@
         {
           "item": 278608,
           "name": "Demonhide Harness"
+        },
+        {
+          "item": 278917,
+          "name": "Drape of the Black March"
+        },
+        {
+          "item": 278922,
+          "name": "Legion Commander Mantle"
+        },
+        {
+          "item": 278926,
+          "name": "Fallen World Girdle"
+        },
+        {
+          "item": 278986,
+          "name": "Defiance Waistcord"
+        },
+        {
+          "item": 278990,
+          "name": "Left Tusk of Umbrinoth"
+        },
+        {
+          "item": 280573,
+          "name": "Right Tusk of Umbrinoth"
         }
       ]
     }

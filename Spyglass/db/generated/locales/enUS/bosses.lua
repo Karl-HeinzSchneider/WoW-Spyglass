@@ -10,7 +10,6 @@ Data:AddNames("enUS", "bosses", {
     [-264172] = "Umbra",
     [-262716] = "Kroog",
     [-260468] = "\"Pyromancer\" Braxton",
-    [-259913] = "Umbrinoth",
     [-250079] = "The Wild King",
     [-250077] = "Kathris the Haunted",
     [-250076] = "Ancient of Decay",

@@ -1073,17 +1073,16 @@ Data:AddInstance(3052, {
     icon = "Interface\\Icons\\Achievement_Dungeon_ClassicRaider",
     background = 7963774,
     backgroundCoords = { 0, 1, 0.158, 0.842 },
-    bosses = { 3491, 3486, 3489, 3483, 3484, 3487, 3485, 3490, -259913, 3488 },
+    bosses = { 3491, 3483, 3484, 3489, 3486, 3485, 3487, 3490, 3488 },
 })
 Data:AddBoss(3491, { instanceID = 3052, order = -1000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\chillhowl.blp", displayID = 141938 }) -- Chillhowl
-Data:AddBoss(3486, { instanceID = 3052, order = 1750, displayID = 145087 }) -- Elder Tangleclaw
-Data:AddBoss(3489, { instanceID = 3052, order = 1500, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\khalith_the_dreadspinner.blp", displayID = 144154 }) -- Khalith the Dreadspinner
 Data:AddBoss(3483, { instanceID = 3052, order = 0, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\well_of_sorrow.blp", displayID = 147133 }) -- Well of Sorrow
 Data:AddBoss(3484, { instanceID = 3052, order = 1000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\amethrax.blp", displayID = 144670 }) -- Amethrax
-Data:AddBoss(3487, { instanceID = 3052, order = 4000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\dellynar_songwood.blp", displayID = 142070 }) -- Del'lynar Songwood
+Data:AddBoss(3489, { instanceID = 3052, order = 1500, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\khalith_the_dreadspinner.blp", displayID = 144154 }) -- Khalith the Dreadspinner
+Data:AddBoss(3486, { instanceID = 3052, order = 1750, displayID = 145087 }) -- Elder Tangleclaw
 Data:AddBoss(3485, { instanceID = 3052, order = 2000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\ravus_and_darlissa.blp", displayID = 105317 }) -- Ravus and Darlissa
+Data:AddBoss(3487, { instanceID = 3052, order = 4000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\dellynar_songwood.blp", displayID = 142070 }) -- Del'lynar Songwood
 Data:AddBoss(3490, { instanceID = 3052, order = 7000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\sonya_darkhallow.blp", displayID = 142071 }) -- Sonya Darkhallow
-Data:AddBoss(-259913, { instanceID = 3052 }) -- Umbrinoth
 Data:AddBoss(3488, { instanceID = 3052, order = 9000 }) -- Umbrinoth
 
 -- The Hall of Thanes

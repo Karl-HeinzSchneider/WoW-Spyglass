@@ -116,9 +116,10 @@ Data:AddBossLoot(3490, { -- Sonya Darkhallow
     { 278978 }, -- Bracers of Unending Watch
     { 278979 }, -- Warden's Resolve
     { 278980 }, -- Hunter's Trophy
+    { 276786 }, -- Quel'Shalla, the Perfect Darkness
 })
 
-Data:AddBossLoot(-259913, { -- Umbrinoth
+Data:AddBossLoot(3488, { -- Umbrinoth
     { 278913 }, -- Umbrinoth's Heart
     { 278946 }, -- #278946
     { 278988 }, -- Legionmaster's Handgrips
@@ -133,6 +134,12 @@ Data:AddBossLoot(-259913, { -- Umbrinoth
     { 278985 }, -- Felbrand
     { 278923 }, -- Grips of Tortured Worlds
     { 278608 }, -- Demonhide Harness
+    { 278917 }, -- Drape of the Black March
+    { 278922 }, -- Legion Commander Mantle
+    { 278926 }, -- Fallen World Girdle
+    { 278986 }, -- Defiance Waistcord
+    { 278990 }, -- Left Tusk of Umbrinoth
+    { 280573 }, -- Right Tusk of Umbrinoth
 })
 
 Data:AddTrashLoot(3052, {
