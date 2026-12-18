@@ -119,19 +119,19 @@ Data:AddBossLoot(3490, { -- Sonya Darkhallow
 })
 
 Data:AddBossLoot(-259913, { -- Umbrinoth
-    { 278913 }, -- #278913
+    { 278913 }, -- Umbrinoth's Heart
     { 278946 }, -- #278946
-    { 278988 }, -- #278988
+    { 278988 }, -- Legionmaster's Handgrips
     { 278613 }, -- #278613
-    { 278655 }, -- #278655
+    { 278655 }, -- Felclaw Gauntlets
     { 278924 }, -- Mooncrusher Handguards
-    { 278925 }, -- #278925
+    { 278925 }, -- Skullforged Pauldrons
     { 278951 }, -- Darklash Girdle
-    { 278956 }, -- #278956
-    { 278970 }, -- #278970
+    { 278956 }, -- Doomseer Breastplate
+    { 278970 }, -- Legwraps of Gathering Flame
     { 278678 }, -- Drazhuul, Harvester of Empires
     { 278985 }, -- Felbrand
-    { 278923 }, -- #278923
+    { 278923 }, -- Grips of Tortured Worlds
     { 278608 }, -- Demonhide Harness
 })
 

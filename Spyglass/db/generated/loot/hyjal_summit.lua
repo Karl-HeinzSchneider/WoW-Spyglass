@@ -270,7 +270,7 @@ Data:AddBossLoot(-250079, { -- The Wild King
     { 280208 }, -- Bracers of the Unmade King
     { 278478 }, -- Temerabor, Greatsword of Reckoning
     { 280212 }, -- Band of Fallen Ambition
-    { 280603 }, -- #280603
+    { 280603 }, -- Gray Druid Moose Mount
 })
 
 Data:AddTrashLoot(2981, {
