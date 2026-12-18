@@ -60732,6 +60732,31 @@
       "STRENGTH": 26
     }
   },
+  "278613": {
+    "names": {
+      "enUS": "Pit Lord Pauldrons"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 135051,
+    "sellPrice": 61924,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 8,
+      "EXPERTISE_RATING": 16,
+      "RESISTANCE0_NAME": 610,
+      "STAMINA": 16,
+      "STRENGTH": 22
+    }
+  },
   "278614": {
     "names": {
       "enUS": "Strataspike"
@@ -62180,6 +62205,31 @@
       "AGILITY": 20,
       "EXPERTISE_RATING": 9,
       "STAMINA": 12
+    }
+  },
+  "278946": {
+    "names": {
+      "enUS": "Deepburn Mantle"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 1,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 135034,
+    "sellPrice": 34666,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 14,
+      "HIT_RATING": 15,
+      "RESISTANCE0_NAME": 83,
+      "SPELL_POWER": 26,
+      "STAMINA": 11
     }
   },
   "278947": {

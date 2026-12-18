@@ -121,9 +121,9 @@ Data:AddBossLoot(3490, { -- Sonya Darkhallow
 
 Data:AddBossLoot(3488, { -- Umbrinoth
     { 278913 }, -- Umbrinoth's Heart
-    { 278946 }, -- #278946
+    { 278946 }, -- Deepburn Mantle
     { 278988 }, -- Legionmaster's Handgrips
-    { 278613 }, -- #278613
+    { 278613 }, -- Pit Lord Pauldrons
     { 278655 }, -- Felclaw Gauntlets
     { 278924 }, -- Mooncrusher Handguards
     { 278925 }, -- Skullforged Pauldrons

@@ -3,6 +3,8 @@ local Data = Spyglass.Data
 
 -- { quality, itemLevel, reqLevel, classID, subclassID, slot, bind, icon, stats, sellPrice, stackCount, setID, expansionID, craftingReagent }; see Data.ITEM.
 Data:AddItems({
+    [280071] = { 3, 61, 56, 4, 0, "INVTYPE_TRINKET", 1, 134396, { FIRE_RESISTANCE = 17, RESISTANCE2_NAME = 17 }, 19884, 1, 0, 0, false },
+    [280072] = { 3, 61, 56, 4, 1, "INVTYPE_HEAD", 1, 133154, { INTELLECT = 16, RESISTANCE0_NAME = 70, SPELL_DAMAGE_DONE = 21, STAMINA = 18 }, 14971, 1, 0, 0, false },
     [280073] = { 3, 61, 56, 4, 4, "INVTYPE_CHEST", 1, 132742, { HIT_RATING = 10, RESISTANCE0_NAME = 637, SPIRIT = 19, STAMINA = 16, STRENGTH = 16 }, 35068, 1, 0, 0, false },
     [280074] = { 3, 62, 57, 4, 0, "INVTYPE_TRINKET", 1, 134060, { AGILITY = 4, INTELLECT = 4, SPIRIT = 4, STAMINA = 4, STRENGTH = 4 }, 21120, 1, 0, 0, false },
     [280075] = { 3, 62, 57, 4, 4, "INVTYPE_SHOULDER", 1, 135049, { AGILITY = 14, INTELLECT = 12, RESISTANCE0_NAME = 485, STAMINA = 14 }, 27773, 1, 0, 0, false },
