@@ -390,7 +390,7 @@ Data:AddBoss(3063, { instanceID = 22902, order = 10000, portrait = "Interface\\E
 Data:AddBoss(3068, { instanceID = 22902, order = 11000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-The Beast", level = 62 }) -- The Beast
 Data:AddBoss(3069, { instanceID = 22902, order = 12000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-General Drakkisath", level = 62 }) -- General Drakkisath
 Data:AddBoss(3070, { instanceID = 22902, order = 13000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\lord_valthalak.blp", displayID = 14308, level = 62 }) -- Lord Valthalak
-Data:AddBoss(-10264, { instanceID = 22902, displayID = 9581, level = 60 }) -- Solakar Flamewreath
+Data:AddBoss(-10264, { instanceID = 22902, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\solakar_flamewreath.blp", displayID = 9581, level = 60 }) -- Solakar Flamewreath
 Data:AddBoss(-10509, { instanceID = 22902, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\jed_runewatcher.blp", displayID = 9686, level = 59 }) -- Jed Runewatcher
 Data:AddBoss(-10899, { instanceID = 22902, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\goraluk_anvilcrack.blp", displayID = 10222, level = 61 }) -- Goraluk Anvilcrack
 Data:AddBoss(-10339, { instanceID = 22902, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\gyth.blp", displayID = 9806, level = 62 }) -- Gyth
@@ -913,7 +913,7 @@ Data:AddBoss(3322, { instanceID = 2974, order = 3000, portrait = "Interface\\Add
 Data:AddBoss(3323, { instanceID = 2974, order = 5000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\blackmaw_behemoth.blp", displayID = 130436, level = 59 }) -- Blackmaw Behemoth
 Data:AddBoss(3327, { instanceID = 2974, order = 2000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\elder_shaman_bloodmane.blp", displayID = 130440, level = 59, quests = { 99187 } }) -- Elder Shaman Bloodmane
 Data:AddBoss(3334, { instanceID = 2974, order = 4000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\varrox_bleakhoof.blp", displayID = 130447, level = 60, quests = { 92065 } }) -- Varrox Bleakhoof
-Data:AddBoss(3336, { instanceID = 2974, order = 6000, displayID = 131644, level = 59 }) -- Unbound Spirit
+Data:AddBoss(3336, { instanceID = 2974, order = 6000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\unbound_spirit.blp", displayID = 131644, level = 59 }) -- Unbound Spirit
 Data:AddBoss(-269104, { instanceID = 2974, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\moontouched_wanderer.blp", displayID = 12235, level = 55 }) -- Moontouched Wanderer
 Data:AddBoss(-269111, { instanceID = 2974, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\gortek_the_apprentice.blp", displayID = 145808, level = 55 }) -- Gortek the Apprentice
 Data:AddBoss(-250034, { instanceID = 2974, level = 55, rare = true }) -- Tunnelweb Matriarch
@@ -1072,11 +1072,11 @@ Data:AddBoss(3491, { instanceID = 3052, order = -1000, portrait = "Interface\\Ad
 Data:AddBoss(3483, { instanceID = 3052, order = 0, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\well_of_sorrow.blp", displayID = 147133 }) -- Well of Sorrow
 Data:AddBoss(3484, { instanceID = 3052, order = 1000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\amethrax.blp", displayID = 144670 }) -- Amethrax
 Data:AddBoss(3489, { instanceID = 3052, order = 1500, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\khalith_the_dreadspinner.blp", displayID = 144154 }) -- Khalith the Dreadspinner
-Data:AddBoss(3486, { instanceID = 3052, order = 1750, displayID = 145087 }) -- Elder Tangleclaw
+Data:AddBoss(3486, { instanceID = 3052, order = 1750, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\elder_tangleclaw.blp", displayID = 145087 }) -- Elder Tangleclaw
 Data:AddBoss(3485, { instanceID = 3052, order = 2000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\ravus_and_darlissa.blp", displayID = 105317 }) -- Ravus and Darlissa
 Data:AddBoss(3487, { instanceID = 3052, order = 4000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\dellynar_songwood.blp", displayID = 142070 }) -- Del'lynar Songwood
 Data:AddBoss(3490, { instanceID = 3052, order = 7000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\sonya_darkhallow.blp", displayID = 142071 }) -- Sonya Darkhallow
-Data:AddBoss(3488, { instanceID = 3052, order = 9000, quests = { 97273 } }) -- Umbrinoth
+Data:AddBoss(3488, { instanceID = 3052, order = 9000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\umbrinoth.blp", displayID = 144614, quests = { 97273 } }) -- Umbrinoth
 
 -- The Hall of Thanes
 Data:AddInstance(3065, {

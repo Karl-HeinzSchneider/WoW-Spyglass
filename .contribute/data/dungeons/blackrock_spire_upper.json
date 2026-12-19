@@ -340,6 +340,7 @@
     {
       "id": -10264,
       "name": "Solakar Flamewreath",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\solakar_flamewreath.blp",
       "displayID": 9581,
       "npc": 10264,
       "level": 60,
