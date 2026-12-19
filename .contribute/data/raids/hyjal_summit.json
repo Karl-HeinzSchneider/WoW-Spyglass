@@ -171,10 +171,6 @@
           "name": "Bulwark of Lost Seasons"
         },
         {
-          "item": 272403,
-          "name": "Valiant's Waistguard"
-        },
-        {
           "item": 278497,
           "name": "Cord of Ancient Burden"
         }
@@ -1144,6 +1140,66 @@
     {
       "item": 279519,
       "name": "Gift of Cenarius"
+    },
+    {
+      "item": 279295,
+      "name": "Formula: Torch of Light"
+    },
+    {
+      "item": 279298,
+      "name": "Formula: Totem of Urgency"
+    },
+    {
+      "item": 279301,
+      "name": "Pattern: Elderwild Waistcord"
+    },
+    {
+      "item": 279304,
+      "name": "Pattern: Eternity Pauldrons"
+    },
+    {
+      "item": 279307,
+      "name": "Pattern: Wild Leather Armor Kit"
+    },
+    {
+      "item": 279308,
+      "name": "Plans: Ironwood Blade"
+    },
+    {
+      "item": 279309,
+      "name": "Plans: Forest Defender's Axe"
+    },
+    {
+      "item": 279319,
+      "name": "Pattern: Cloak of Earth and Sky"
+    },
+    {
+      "item": 279321,
+      "name": "Schematic: SAF-T Ultra Precision Scope"
+    },
+    {
+      "item": 279322,
+      "name": "Schematic: Hyper Deluxe Sniper Rifle Mk XVII"
+    },
+    {
+      "item": 279296,
+      "name": "Formula: Steadfast Libram"
+    },
+    {
+      "item": 279299,
+      "name": "Formula: Idol of Swiftness"
+    },
+    {
+      "item": 279312,
+      "name": "Plans: Depleted Thorium Sabatons"
+    },
+    {
+      "item": 279313,
+      "name": "Plans: Heavy Thorium Gauntlets"
+    },
+    {
+      "item": 279320,
+      "name": "Pattern: Felblood Soul Bag"
     }
   ]
 }

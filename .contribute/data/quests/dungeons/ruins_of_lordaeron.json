@@ -316,6 +316,7 @@
       "requiredLevel": 15,
       "xp": 4600,
       "objective": "Investigate the disappearance of Edward Heartweaver in Ruins of Lordaeron.",
+      "description": "Edward Heartweaver's body is in the enclosed graveyard beside Rath’mael. Stand beside the body for credit. If it does not register, clear the remaining enemies in the graveyard and approach the body again before returning to Tabitha.",
       "start": {
         "npc": "Tabitha Heartweaver",
         "location": [1421, 44.5, 43],

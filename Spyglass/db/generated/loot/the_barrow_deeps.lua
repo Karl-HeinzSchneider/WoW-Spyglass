@@ -170,10 +170,20 @@ Data:AddTrashLoot(3052, {
     { 279318 }, -- Pattern: Fel Cape
     { 278991 }, -- Ancient Verdict
     { 18291 }, -- Schematic: Force Reactive Disk
+    { 279306 }, -- Pattern: Mourning Handguards
+    { 279315 }, -- Pattern: Robes of Fiery Devastation
+    { 279296 }, -- Formula: Steadfast Libram
+    { 279299 }, -- Formula: Idol of Swiftness
+    { 279312 }, -- Plans: Depleted Thorium Sabatons
+    { 279313 }, -- Plans: Heavy Thorium Gauntlets
+    { 279320 }, -- Pattern: Felblood Soul Bag
 })
 
 Data:AddQuests(3052, {
     { id = 97252, name = "Secret of the Barrow Deeps", side = "Both", requiredLevel = 60, objective = "Return to Thera Duskwhisper for the Brooch of the Wardens.", requires = { { id = 96266, name = "Secret of the Barrow Deeps" } }, start = { description = "Winterspring", location = { 1452, 52.9, 40.4 }, npc = "Thera Duskwhisper" }, turnIn = { description = "Winterspring", location = { 1452, 52.9, 40.4 }, npc = "Thera Duskwhisper" }, items = {
         { 277136 }, -- Brooch of the Wardens
+    } },
+    { id = 97273, name = "The Darkened Glaive", side = "Both", requiredLevel = 60, objective = "Defeat Umbrinoth in The Barrow Deeps while wielding the glaive.", description = "After defeating Sonya Darkhallow, resurrect her with a normal Resurrection spell to open the way to Umbrinoth. Keep the glaive equipped while fighting Umbrinoth and his minions.", requires = { { id = 97272, name = "The Darkened Glaive" } }, start = { description = "Dae'gun, Mount Hyjal", location = { 2482, 63.3, 25.9 }, npc = "Maerion Thaelemaches" }, items = {
+        { 276786 }, -- Quel'Shalla, the Perfect Darkness
     } },
 })

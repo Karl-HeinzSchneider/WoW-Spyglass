@@ -85,7 +85,7 @@ Data:AddQuests(2999, {
         { 279865 }, -- Grave Shroud
         { 279867 }, -- Slain Baron's Signet
     } },
-    { id = 92401, name = "A Frightened Request", side = "Horde", requiredLevel = 15, xp = 4600, objective = "Investigate the disappearance of Edward Heartweaver in Ruins of Lordaeron.", start = { description = "Tabitha Heartweaver, Silverpine Forest / The Sepulcher", location = { 1421, 44.5, 43 }, npc = "Tabitha Heartweaver" }, turnIn = { description = "Tabitha Heartweaver, The Sepulcher, Silverpine Forest", location = { 1421, 44.5, 43 }, npc = "Tabitha Heartweaver" }, items = {
+    { id = 92401, name = "A Frightened Request", side = "Horde", requiredLevel = 15, xp = 4600, objective = "Investigate the disappearance of Edward Heartweaver in Ruins of Lordaeron.", description = "Edward Heartweaver's body is in the enclosed graveyard beside Rath’mael. Stand beside the body for credit. If it does not register, clear the remaining enemies in the graveyard and approach the body again before returning to Tabitha.", start = { description = "Tabitha Heartweaver, Silverpine Forest / The Sepulcher", location = { 1421, 44.5, 43 }, npc = "Tabitha Heartweaver" }, turnIn = { description = "Tabitha Heartweaver, The Sepulcher, Silverpine Forest", location = { 1421, 44.5, 43 }, npc = "Tabitha Heartweaver" }, items = {
         { 251485 }, -- Edward's Knife
         { 251486 }, -- Tabitha's Cuffs
     } },

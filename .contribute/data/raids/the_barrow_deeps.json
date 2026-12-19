@@ -449,6 +449,7 @@
       "id": 3488,
       "name": "Umbrinoth",
       "npc": 259913,
+      "quests": [97273],
       "loot": [
         {
           "item": 278913,
@@ -641,7 +642,35 @@
     {
       "item": 18291,
       "name": "Schematic: Force Reactive Disk"
+    },
+    {
+      "item": 279306,
+      "name": "Pattern: Mourning Handguards"
+    },
+    {
+      "item": 279315,
+      "name": "Pattern: Robes of Fiery Devastation"
+    },
+    {
+      "item": 279296,
+      "name": "Formula: Steadfast Libram"
+    },
+    {
+      "item": 279299,
+      "name": "Formula: Idol of Swiftness"
+    },
+    {
+      "item": 279312,
+      "name": "Plans: Depleted Thorium Sabatons"
+    },
+    {
+      "item": 279313,
+      "name": "Plans: Heavy Thorium Gauntlets"
+    },
+    {
+      "item": 279320,
+      "name": "Pattern: Felblood Soul Bag"
     }
   ],
-  "quests": [97252]
+  "quests": [97252, 97273]
 }

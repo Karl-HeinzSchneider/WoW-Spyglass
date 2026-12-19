@@ -203,6 +203,27 @@
         "description": "Feathermoon Stronghold, Feralas"
       },
       "items": []
+    },
+    {
+      "id": 7581,
+      "name": "The Prison's Bindings",
+      "side": "Both",
+      "class": "Warlock",
+      "requiredLevel": 60,
+      "xp": 13200,
+      "objective": "Collect 15 Satyr Blood from the Wildspawn Satyr in the Warpwood Quarter and return to Daio the Decrepit.",
+      "description": "Part of the Warlock quest chain that unlocks Ritual of Doom.",
+      "start": {
+        "npc": "Daio the Decrepit",
+        "location": [1419, 34.1, 50.3],
+        "description": "The Tainted Scar, Blasted Lands"
+      },
+      "turnIn": {
+        "npc": "Daio the Decrepit",
+        "location": [1419, 34.1, 50.3],
+        "description": "The Tainted Scar, Blasted Lands"
+      },
+      "items": []
     }
   ]
 }
