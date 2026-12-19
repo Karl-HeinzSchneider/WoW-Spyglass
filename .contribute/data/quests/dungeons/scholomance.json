@@ -37,7 +37,7 @@
       "requiredLevel": 52,
       "xp": 15700,
       "objective": "Venture to the Scholomance and recover the Barov family fortune. Four deeds make up this fortune: The Deed to Caer Darrow; The Deed to Brill; The Deed to Tarren Mill; and The Deed to Southshore. Return to Alexi Barov when you have completed this task.",
-      "description": "The four deeds: Southshore in the first large chamber, Tarren Mill before the hatchlings, Brill by Ras Frostwhisper, Caer Darrow by Lord Alexei Barov. The follow-up The Last Barov sends you to kill the rival brother.",
+      "description": "The Deed to Southshore: In the first large chamber. The Deed to Tarren Mill: In the room before the hatchlings. The Deed to Caer Darrow: By Lord Alexei Barov. The Deed to Brill: By Ras Frostwhisper.",
       "start": {
         "npc": "Alexi Barov",
         "location": [1420, 83, 71.4],
@@ -57,7 +57,7 @@
       "requiredLevel": 52,
       "xp": 15700,
       "objective": "Venture to the Scholomance and recover the Barov family fortune. Four deeds make up this fortune: The Deed to Caer Darrow; The Deed to Brill; The Deed to Tarren Mill; and The Deed to Southshore. Return to Weldon Barov when you have completed this task.",
-      "description": "The four deeds: Southshore in the first large chamber, Tarren Mill before the hatchlings, Brill by Ras Frostwhisper, Caer Darrow by Lord Alexei Barov. The follow-up The Last Barov sends you to kill the rival brother.",
+      "description": "The Deed to Southshore: In the first large chamber. The Deed to Tarren Mill: In the room before the hatchlings. The Deed to Caer Darrow: By Lord Alexei Barov. The Deed to Brill: By Ras Frostwhisper.",
       "start": {
         "npc": "Weldon Barov",
         "location": [1422, 43.4, 83.4],

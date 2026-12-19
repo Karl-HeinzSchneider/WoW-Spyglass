@@ -61,6 +61,62 @@
           "name": "Brooch of the Wardens"
         }
       ]
+    },
+    {
+      "id": 97269,
+      "name": "The Darkened Glaive",
+      "side": "Both",
+      "requiredLevel": 60,
+      "objective": "Show the glaive to Lorekeeper Lydros in Dire Maul.",
+      "description": "Loot Sonya's Darkened Glaive from Sonya Darkhallow and equip it before speaking to Maerion.",
+      "start": {
+        "npc": "Maerion Thaelemaches",
+        "location": [2482, 63.3, 25.9],
+        "description": "Dae'gun, Mount Hyjal"
+      },
+      "turnIn": {
+        "npc": "Lorekeeper Lydros",
+        "description": "Athenaeum, Dire Maul"
+      },
+      "items": []
+    },
+    {
+      "id": 97272,
+      "name": "The Darkened Glaive",
+      "side": "Both",
+      "requiredLevel": 60,
+      "objective": "Return to Maerion Thaelemaches in Mount Hyjal.",
+      "requires": [97269],
+      "start": {
+        "npc": "Lorekeeper Lydros",
+        "description": "Athenaeum, Dire Maul"
+      },
+      "turnIn": {
+        "npc": "Maerion Thaelemaches",
+        "location": [2482, 63.3, 25.9],
+        "description": "Dae'gun, Mount Hyjal"
+      },
+      "items": []
+    },
+    {
+      "id": 97273,
+      "name": "The Darkened Glaive",
+      "side": "Both",
+      "requiredLevel": 60,
+      "objective": "Defeat Umbrinoth in The Barrow Deeps while wielding the glaive.",
+      "description": "After defeating Sonya Darkhallow, resurrect her with a normal Resurrection spell to open the way to Umbrinoth. Keep the glaive equipped while fighting Umbrinoth and his minions.",
+      "requires": [97272],
+      "start": {
+        "npc": "Maerion Thaelemaches",
+        "location": [2482, 63.3, 25.9],
+        "description": "Dae'gun, Mount Hyjal"
+      },
+      "items": [
+        {
+          "item": 276786,
+          "name": "Quel'Shalla, the Perfect Darkness"
+        }
+      ]
     }
   ]
 }

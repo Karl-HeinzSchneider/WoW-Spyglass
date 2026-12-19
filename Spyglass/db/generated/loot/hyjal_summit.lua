@@ -44,7 +44,6 @@ Data:AddBossLoot(-250076, { -- Ancient of Decay
     { 279486 }, -- Dynastic Breastplate
     { 278217 }, -- Wyr'raendor, the Rotcleaver
     { 278216 }, -- Bulwark of Lost Seasons
-    { 272403 }, -- Valiant's Waistguard
     { 278497 }, -- Cord of Ancient Burden
 })
 
@@ -290,4 +289,19 @@ Data:AddTrashLoot(2981, {
     { 279318 }, -- Pattern: Fel Cape
     { 279302 }, -- Pattern: Outlaw's Collar
     { 279519 }, -- Gift of Cenarius
+    { 279295 }, -- Formula: Torch of Light
+    { 279298 }, -- Formula: Totem of Urgency
+    { 279301 }, -- Pattern: Elderwild Waistcord
+    { 279304 }, -- Pattern: Eternity Pauldrons
+    { 279307 }, -- Pattern: Wild Leather Armor Kit
+    { 279308 }, -- Plans: Ironwood Blade
+    { 279309 }, -- Plans: Forest Defender's Axe
+    { 279319 }, -- Pattern: Cloak of Earth and Sky
+    { 279321 }, -- Schematic: SAF-T Ultra Precision Scope
+    { 279322 }, -- Schematic: Hyper Deluxe Sniper Rifle Mk XVII
+    { 279296 }, -- Formula: Steadfast Libram
+    { 279299 }, -- Formula: Idol of Swiftness
+    { 279312 }, -- Plans: Depleted Thorium Sabatons
+    { 279313 }, -- Plans: Heavy Thorium Gauntlets
+    { 279320 }, -- Pattern: Felblood Soul Bag
 })

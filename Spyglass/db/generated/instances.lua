@@ -1083,7 +1083,7 @@ Data:AddBoss(3486, { instanceID = 3052, order = 1750, displayID = 145087 }) -- E
 Data:AddBoss(3485, { instanceID = 3052, order = 2000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\ravus_and_darlissa.blp", displayID = 105317 }) -- Ravus and Darlissa
 Data:AddBoss(3487, { instanceID = 3052, order = 4000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\dellynar_songwood.blp", displayID = 142070 }) -- Del'lynar Songwood
 Data:AddBoss(3490, { instanceID = 3052, order = 7000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\sonya_darkhallow.blp", displayID = 142071 }) -- Sonya Darkhallow
-Data:AddBoss(3488, { instanceID = 3052, order = 9000 }) -- Umbrinoth
+Data:AddBoss(3488, { instanceID = 3052, order = 9000, quests = { 97273 } }) -- Umbrinoth
 
 -- The Hall of Thanes
 Data:AddInstance(3065, {
