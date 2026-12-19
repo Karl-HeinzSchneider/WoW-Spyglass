@@ -66,6 +66,32 @@ test("encounters from other builds are informational in check and fix mode", () 
   }
 });
 
+test("raid validation catches NPC-based duplicates before adding missing encounter IDs", () => {
+  const checker = dungeonChecker(true, [2747, 2748]);
+  checker.ref.instances.get(36)!.type = "raid";
+  checker.ref.names.get("enUS")!.encounters.set(2748, "Other Encounter");
+  const file: CuratedFile = {
+    ...dungeonFile({
+      trash: [],
+      encounters: [
+        { id: -10, npc: 10, name: "test boss", loot: [] },
+        { id: -11, npc: 11, name: "NPC Name", loot: [] },
+        { id: -12, npc: 12, name: "Optional Boss", loot: [] },
+        { id: 2748, npc: 11, name: "Other Encounter", loot: [] },
+      ],
+    }),
+    folder: "raid",
+  };
+
+  validate([file], checker);
+
+  const errors = checker.problems.filter((p) => !p.fixable && !p.warning).map((p) => p.message);
+  assert.equal(errors.length, 2);
+  assert.match(errors[0]!, /encounter -10 .* duplicates encounter 2747/);
+  assert.match(errors[1]!, /encounter -11 .* duplicates encounter 2748/);
+  assert.equal(file.data.encounters.find((boss) => boss.id === -12)?.name, "Optional Boss");
+});
+
 test("fix gives an instance without a trash list an empty one", () => {
   const file = dungeonFile();
   const checker = dungeonChecker(true);

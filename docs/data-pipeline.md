@@ -32,8 +32,9 @@ or generation.
 For a raid with a `Map` row and no `DungeonEncounter` rows, the curated raid file can record
 its completion achievement ID in `achievement`. The loader uses the positive IDs and English
 names from that roster for generation, validation and loot import. NPC-only criteria use the
-existing negative NPC ID convention. Reconcile those entries with the live encounter IDs when
-the client ships the raid's encounter rows.
+existing negative NPC ID convention. When the client adds encounter rows for a raid, move the
+loot and portrait data from each NPC-based entry to its official encounter ID, then remove the
+NPC-based entry. Match renamed encounters against the NPC or achievement criteria.
 
 wago.tools tables are downloaded as CSV and cached in `.cache/<build>/` (`src/wago.ts`).
 A linked worktree reads its local file first, then the matching file in the original checkout’s
@@ -87,7 +88,8 @@ the scans and warns on unscanned ids.
   files with one `map`, each with its own `id`) every encounter must be in exactly one file:
   twice is an error, none a warning. A negative boss id is accepted only with a matching positive
   `npc` and a curated `name`; `fix` keeps it in place, and generation interleaves it with the
-  table's encounters in the file's order.
+  table's encounters in the file's order. On a raid, validation flags a negative ID that shares
+  a name or NPC ID with a known encounter on the same map.
 - **Dungeon levels** (`src/dungeon-levels.ts`): an optional in-game group finder snapshot at
   `.contribute/data/dungeon-levels.json` records the suggested minimum and maximum per dungeon.
   Once imported, `check` requires each scanned dungeon to match it; `fix` copies its ranges into

@@ -928,28 +928,21 @@ Data:AddInstance(2981, {
     icon = "Interface\\Icons\\Achievement_Dungeon_ClassicRaider",
     background = 7963778,
     backgroundCoords = { 0, 1, 0.158, 0.842 },
-    bosses = { -249790, -250076, -250070, -250077, -249787, -250074, -250079, 3337, 3338, 3339, 3340, 3341, 3342, 3343, 3344, 3345, 3346, 3347, 3348, 3349 },
+    bosses = { 3337, 3338, 3339, 3340, 3341, 3342, 3343, 3344, 3345, 3346, 3347, 3348, 3349 },
 })
-Data:AddBoss(-249790, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\bandalar.blp", displayID = 136071 }) -- Bandalar
-Data:AddBoss(-250076, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\ancient_of_decay.blp", displayID = 137771 }) -- Ancient of Decay
-Data:AddBoss(-250070, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\old_gloomlurker.blp", displayID = 140148 }) -- Old Gloomlurker
-Data:AddBoss(-250077, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\kathris_the_haunted.blp", displayID = 136184 }) -- Kathris the Haunted
-Data:AddBoss(-249787, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\anara_chillwind.blp", displayID = 136065 }) -- Anara Chillwind
-Data:AddBoss(-250074, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\tracker_stillwind.blp", displayID = 136167 }) -- Tracker Stillwind
-Data:AddBoss(-250079, { instanceID = 2981, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\the_wild_king.blp", displayID = 139553 }) -- The Wild King
-Data:AddBoss(3337, { instanceID = 2981, order = 0 }) -- Bandalar, Summit Guardian
-Data:AddBoss(3338, { instanceID = 2981, order = 1000 }) -- Old Gloomlurker
+Data:AddBoss(3337, { instanceID = 2981, order = 0, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\bandalar.blp", displayID = 136071 }) -- Bandalar, Summit Guardian
+Data:AddBoss(3338, { instanceID = 2981, order = 1000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\old_gloomlurker.blp", displayID = 140148 }) -- Old Gloomlurker
 Data:AddBoss(3339, { instanceID = 2981, order = 2000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\time_lost_battalion.blp", displayID = 136165 }) -- Time-Lost Battalion
 Data:AddBoss(3340, { instanceID = 2981, order = 3000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\sylvestris_dusksong.blp", displayID = 140306 }) -- Sylvestris Dusksong
-Data:AddBoss(3341, { instanceID = 2981, order = 4000 }) -- Priestess of the Eclipse
+Data:AddBoss(3341, { instanceID = 2981, order = 4000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\anara_chillwind.blp", displayID = 136065 }) -- Priestess of the Eclipse
 Data:AddBoss(3342, { instanceID = 2981, order = 5000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\elder_minderel.blp", displayID = 138023 }) -- Elder Minderel
-Data:AddBoss(3343, { instanceID = 2981, order = 6000 }) -- Tracker Stillwind
-Data:AddBoss(3344, { instanceID = 2981, order = 7000 }) -- Ancient of Decay
+Data:AddBoss(3343, { instanceID = 2981, order = 6000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\tracker_stillwind.blp", displayID = 136167 }) -- Tracker Stillwind
+Data:AddBoss(3344, { instanceID = 2981, order = 7000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\ancient_of_decay.blp", displayID = 137771 }) -- Ancient of Decay
 Data:AddBoss(3345, { instanceID = 2981, order = 8000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\gharalis_the_abyssal.blp", displayID = 138177 }) -- Gharalis the Abyssal
-Data:AddBoss(3346, { instanceID = 2981, order = 9000 }) -- Kathris the Haunted
+Data:AddBoss(3346, { instanceID = 2981, order = 9000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\kathris_the_haunted.blp", displayID = 136184 }) -- Kathris the Haunted
 Data:AddBoss(3347, { instanceID = 2981, order = 10000 }) -- Council of Thorns
 Data:AddBoss(3348, { instanceID = 2981, order = 11000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\nythus_the_dreambound.blp", displayID = 137726 }) -- Nythus the Dreambound
-Data:AddBoss(3349, { instanceID = 2981, order = 12000 }) -- The Wild King
+Data:AddBoss(3349, { instanceID = 2981, order = 12000, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\the_wild_king.blp", displayID = 139553 }) -- The Wild King
 
 -- Alcaz Prison
 Data:AddInstance(2994, {
