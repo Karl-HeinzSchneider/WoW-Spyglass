@@ -448,6 +448,7 @@
     {
       "id": 3488,
       "name": "Umbrinoth",
+      "displayID": 144614,
       "npc": 259913,
       "quests": [97273],
       "loot": [
