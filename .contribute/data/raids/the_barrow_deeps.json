@@ -62,6 +62,7 @@
     {
       "id": 3486,
       "name": "Elder Tangleclaw",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\elder_tangleclaw.blp",
       "displayID": 145087,
       "npc": 259904,
       "loot": [
@@ -448,6 +449,7 @@
     {
       "id": 3488,
       "name": "Umbrinoth",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\umbrinoth.blp",
       "displayID": 144614,
       "npc": 259913,
       "quests": [97273],

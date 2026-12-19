@@ -164,6 +164,7 @@
     {
       "id": 3336,
       "name": "Unbound Spirit",
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\unbound_spirit.blp",
       "displayID": 131644,
       "npc": 247231,
       "level": 59,
