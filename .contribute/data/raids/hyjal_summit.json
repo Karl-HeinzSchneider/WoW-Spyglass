@@ -7,8 +7,8 @@
   "backgroundCoords": [0, 1, 0.158, 0.842],
   "encounters": [
     {
-      "id": -249790,
-      "name": "Bandalar",
+      "id": 3337,
+      "name": "Bandalar, Summit Guardian",
       "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\bandalar.blp",
       "displayID": 136071,
       "npc": 249790,
@@ -92,92 +92,7 @@
       ]
     },
     {
-      "id": -250076,
-      "name": "Ancient of Decay",
-      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\ancient_of_decay.blp",
-      "displayID": 137771,
-      "npc": 250076,
-      "loot": [
-        {
-          "item": 278251,
-          "name": "Blightbark Hauberk"
-        },
-        {
-          "item": 279485,
-          "name": "Gloves of Unbound Thought"
-        },
-        {
-          "item": 278236,
-          "name": "Robe of Withered Boughs"
-        },
-        {
-          "item": 278237,
-          "name": "Mask of Festering Madness"
-        },
-        {
-          "item": 278238,
-          "name": "Thornrot Treads"
-        },
-        {
-          "item": 278239,
-          "name": "Grips of Fading Life"
-        },
-        {
-          "item": 278240,
-          "name": "Rootbound Girdle"
-        },
-        {
-          "item": 278247,
-          "name": "Hood of Twisted Renewal"
-        },
-        {
-          "item": 278248,
-          "name": "Leggings of Forgotten Duty"
-        },
-        {
-          "item": 278250,
-          "name": "Sporebloom Bracers"
-        },
-        {
-          "item": 278253,
-          "name": "Fallen Grove Sabatons"
-        },
-        {
-          "item": 278270,
-          "name": "Decayer's Drape"
-        },
-        {
-          "item": 278271,
-          "name": "Seed of Unreason"
-        },
-        {
-          "item": 278511,
-          "name": "Kaldorei Resistance Leggings"
-        },
-        {
-          "item": 279484,
-          "name": "Shawl of the Seventh Vision"
-        },
-        {
-          "item": 279486,
-          "name": "Dynastic Breastplate"
-        },
-        {
-          "item": 278217,
-          "name": "Wyr'raendor, the Rotcleaver"
-        },
-        {
-          "item": 278216,
-          "name": "Bulwark of Lost Seasons"
-        },
-        {
-          "item": 278497,
-          "name": "Cord of Ancient Burden"
-        }
-      ]
-    },
-    {
-      "id": -250070,
+      "id": 3338,
       "name": "Old Gloomlurker",
       "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\old_gloomlurker.blp",
       "displayID": 140148,
@@ -256,312 +171,6 @@
           "name": "Thunderwake Handguards"
         }
       ]
-    },
-    {
-      "id": -250077,
-      "name": "Kathris the Haunted",
-      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\kathris_the_haunted.blp",
-      "displayID": 136184,
-      "npc": 250077,
-      "loot": [
-        {
-          "item": 279028,
-          "name": "Corrupted Pauldrons of the Warden"
-        },
-        {
-          "item": 279029,
-          "name": "Corrupted Pauldrons of the Sentinel"
-        },
-        {
-          "item": 279030,
-          "name": "Corrupted Pauldrons of the Harbinger"
-        },
-        {
-          "item": 278450,
-          "name": "Phantomspeaker Mask"
-        },
-        {
-          "item": 278463,
-          "name": "Shriekstep Slippers"
-        },
-        {
-          "item": 278449,
-          "name": "Tunic of the Restless"
-        },
-        {
-          "item": 278229,
-          "name": "Soulrip Staff"
-        },
-        {
-          "item": 278453,
-          "name": "Whisperchain Amulet"
-        },
-        {
-          "item": 278445,
-          "name": "Vambraces of Bound Spirit"
-        },
-        {
-          "item": 278474,
-          "name": "Legplates of Mourning"
-        },
-        {
-          "item": 278505,
-          "name": "Shackles of Lost Sisters"
-        }
-      ]
-    },
-    {
-      "id": -249787,
-      "name": "Anara Chillwind",
-      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\anara_chillwind.blp",
-      "displayID": 136065,
-      "npc": 249787,
-      "loot": [
-        {
-          "item": 278299,
-          "name": "Robe of Veiled Stars"
-        },
-        {
-          "item": 278302,
-          "name": "Crown of the Crescent Hunt"
-        },
-        {
-          "item": 278305,
-          "name": "Wand of Pale Light"
-        },
-        {
-          "item": 278301,
-          "name": "Phasewalkers"
-        },
-        {
-          "item": 278304,
-          "name": "Prism of Duality"
-        },
-        {
-          "item": 278306,
-          "name": "Moonstep Slippers"
-        },
-        {
-          "item": 278309,
-          "name": "Starfall Leggings"
-        },
-        {
-          "item": 278303,
-          "name": "Shattering Star Girdle"
-        },
-        {
-          "item": 278500,
-          "name": "Convergence Plate"
-        },
-        {
-          "item": 278221,
-          "name": "Eventide Blade"
-        },
-        {
-          "item": 278300,
-          "name": "Astral Bindings"
-        },
-        {
-          "item": 278307,
-          "name": "Starshaper Vestments"
-        },
-        {
-          "item": 278308,
-          "name": "Moonsplitter Cord"
-        },
-        {
-          "item": 278310,
-          "name": "Gauntlets of Lunar Resolve"
-        },
-        {
-          "item": 278311,
-          "name": "Ring of Last Light"
-        },
-        {
-          "item": 278524,
-          "name": "Moon Guard Warhelm"
-        },
-        {
-          "item": 278538,
-          "name": "Oath of Elune"
-        },
-        {
-          "item": 279487,
-          "name": "Shoulders of the First Priestess"
-        },
-        {
-          "item": 278540,
-          "name": "Starlight Throwing Knives"
-        }
-      ]
-    },
-    {
-      "id": -250074,
-      "name": "Tracker Stillwind",
-      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\tracker_stillwind.blp",
-      "displayID": 136167,
-      "npc": 250074,
-      "loot": [
-        {
-          "item": 279040,
-          "name": "Corrupted Boots of the Warden"
-        },
-        {
-          "item": 279041,
-          "name": "Corrupted Boots of the Sentinel"
-        },
-        {
-          "item": 279042,
-          "name": "Corrupted Boots of the Harbinger"
-        },
-        {
-          "item": 278224,
-          "name": "Yjn'raathma, Sword of the Still Wind"
-        },
-        {
-          "item": 278451,
-          "name": "Crown of Vigilance"
-        },
-        {
-          "item": 278390,
-          "name": "Godhunter Grips"
-        },
-        {
-          "item": 278412,
-          "name": "Cloak of the Unerring"
-        },
-        {
-          "item": 278389,
-          "name": "Wildweave Pants"
-        },
-        {
-          "item": 278502,
-          "name": "Stillwind's Bindings"
-        },
-        {
-          "item": 278410,
-          "name": "Spaulders of the King's Hunt"
-        },
-        {
-          "item": 16665,
-          "name": "Tome of Tranquilizing Shot"
-        },
-        {
-          "item": 278411,
-          "name": "Legplates of Predatory Instinct"
-        },
-        {
-          "item": 278393,
-          "name": "Primeval Beast Girdle"
-        }
-      ]
-    },
-    {
-      "id": -250079,
-      "name": "The Wild King",
-      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\the_wild_king.blp",
-      "displayID": 139553,
-      "npc": 250079,
-      "loot": [
-        {
-          "item": 279024,
-          "name": "Corrupted Chestguard of the Warden"
-        },
-        {
-          "item": 279025,
-          "name": "Corrupted Chestguard of the Sentinel"
-        },
-        {
-          "item": 279026,
-          "name": "Corrupted Chestguard of the Harbinger"
-        },
-        {
-          "item": 280213,
-          "name": "Darkened Apotheosis Signet"
-        },
-        {
-          "item": 278488,
-          "name": "Thaloruun, Crown of the Wild King"
-        },
-        {
-          "item": 278477,
-          "name": "Sorlandris, Branch of a Thousand Shapes"
-        },
-        {
-          "item": 278427,
-          "name": "Worldspine Maul"
-        },
-        {
-          "item": 278481,
-          "name": "Final Bloom Spaulders"
-        },
-        {
-          "item": 279482,
-          "name": "Mantle of Malignant Ascension"
-        },
-        {
-          "item": 280207,
-          "name": "Amalgamation Splitter"
-        },
-        {
-          "item": 278487,
-          "name": "Wild God's Favor"
-        },
-        {
-          "item": 291869,
-          "name": "Wild God's Blessing"
-        },
-        {
-          "item": 278486,
-          "name": "Mortal King Legguards"
-        },
-        {
-          "item": 280205,
-          "name": "Cloak of Wild Majesty"
-        },
-        {
-          "item": 280209,
-          "name": "Gloves of Stolen Divinity"
-        },
-        {
-          "item": 280210,
-          "name": "Ritualforged Breastplate"
-        },
-        {
-          "item": 280211,
-          "name": "Bracers of Borrowed Power"
-        },
-        {
-          "item": 278495,
-          "name": "King's Covenant"
-        },
-        {
-          "item": 280208,
-          "name": "Bracers of the Unmade King"
-        },
-        {
-          "item": 278478,
-          "name": "Temerabor, Greatsword of Reckoning"
-        },
-        {
-          "item": 280212,
-          "name": "Band of Fallen Ambition"
-        },
-        {
-          "item": 280603,
-          "name": "Gray Druid Moose Mount"
-        }
-      ]
-    },
-    {
-      "id": 3337,
-      "name": "Bandalar, Summit Guardian",
-      "loot": []
-    },
-    {
-      "id": 3338,
-      "name": "Old Gloomlurker",
-      "loot": []
     },
     {
       "id": 3339,
@@ -735,7 +344,87 @@
     {
       "id": 3341,
       "name": "Priestess of the Eclipse",
-      "loot": []
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\anara_chillwind.blp",
+      "displayID": 136065,
+      "npc": 249787,
+      "loot": [
+        {
+          "item": 278299,
+          "name": "Robe of Veiled Stars"
+        },
+        {
+          "item": 278302,
+          "name": "Crown of the Crescent Hunt"
+        },
+        {
+          "item": 278305,
+          "name": "Wand of Pale Light"
+        },
+        {
+          "item": 278301,
+          "name": "Phasewalkers"
+        },
+        {
+          "item": 278304,
+          "name": "Prism of Duality"
+        },
+        {
+          "item": 278306,
+          "name": "Moonstep Slippers"
+        },
+        {
+          "item": 278309,
+          "name": "Starfall Leggings"
+        },
+        {
+          "item": 278303,
+          "name": "Shattering Star Girdle"
+        },
+        {
+          "item": 278500,
+          "name": "Convergence Plate"
+        },
+        {
+          "item": 278221,
+          "name": "Eventide Blade"
+        },
+        {
+          "item": 278300,
+          "name": "Astral Bindings"
+        },
+        {
+          "item": 278307,
+          "name": "Starshaper Vestments"
+        },
+        {
+          "item": 278308,
+          "name": "Moonsplitter Cord"
+        },
+        {
+          "item": 278310,
+          "name": "Gauntlets of Lunar Resolve"
+        },
+        {
+          "item": 278311,
+          "name": "Ring of Last Light"
+        },
+        {
+          "item": 278524,
+          "name": "Moon Guard Warhelm"
+        },
+        {
+          "item": 278538,
+          "name": "Oath of Elune"
+        },
+        {
+          "item": 279487,
+          "name": "Shoulders of the First Priestess"
+        },
+        {
+          "item": 278540,
+          "name": "Starlight Throwing Knives"
+        }
+      ]
     },
     {
       "id": 3342,
@@ -825,12 +514,148 @@
     {
       "id": 3343,
       "name": "Tracker Stillwind",
-      "loot": []
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\tracker_stillwind.blp",
+      "displayID": 136167,
+      "npc": 250074,
+      "loot": [
+        {
+          "item": 279040,
+          "name": "Corrupted Boots of the Warden"
+        },
+        {
+          "item": 279041,
+          "name": "Corrupted Boots of the Sentinel"
+        },
+        {
+          "item": 279042,
+          "name": "Corrupted Boots of the Harbinger"
+        },
+        {
+          "item": 278224,
+          "name": "Yjn'raathma, Sword of the Still Wind"
+        },
+        {
+          "item": 278451,
+          "name": "Crown of Vigilance"
+        },
+        {
+          "item": 278390,
+          "name": "Godhunter Grips"
+        },
+        {
+          "item": 278412,
+          "name": "Cloak of the Unerring"
+        },
+        {
+          "item": 278389,
+          "name": "Wildweave Pants"
+        },
+        {
+          "item": 278502,
+          "name": "Stillwind's Bindings"
+        },
+        {
+          "item": 278410,
+          "name": "Spaulders of the King's Hunt"
+        },
+        {
+          "item": 16665,
+          "name": "Tome of Tranquilizing Shot"
+        },
+        {
+          "item": 278411,
+          "name": "Legplates of Predatory Instinct"
+        },
+        {
+          "item": 278393,
+          "name": "Primeval Beast Girdle"
+        }
+      ]
     },
     {
       "id": 3344,
       "name": "Ancient of Decay",
-      "loot": []
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\ancient_of_decay.blp",
+      "displayID": 137771,
+      "npc": 250076,
+      "loot": [
+        {
+          "item": 278251,
+          "name": "Blightbark Hauberk"
+        },
+        {
+          "item": 279485,
+          "name": "Gloves of Unbound Thought"
+        },
+        {
+          "item": 278236,
+          "name": "Robe of Withered Boughs"
+        },
+        {
+          "item": 278237,
+          "name": "Mask of Festering Madness"
+        },
+        {
+          "item": 278238,
+          "name": "Thornrot Treads"
+        },
+        {
+          "item": 278239,
+          "name": "Grips of Fading Life"
+        },
+        {
+          "item": 278240,
+          "name": "Rootbound Girdle"
+        },
+        {
+          "item": 278247,
+          "name": "Hood of Twisted Renewal"
+        },
+        {
+          "item": 278248,
+          "name": "Leggings of Forgotten Duty"
+        },
+        {
+          "item": 278250,
+          "name": "Sporebloom Bracers"
+        },
+        {
+          "item": 278253,
+          "name": "Fallen Grove Sabatons"
+        },
+        {
+          "item": 278270,
+          "name": "Decayer's Drape"
+        },
+        {
+          "item": 278271,
+          "name": "Seed of Unreason"
+        },
+        {
+          "item": 278511,
+          "name": "Kaldorei Resistance Leggings"
+        },
+        {
+          "item": 279484,
+          "name": "Shawl of the Seventh Vision"
+        },
+        {
+          "item": 279486,
+          "name": "Dynastic Breastplate"
+        },
+        {
+          "item": 278217,
+          "name": "Wyr'raendor, the Rotcleaver"
+        },
+        {
+          "item": 278216,
+          "name": "Bulwark of Lost Seasons"
+        },
+        {
+          "item": 278497,
+          "name": "Cord of Ancient Burden"
+        }
+      ]
     },
     {
       "id": 3345,
@@ -920,7 +745,55 @@
     {
       "id": 3346,
       "name": "Kathris the Haunted",
-      "loot": []
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\kathris_the_haunted.blp",
+      "displayID": 136184,
+      "npc": 250077,
+      "loot": [
+        {
+          "item": 279028,
+          "name": "Corrupted Pauldrons of the Warden"
+        },
+        {
+          "item": 279029,
+          "name": "Corrupted Pauldrons of the Sentinel"
+        },
+        {
+          "item": 279030,
+          "name": "Corrupted Pauldrons of the Harbinger"
+        },
+        {
+          "item": 278450,
+          "name": "Phantomspeaker Mask"
+        },
+        {
+          "item": 278463,
+          "name": "Shriekstep Slippers"
+        },
+        {
+          "item": 278449,
+          "name": "Tunic of the Restless"
+        },
+        {
+          "item": 278229,
+          "name": "Soulrip Staff"
+        },
+        {
+          "item": 278453,
+          "name": "Whisperchain Amulet"
+        },
+        {
+          "item": 278445,
+          "name": "Vambraces of Bound Spirit"
+        },
+        {
+          "item": 278474,
+          "name": "Legplates of Mourning"
+        },
+        {
+          "item": 278505,
+          "name": "Shackles of Lost Sisters"
+        }
+      ]
     },
     {
       "id": 3347,
@@ -1073,7 +946,99 @@
     {
       "id": 3349,
       "name": "The Wild King",
-      "loot": []
+      "portrait": "Interface\\AddOns\\Spyglass\\assets\\bosses\\the_wild_king.blp",
+      "displayID": 139553,
+      "npc": 250079,
+      "loot": [
+        {
+          "item": 279024,
+          "name": "Corrupted Chestguard of the Warden"
+        },
+        {
+          "item": 279025,
+          "name": "Corrupted Chestguard of the Sentinel"
+        },
+        {
+          "item": 279026,
+          "name": "Corrupted Chestguard of the Harbinger"
+        },
+        {
+          "item": 280213,
+          "name": "Darkened Apotheosis Signet"
+        },
+        {
+          "item": 278488,
+          "name": "Thaloruun, Crown of the Wild King"
+        },
+        {
+          "item": 278477,
+          "name": "Sorlandris, Branch of a Thousand Shapes"
+        },
+        {
+          "item": 278427,
+          "name": "Worldspine Maul"
+        },
+        {
+          "item": 278481,
+          "name": "Final Bloom Spaulders"
+        },
+        {
+          "item": 279482,
+          "name": "Mantle of Malignant Ascension"
+        },
+        {
+          "item": 280207,
+          "name": "Amalgamation Splitter"
+        },
+        {
+          "item": 278487,
+          "name": "Wild God's Favor"
+        },
+        {
+          "item": 291869,
+          "name": "Wild God's Blessing"
+        },
+        {
+          "item": 278486,
+          "name": "Mortal King Legguards"
+        },
+        {
+          "item": 280205,
+          "name": "Cloak of Wild Majesty"
+        },
+        {
+          "item": 280209,
+          "name": "Gloves of Stolen Divinity"
+        },
+        {
+          "item": 280210,
+          "name": "Ritualforged Breastplate"
+        },
+        {
+          "item": 280211,
+          "name": "Bracers of Borrowed Power"
+        },
+        {
+          "item": 278495,
+          "name": "King's Covenant"
+        },
+        {
+          "item": 280208,
+          "name": "Bracers of the Unmade King"
+        },
+        {
+          "item": 278478,
+          "name": "Temerabor, Greatsword of Reckoning"
+        },
+        {
+          "item": 280212,
+          "name": "Band of Fallen Ambition"
+        },
+        {
+          "item": 280603,
+          "name": "Gray Druid Moose Mount"
+        }
+      ]
     }
   ],
   "trash": [

@@ -257,6 +257,7 @@ export function validate(files: CuratedFile[], checker: Checker): void {
       report(file, "`encounters` must be an array");
       continue;
     }
+    if (instance.type === "raid") validateRaidFallbacks(file, checker, instance.encounters);
 
     if (d.id !== undefined) {
       // A part of a map has no name in any game table: the file's is the one shown.
@@ -384,6 +385,30 @@ export function validate(files: CuratedFile[], checker: Checker): void {
       checker.warn(
         list[0]!,
         `map ${map}: encounters in none of its files: ${missing.map((id) => `${id} (${nameOf(ref, "encounters", id)})`).join(", ")}`,
+      );
+    }
+  }
+}
+
+/** Flag NPC-based rows that can now use an encounter ID, even before `fix` adds that ID. */
+function validateRaidFallbacks(file: CuratedFile, checker: Checker, encounterIDs: number[]): void {
+  const rows = new Map(file.data.encounters.map((boss) => [boss.id, boss]));
+  for (const boss of file.data.encounters) {
+    if (!Number.isInteger(boss.id) || boss.id >= 0 || typeof boss.name !== "string") continue;
+    const name = boss.name.trim().toLowerCase();
+    if (!name) continue;
+    const duplicateID = encounterIDs.find((id) => {
+      const official = rows.get(id);
+      return (
+        official?.npc === -boss.id ||
+        (typeof official?.name === "string" && official.name.trim().toLowerCase() === name) ||
+        nameOf(checker.ref, "encounters", id).trim().toLowerCase() === name
+      );
+    });
+    if (duplicateID !== undefined) {
+      checker.report(
+        file,
+        `encounter ${boss.id} (${boss.name}) duplicates encounter ${duplicateID}; merge its data into ${duplicateID}`,
       );
     }
   }

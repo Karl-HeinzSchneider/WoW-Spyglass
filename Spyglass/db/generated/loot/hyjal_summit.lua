@@ -3,7 +3,7 @@ local Data = Spyglass.Data
 
 -- Hyjal Summit (map 2981)
 
-Data:AddBossLoot(-249790, { -- Bandalar
+Data:AddBossLoot(3337, { -- Bandalar, Summit Guardian
     { 278202 }, -- Dreampiercer
     { 278204 }, -- Wildkeeper's Cord
     { 278206 }, -- Dreamcaller's Visage
@@ -25,29 +25,7 @@ Data:AddBossLoot(-249790, { -- Bandalar
     { 278513 }, -- Belt of Fallen Kingdoms
 })
 
-Data:AddBossLoot(-250076, { -- Ancient of Decay
-    { 278251 }, -- Blightbark Hauberk
-    { 279485 }, -- Gloves of Unbound Thought
-    { 278236 }, -- Robe of Withered Boughs
-    { 278237 }, -- Mask of Festering Madness
-    { 278238 }, -- Thornrot Treads
-    { 278239 }, -- Grips of Fading Life
-    { 278240 }, -- Rootbound Girdle
-    { 278247 }, -- Hood of Twisted Renewal
-    { 278248 }, -- Leggings of Forgotten Duty
-    { 278250 }, -- Sporebloom Bracers
-    { 278253 }, -- Fallen Grove Sabatons
-    { 278270 }, -- Decayer's Drape
-    { 278271 }, -- Seed of Unreason
-    { 278511 }, -- Kaldorei Resistance Leggings
-    { 279484 }, -- Shawl of the Seventh Vision
-    { 279486 }, -- Dynastic Breastplate
-    { 278217 }, -- Wyr'raendor, the Rotcleaver
-    { 278216 }, -- Bulwark of Lost Seasons
-    { 278497 }, -- Cord of Ancient Burden
-})
-
-Data:AddBossLoot(-250070, { -- Old Gloomlurker
+Data:AddBossLoot(3338, { -- Old Gloomlurker
     { 278226 }, -- Wand of Forgotten Wails
     { 278227 }, -- Dreadmire Hatchet
     { 278413 }, -- Mirewoven Mitts
@@ -66,83 +44,6 @@ Data:AddBossLoot(-250070, { -- Old Gloomlurker
     { 278503 }, -- Boots of Hidden Tracks
     { 278508 }, -- Last Seer's Handwraps
     { 278510 }, -- Thunderwake Handguards
-})
-
-Data:AddBossLoot(-250077, { -- Kathris the Haunted
-    { 279028 }, -- Corrupted Pauldrons of the Warden
-    { 279029 }, -- Corrupted Pauldrons of the Sentinel
-    { 279030 }, -- Corrupted Pauldrons of the Harbinger
-    { 278450 }, -- Phantomspeaker Mask
-    { 278463 }, -- Shriekstep Slippers
-    { 278449 }, -- Tunic of the Restless
-    { 278229 }, -- Soulrip Staff
-    { 278453 }, -- Whisperchain Amulet
-    { 278445 }, -- Vambraces of Bound Spirit
-    { 278474 }, -- Legplates of Mourning
-    { 278505 }, -- Shackles of Lost Sisters
-})
-
-Data:AddBossLoot(-249787, { -- Anara Chillwind
-    { 278299 }, -- Robe of Veiled Stars
-    { 278302 }, -- Crown of the Crescent Hunt
-    { 278305 }, -- Wand of Pale Light
-    { 278301 }, -- Phasewalkers
-    { 278304 }, -- Prism of Duality
-    { 278306 }, -- Moonstep Slippers
-    { 278309 }, -- Starfall Leggings
-    { 278303 }, -- Shattering Star Girdle
-    { 278500 }, -- Convergence Plate
-    { 278221 }, -- Eventide Blade
-    { 278300 }, -- Astral Bindings
-    { 278307 }, -- Starshaper Vestments
-    { 278308 }, -- Moonsplitter Cord
-    { 278310 }, -- Gauntlets of Lunar Resolve
-    { 278311 }, -- Ring of Last Light
-    { 278524 }, -- Moon Guard Warhelm
-    { 278538 }, -- Oath of Elune
-    { 279487 }, -- Shoulders of the First Priestess
-    { 278540 }, -- Starlight Throwing Knives
-})
-
-Data:AddBossLoot(-250074, { -- Tracker Stillwind
-    { 279040 }, -- Corrupted Boots of the Warden
-    { 279041 }, -- Corrupted Boots of the Sentinel
-    { 279042 }, -- Corrupted Boots of the Harbinger
-    { 278224 }, -- Yjn'raathma, Sword of the Still Wind
-    { 278451 }, -- Crown of Vigilance
-    { 278390 }, -- Godhunter Grips
-    { 278412 }, -- Cloak of the Unerring
-    { 278389 }, -- Wildweave Pants
-    { 278502 }, -- Stillwind's Bindings
-    { 278410 }, -- Spaulders of the King's Hunt
-    { 16665 }, -- Tome of Tranquilizing Shot
-    { 278411 }, -- Legplates of Predatory Instinct
-    { 278393 }, -- Primeval Beast Girdle
-})
-
-Data:AddBossLoot(-250079, { -- The Wild King
-    { 279024 }, -- Corrupted Chestguard of the Warden
-    { 279025 }, -- Corrupted Chestguard of the Sentinel
-    { 279026 }, -- Corrupted Chestguard of the Harbinger
-    { 280213 }, -- Darkened Apotheosis Signet
-    { 278488 }, -- Thaloruun, Crown of the Wild King
-    { 278477 }, -- Sorlandris, Branch of a Thousand Shapes
-    { 278427 }, -- Worldspine Maul
-    { 278481 }, -- Final Bloom Spaulders
-    { 279482 }, -- Mantle of Malignant Ascension
-    { 280207 }, -- Amalgamation Splitter
-    { 278487 }, -- Wild God's Favor
-    { 291869 }, -- Wild God's Blessing
-    { 278486 }, -- Mortal King Legguards
-    { 280205 }, -- Cloak of Wild Majesty
-    { 280209 }, -- Gloves of Stolen Divinity
-    { 280210 }, -- Ritualforged Breastplate
-    { 280211 }, -- Bracers of Borrowed Power
-    { 278495 }, -- King's Covenant
-    { 280208 }, -- Bracers of the Unmade King
-    { 278478 }, -- Temerabor, Greatsword of Reckoning
-    { 280212 }, -- Band of Fallen Ambition
-    { 280603 }, -- Gray Druid Moose Mount
 })
 
 Data:AddBossLoot(3339, { -- Time-Lost Battalion
@@ -189,6 +90,28 @@ Data:AddBossLoot(3340, { -- Sylvestris Dusksong
     { 278499 }, -- Kindred Bands
 })
 
+Data:AddBossLoot(3341, { -- Priestess of the Eclipse
+    { 278299 }, -- Robe of Veiled Stars
+    { 278302 }, -- Crown of the Crescent Hunt
+    { 278305 }, -- Wand of Pale Light
+    { 278301 }, -- Phasewalkers
+    { 278304 }, -- Prism of Duality
+    { 278306 }, -- Moonstep Slippers
+    { 278309 }, -- Starfall Leggings
+    { 278303 }, -- Shattering Star Girdle
+    { 278500 }, -- Convergence Plate
+    { 278221 }, -- Eventide Blade
+    { 278300 }, -- Astral Bindings
+    { 278307 }, -- Starshaper Vestments
+    { 278308 }, -- Moonsplitter Cord
+    { 278310 }, -- Gauntlets of Lunar Resolve
+    { 278311 }, -- Ring of Last Light
+    { 278524 }, -- Moon Guard Warhelm
+    { 278538 }, -- Oath of Elune
+    { 279487 }, -- Shoulders of the First Priestess
+    { 278540 }, -- Starlight Throwing Knives
+})
+
 Data:AddBossLoot(3342, { -- Elder Minderel
     { 278312 }, -- Frozen Shoulderpads
     { 278480 }, -- Foreststalker Treads
@@ -211,6 +134,44 @@ Data:AddBossLoot(3342, { -- Elder Minderel
     { 278223 }, -- Fang of the Forlorn
 })
 
+Data:AddBossLoot(3343, { -- Tracker Stillwind
+    { 279040 }, -- Corrupted Boots of the Warden
+    { 279041 }, -- Corrupted Boots of the Sentinel
+    { 279042 }, -- Corrupted Boots of the Harbinger
+    { 278224 }, -- Yjn'raathma, Sword of the Still Wind
+    { 278451 }, -- Crown of Vigilance
+    { 278390 }, -- Godhunter Grips
+    { 278412 }, -- Cloak of the Unerring
+    { 278389 }, -- Wildweave Pants
+    { 278502 }, -- Stillwind's Bindings
+    { 278410 }, -- Spaulders of the King's Hunt
+    { 16665 }, -- Tome of Tranquilizing Shot
+    { 278411 }, -- Legplates of Predatory Instinct
+    { 278393 }, -- Primeval Beast Girdle
+})
+
+Data:AddBossLoot(3344, { -- Ancient of Decay
+    { 278251 }, -- Blightbark Hauberk
+    { 279485 }, -- Gloves of Unbound Thought
+    { 278236 }, -- Robe of Withered Boughs
+    { 278237 }, -- Mask of Festering Madness
+    { 278238 }, -- Thornrot Treads
+    { 278239 }, -- Grips of Fading Life
+    { 278240 }, -- Rootbound Girdle
+    { 278247 }, -- Hood of Twisted Renewal
+    { 278248 }, -- Leggings of Forgotten Duty
+    { 278250 }, -- Sporebloom Bracers
+    { 278253 }, -- Fallen Grove Sabatons
+    { 278270 }, -- Decayer's Drape
+    { 278271 }, -- Seed of Unreason
+    { 278511 }, -- Kaldorei Resistance Leggings
+    { 279484 }, -- Shawl of the Seventh Vision
+    { 279486 }, -- Dynastic Breastplate
+    { 278217 }, -- Wyr'raendor, the Rotcleaver
+    { 278216 }, -- Bulwark of Lost Seasons
+    { 278497 }, -- Cord of Ancient Burden
+})
+
 Data:AddBossLoot(3345, { -- Gharalis the Abyssal
     { 278228 }, -- Halberd of Regret
     { 278428 }, -- Cincture of Possession
@@ -231,6 +192,20 @@ Data:AddBossLoot(3345, { -- Gharalis the Abyssal
     { 278545 }, -- Dawnbloom Bracers
     { 279492 }, -- Boots of Gentle Rain
     { 278441 }, -- Dreamless Sky Epaulets
+})
+
+Data:AddBossLoot(3346, { -- Kathris the Haunted
+    { 279028 }, -- Corrupted Pauldrons of the Warden
+    { 279029 }, -- Corrupted Pauldrons of the Sentinel
+    { 279030 }, -- Corrupted Pauldrons of the Harbinger
+    { 278450 }, -- Phantomspeaker Mask
+    { 278463 }, -- Shriekstep Slippers
+    { 278449 }, -- Tunic of the Restless
+    { 278229 }, -- Soulrip Staff
+    { 278453 }, -- Whisperchain Amulet
+    { 278445 }, -- Vambraces of Bound Spirit
+    { 278474 }, -- Legplates of Mourning
+    { 278505 }, -- Shackles of Lost Sisters
 })
 
 Data:AddBossLoot(3347, { -- Council of Thorns
@@ -270,6 +245,31 @@ Data:AddBossLoot(3348, { -- Nythus the Dreambound
     { 278444 }, -- Boots of Emerald Lightning
     { 278476 }, -- Bark of the Scale
     { 266152 }, -- Bough of the World Tree
+})
+
+Data:AddBossLoot(3349, { -- The Wild King
+    { 279024 }, -- Corrupted Chestguard of the Warden
+    { 279025 }, -- Corrupted Chestguard of the Sentinel
+    { 279026 }, -- Corrupted Chestguard of the Harbinger
+    { 280213 }, -- Darkened Apotheosis Signet
+    { 278488 }, -- Thaloruun, Crown of the Wild King
+    { 278477 }, -- Sorlandris, Branch of a Thousand Shapes
+    { 278427 }, -- Worldspine Maul
+    { 278481 }, -- Final Bloom Spaulders
+    { 279482 }, -- Mantle of Malignant Ascension
+    { 280207 }, -- Amalgamation Splitter
+    { 278487 }, -- Wild God's Favor
+    { 291869 }, -- Wild God's Blessing
+    { 278486 }, -- Mortal King Legguards
+    { 280205 }, -- Cloak of Wild Majesty
+    { 280209 }, -- Gloves of Stolen Divinity
+    { 280210 }, -- Ritualforged Breastplate
+    { 280211 }, -- Bracers of Borrowed Power
+    { 278495 }, -- King's Covenant
+    { 280208 }, -- Bracers of the Unmade King
+    { 278478 }, -- Temerabor, Greatsword of Reckoning
+    { 280212 }, -- Band of Fallen Ambition
+    { 280603 }, -- Gray Druid Moose Mount
 })
 
 Data:AddTrashLoot(2981, {
