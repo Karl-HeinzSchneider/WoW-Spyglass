@@ -80,6 +80,34 @@ Data:AddBossLoot(368, { -- King Gordok
     { 18523, 0.269 }, -- Brightly Glowing Stone
 })
 
+Data:AddBossLoot(-14353, { -- Gordok Tribute Chest
+    { 18538 }, -- Treant's Bane
+    { 18528 }, -- Cyclone Spaulders
+    { 18529 }, -- Elemental Plate Girdle
+    { 18500 }, -- Tarnished Elven Ring
+    { 18537 }, -- Counterattack Lodestone
+    { 18533 }, -- Gordok Bracers of Power
+    { 18495 }, -- Redoubt Cloak
+    { 18534 }, -- Rod of the Ogre Magi
+    { 18499 }, -- Barrier Shield
+    { 18532 }, -- Mindsurge Robe
+    { 18530 }, -- Ogre Forged Hauberk
+    { 18531 }, -- Unyielding Maul
+    { 18479 }, -- Carrion Scorpid Helm
+    { 18480 }, -- Scarab Plate Helm
+    { 18478 }, -- Hyena Hide Jerkin
+    { 18476 }, -- Mud Stained Boots
+    { 18475 }, -- Oddly Magical Belt
+    { 18482 }, -- Ogre Toothpick Shooter
+    { 18477 }, -- Shaggy Leggings
+    { 18481 }, -- Skullcracking Mace
+    { 18655 }, -- Schematic: Major Recombobulator
+    { 13446 }, -- Major Healing Potion
+    { 13444 }, -- Major Mana Potion
+    { 8766 }, -- Morning Glory Dew
+    { 8952 }, -- Roasted Quail
+})
+
 Data:AddTrashLoot(42903, {
     { 251452 }, -- Plans: Martyr's Legplates
 })

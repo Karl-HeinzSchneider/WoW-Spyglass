@@ -346,6 +346,113 @@
           "chance": 0.269
         }
       ]
+    },
+    {
+      "id": -14353,
+      "name": "Gordok Tribute Chest",
+      "npc": 14353,
+      "loot": [
+        {
+          "item": 18538,
+          "name": "Treant's Bane"
+        },
+        {
+          "item": 18528,
+          "name": "Cyclone Spaulders"
+        },
+        {
+          "item": 18529,
+          "name": "Elemental Plate Girdle"
+        },
+        {
+          "item": 18500,
+          "name": "Tarnished Elven Ring"
+        },
+        {
+          "item": 18537,
+          "name": "Counterattack Lodestone"
+        },
+        {
+          "item": 18533,
+          "name": "Gordok Bracers of Power"
+        },
+        {
+          "item": 18495,
+          "name": "Redoubt Cloak"
+        },
+        {
+          "item": 18534,
+          "name": "Rod of the Ogre Magi"
+        },
+        {
+          "item": 18499,
+          "name": "Barrier Shield"
+        },
+        {
+          "item": 18532,
+          "name": "Mindsurge Robe"
+        },
+        {
+          "item": 18530,
+          "name": "Ogre Forged Hauberk"
+        },
+        {
+          "item": 18531,
+          "name": "Unyielding Maul"
+        },
+        {
+          "item": 18479,
+          "name": "Carrion Scorpid Helm"
+        },
+        {
+          "item": 18480,
+          "name": "Scarab Plate Helm"
+        },
+        {
+          "item": 18478,
+          "name": "Hyena Hide Jerkin"
+        },
+        {
+          "item": 18476,
+          "name": "Mud Stained Boots"
+        },
+        {
+          "item": 18475,
+          "name": "Oddly Magical Belt"
+        },
+        {
+          "item": 18482,
+          "name": "Ogre Toothpick Shooter"
+        },
+        {
+          "item": 18477,
+          "name": "Shaggy Leggings"
+        },
+        {
+          "item": 18481,
+          "name": "Skullcracking Mace"
+        },
+        {
+          "item": 18655,
+          "name": "Schematic: Major Recombobulator"
+        },
+        {
+          "item": 13446,
+          "name": "Major Healing Potion"
+        },
+        {
+          "item": 13444,
+          "name": "Major Mana Potion"
+        },
+        {
+          "item": 8766,
+          "name": "Morning Glory Dew"
+        },
+        {
+          "item": 8952,
+          "name": "Roasted Quail"
+        }
+      ]
     }
   ],
   "trash": [

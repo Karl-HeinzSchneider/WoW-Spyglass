@@ -13,6 +13,7 @@ Data:AddNames("enUS", "bosses", {
     [-250034] = "Tunnelweb Matriarch",
     [-247412] = "Mopes",
     [-14516] = "Death Knight Darkreaver",
+    [-14353] = "Gordok Tribute Chest",
     [-12876] = "Baron Aquanis",
     [-12237] = "Meshlok the Harvester",
     [-10899] = "Goraluk Anvilcrack",
