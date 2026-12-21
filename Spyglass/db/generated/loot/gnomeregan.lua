@@ -7,23 +7,6 @@ Data:AddBossLoot(2768, { -- Grubbis
     { 9445, 0.318 }, -- Grubbis Paws
     { 274043, 0.34 }, -- Irradiated Shield
     { 274042, 0.33 }, -- Skullduggery Belt
-    { 251350, 0.0052 }, -- Plans: Veteran's Chain Helm
-    { 251351, 0.0068 }, -- Plans: Guard's Chain Helm
-    { 251352, 0.006 }, -- Plans: Protector's Chain Helm
-    { 251353, 0.0068 }, -- Plans: Acolyte's Chain Helm
-    { 251354, 0.0068 }, -- Plans: Crusader's Chain Helm
-    { 252814, 0.0052 }, -- Pattern: Brawler's Leather Helm
-    { 252815, 0.004 }, -- Pattern: Trapper's Leather Helm
-    { 252816, 0.0036 }, -- Pattern: Defender's Leather Helm
-    { 252817, 0.0064 }, -- Pattern: Totemic Leather Helm
-    { 252818, 0.0044 }, -- Pattern: Stormrider's Leather Helm
-    { 252819, 0.0052 }, -- Pattern: Wisdom's Leather Helm
-    { 253976, 0.0056 }, -- Pattern: Filigreed Pristine Circlet
-    { 253978, 0.0044 }, -- Pattern: Filigreed Silky Circlet
-    { 253980, 0.0072 }, -- Pattern: Filigreed Flame Circlet
-    { 253982, 0.0056 }, -- Pattern: Filigreed Shadow Circlet
-    { 253984, 0.0028 }, -- Pattern: Filigreed Pearly Circlet
-    { 253986, 0.0056 }, -- Pattern: Filigreed Shining Circlet
 })
 
 Data:AddBossLoot(2769, { -- Viscous Fallout
