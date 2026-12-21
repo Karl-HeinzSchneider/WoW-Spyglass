@@ -243,6 +243,8 @@ Data:AddTrashLoot(230, {
     { 18654 }, -- Schematic: Gnomish Alarm-O-Bot
     { 16053 }, -- Schematic: Master Engineer's Goggles
     { 18661 }, -- Schematic: World Enlarger
+    { 15781 }, -- Pattern: Black Dragonscale Leggings
+    { 15770 }, -- Pattern: Black Dragonscale Shoulders
 })
 
 Data:AddQuests(230, {

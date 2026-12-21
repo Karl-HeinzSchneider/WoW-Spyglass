@@ -151,10 +151,12 @@ Data:AddTrashLoot(22901, {
     { 15775 }, -- Pattern: Volcanic Shoulders
     { 16250 }, -- Formula: Enchant Weapon - Superior Striking
     { 16244 }, -- Formula: Enchant Gloves - Greater Strength
+    { 15749 }, -- Pattern: Volcanic Breastplate
+    { 13494 }, -- Recipe: Greater Fire Protection Potion
 })
 
 Data:AddQuests(22901, {
-    { id = 4742, name = "Seal of Ascension", side = "Both", requiredLevel = 57, xp = 16200, objective = "Find the three gemstones of command: the Gemstone of Smolderthorn, Gemstone of Spirestone and Gemstone of Bloodaxe. Return them, along with the Unadorned Seal of Ascension, to Vaelan. The generals are War Master Voone of the Smolderthorn, Highlord Omokk of the Spirestone and Overlord Wyrmthalak of the Bloodaxe.", start = { description = "Vaelan (Scarshield Infiltrator), Lower Blackrock Spire" }, turnIn = { description = "Vaelan (Scarshield Infiltrator), Lower Blackrock Spire" }, items = {} },
+    { id = 4742, name = "Seal of Ascension", side = "Both", requiredLevel = 57, xp = 16200, objective = "Find the three gemstones of command: the Gemstone of Smolderthorn, Gemstone of Spirestone and Gemstone of Bloodaxe. Return them, along with the Unadorned Seal of Ascension, to Vaelan. The generals are War Master Voone of the Smolderthorn, Highlord Omokk of the Spirestone and Overlord Wyrmthalak of the Bloodaxe.", description = "Continue to the follow-up to receive the Seal of Ascension.", start = { description = "Vaelan (Scarshield Infiltrator), Lower Blackrock Spire" }, turnIn = { description = "Vaelan (Scarshield Infiltrator), Lower Blackrock Spire" }, items = {} },
     { id = 4981, name = "Operative Bijou", side = "Horde", requiredLevel = 55, xp = 11850, objective = "Travel to Blackrock Spire and find out what happened to Bijou.", followUps = { 4982 }, start = { description = "Kargath, Badlands", location = { 1418, 5.8, 47.4 }, npc = "Lexlort" }, turnIn = { description = "inside Lower Blackrock Spire", npc = "Bijou" }, items = {} },
     { id = 4982, name = "Bijou's Belongings", side = "Horde", requiredLevel = 55, xp = 11850, objective = "Find Bijou's Belongings and return them to her. You recall her mentioning that she stashed them on the bottom floor of the city.", description = "Then take Bijou's Reconnaissance Report to Lexlort in Kargath for the reward.", start = { description = "Lower Blackrock Spire", npc = "Bijou" }, turnIn = { description = "Lower Blackrock Spire", npc = "Bijou" }, items = {
         { 15858 }, -- Freewind Gloves

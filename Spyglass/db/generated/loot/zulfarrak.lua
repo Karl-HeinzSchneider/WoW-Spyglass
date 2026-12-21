@@ -113,6 +113,8 @@ Data:AddBossLoot(-10081, { -- Dustwraith
     { 12471, 0.376 }, -- Desertwalker Cane
     { 12469, 0.53 }, -- Mutilator
     { 251399 }, -- Plans: Sentinel's Boots
+    { 5616 }, -- Gutwrencher
+    { 2040 }, -- Troll Protector
 })
 
 Data:AddBossLoot(-7604, { -- Sergeant Bly
@@ -124,11 +126,15 @@ Data:AddBossLoot(-7604, { -- Sergeant Bly
     { 251399, 0.0039 }, -- Plans: Sentinel's Boots
     { 251400, 0.0039 }, -- Plans: Warder's Boots
     { 251402, 0.0013 }, -- Plans: Justicar's Boots
+    { 9480 }, -- Eyegouger
+    { 6440 }, -- Brainlash
+    { 9512 }, -- Blackmetal Cape
 })
 
 Data:AddBossLoot(-10080, { -- Sandarr Dunereaver
     { 274660, 0.438 }, -- Sandarr's Shoulders
     { 274659, 0.516 }, -- Bloodsand Belt
+    { 9512 }, -- Blackmetal Cape
 })
 
 Data:AddBossLoot(-7797, { -- Ruuzlu

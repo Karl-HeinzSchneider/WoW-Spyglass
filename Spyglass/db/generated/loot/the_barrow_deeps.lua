@@ -140,6 +140,7 @@ Data:AddBossLoot(3488, { -- Umbrinoth
     { 278986 }, -- Defiance Waistcord
     { 278990 }, -- Left Tusk of Umbrinoth
     { 280573 }, -- Right Tusk of Umbrinoth
+    { 278973 }, -- Warhide Vest
 })
 
 Data:AddTrashLoot(3052, {
