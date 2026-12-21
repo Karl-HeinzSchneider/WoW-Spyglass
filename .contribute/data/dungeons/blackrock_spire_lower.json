@@ -622,6 +622,14 @@
     {
       "item": 16244,
       "name": "Formula: Enchant Gloves - Greater Strength"
+    },
+    {
+      "item": 15749,
+      "name": "Pattern: Volcanic Breastplate"
+    },
+    {
+      "item": 13494,
+      "name": "Recipe: Greater Fire Protection Potion"
     }
   ],
   "quests": [4742, 4981, 4982, 5081, 4903, 4701, 4724, 4729, 4862, 4866, 4867, 5089, 4788]

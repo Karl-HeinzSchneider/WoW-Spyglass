@@ -175,6 +175,7 @@
       "requiredLevel": 57,
       "xp": 16200,
       "objective": "Find the three gemstones of command: the Gemstone of Smolderthorn, Gemstone of Spirestone and Gemstone of Bloodaxe. Return them, along with the Unadorned Seal of Ascension, to Vaelan. The generals are War Master Voone of the Smolderthorn, Highlord Omokk of the Spirestone and Overlord Wyrmthalak of the Bloodaxe.",
+      "description": "Continue to the follow-up to receive the Seal of Ascension.",
       "start": {
         "description": "Vaelan (Scarshield Infiltrator), Lower Blackrock Spire"
       },

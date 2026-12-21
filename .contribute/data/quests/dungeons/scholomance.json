@@ -387,7 +387,7 @@
       "requiredLevel": 60,
       "xp": 19900,
       "objective": "Use the Divination Scryer in the heart of the Great Ossuary's basement in the Scholomance. Doing so will bring forth the spirits you must judge. Defeating these spirits will summon forth Death Knight Darkreaver. Defeat him and reclaim the lost soul of the fallen charger. Give the Charger's Redeemed Soul and the Blessed Enchanted Barding to Darkreaver's Fallen Charger.",
-      "description": "Paladin charger quest. Clear Rattlegore's basement in the Great Ossuary, use the Divination Scryer and defeat the spirits and Death Knight Darkreaver.",
+      "description": "Paladin charger quest. Clear Rattlegore's basement in the Great Ossuary, use the Divination Scryer and defeat the spirits and Death Knight Darkreaver. Completing this quest teaches Summon Charger.",
       "requires": [7646],
       "start": {
         "npc": "Lord Grayson Shadowbreaker",
@@ -819,6 +819,242 @@
           "name": "Skeleton Key"
         }
       ]
+    },
+    {
+      "id": 97174,
+      "name": "A Worthy Endeavor",
+      "side": "Horde",
+      "class": "Paladin",
+      "requiredLevel": 60,
+      "objective": "Speak with Danitha Morr at Bandarion Keep in Tirisfal Glades.",
+      "start": {
+        "description": "Your paladin trainer"
+      },
+      "turnIn": {
+        "npc": "Danitha Morr",
+        "location": [1420, 22, 44.6],
+        "description": "Bandarion Keep, Tirisfal Glades"
+      },
+      "items": []
+    },
+    {
+      "id": 97175,
+      "name": "Due Sacrifice",
+      "side": "Horde",
+      "class": "Paladin",
+      "requiredLevel": 60,
+      "objective": "Travel to Orgrimmar and get High Priest Zayus's Exorcism Censer. You will need to make a donation of 150 gold in order to secure it.",
+      "requires": [97174],
+      "start": {
+        "npc": "Danitha Morr",
+        "location": [1420, 22, 44.6],
+        "description": "Bandarion Keep, Tirisfal Glades"
+      },
+      "turnIn": {
+        "npc": "Zayus",
+        "location": [1454, 35.5, 87.4],
+        "description": "Orgrimmar"
+      },
+      "items": []
+    },
+    {
+      "id": 97177,
+      "name": "Acts of Mercy",
+      "side": "Horde",
+      "class": "Paladin",
+      "requiredLevel": 60,
+      "objective": "Return the Exorcism Censer to Danitha Morr at Bandarion Keep in Tirisfal Glades.",
+      "requires": [97175],
+      "start": {
+        "npc": "Zayus",
+        "location": [1454, 35.5, 87.4],
+        "description": "Orgrimmar"
+      },
+      "turnIn": {
+        "npc": "Danitha Morr",
+        "location": [1420, 22, 44.6],
+        "description": "Bandarion Keep, Tirisfal Glades"
+      },
+      "items": []
+    },
+    {
+      "id": 97176,
+      "name": "Exorcising Terrordale",
+      "side": "Horde",
+      "class": "Paladin",
+      "requiredLevel": 60,
+      "objective": "Use the Exorcism Censer to drive out the tormented spirits in Terrordale. When you have destroyed 25 Terrordale Spirits, return to Danitha Morr at Bandarion Keep in Tirisfal Glades.",
+      "requires": [97177],
+      "start": {
+        "npc": "Danitha Morr",
+        "location": [1420, 22, 44.6],
+        "description": "Bandarion Keep, Tirisfal Glades"
+      },
+      "turnIn": {
+        "npc": "Danitha Morr",
+        "location": [1420, 22, 44.6],
+        "description": "Bandarion Keep, Tirisfal Glades"
+      },
+      "items": []
+    },
+    {
+      "id": 97178,
+      "name": "Ott of Tarren Mill",
+      "side": "Horde",
+      "class": "Paladin",
+      "requiredLevel": 60,
+      "objective": "Speak with Ott at the village of Tarren Mill in the Hillsbrad Foothills.",
+      "requires": [97176],
+      "start": {
+        "npc": "Danitha Morr",
+        "location": [1420, 22, 44.6],
+        "description": "Bandarion Keep, Tirisfal Glades"
+      },
+      "turnIn": {
+        "npc": "Ott",
+        "location": [1424, 60.4, 26.2],
+        "description": "Tarren Mill, Hillsbrad Foothills"
+      },
+      "items": []
+    },
+    {
+      "id": 97179,
+      "name": "Collection of Goods",
+      "side": "Horde",
+      "class": "Paladin",
+      "requiredLevel": 60,
+      "objective": "Bring 40 Runecloth, 6 Arcanite Bars, 10 Arthas' Tears, 5 Stratholme Holy Water vials, and 150 gold to Ott in Hillsbrad Foothills.",
+      "requires": [97178],
+      "start": {
+        "npc": "Ott",
+        "location": [1424, 60.4, 26.2],
+        "description": "Tarren Mill, Hillsbrad Foothills"
+      },
+      "turnIn": {
+        "npc": "Ott",
+        "location": [1424, 60.4, 26.2],
+        "description": "Tarren Mill, Hillsbrad Foothills"
+      },
+      "items": []
+    },
+    {
+      "id": 97180,
+      "name": "Ott's Finest Work",
+      "side": "Horde",
+      "class": "Paladin",
+      "requiredLevel": 60,
+      "objective": "Take the Arcanite Barding to Danitha Morr at Bandarion Keep for inspection.",
+      "requires": [97179],
+      "start": {
+        "npc": "Ott",
+        "location": [1424, 60.4, 26.2],
+        "description": "Tarren Mill, Hillsbrad Foothills"
+      },
+      "turnIn": {
+        "npc": "Danitha Morr",
+        "location": [1420, 22, 44.6],
+        "description": "Bandarion Keep, Tirisfal Glades"
+      },
+      "items": []
+    },
+    {
+      "id": 97186,
+      "name": "Manna-Enriched Horse Feed",
+      "side": "Horde",
+      "class": "Paladin",
+      "requiredLevel": 60,
+      "objective": "Retrieve 20 Enriched Manna Biscuits for Nathanos Blightcaller in Eastern Plaguelands. The Argent Dawn is known as the sole purveyor of the biscuits. You'll also need to provide Blightcaller with 50 gold for his time.",
+      "requires": [97180],
+      "start": {
+        "npc": "Nathanos Blightcaller",
+        "location": [1423, 26.6, 74.8],
+        "description": "Eastern Plaguelands"
+      },
+      "turnIn": {
+        "npc": "Nathanos Blightcaller",
+        "location": [1423, 26.6, 74.8],
+        "description": "Eastern Plaguelands"
+      },
+      "items": []
+    },
+    {
+      "id": 97182,
+      "name": "An Offering of Vengeance",
+      "side": "Horde",
+      "class": "Paladin",
+      "requiredLevel": 60,
+      "objective": "Acquire special horse feed used for feeding a spirit horse. Nathanos Blightcaller in Eastern Plaguelands may be able to provide such a feed. Travel to the Dire Maul in Feralas and slay Tendris Warpwood. Doing so will free the Ancient Equine Spirit. Feed it the special horse feed to soothe it. Lastly, give it the Arcanite Barding and hope that it is willing to provide the needed blessing.",
+      "requires": [97186],
+      "start": {
+        "npc": "Danitha Morr",
+        "location": [1420, 22, 44.6],
+        "description": "Bandarion Keep, Tirisfal Glades"
+      },
+      "turnIn": {
+        "npc": "Ancient Equine Spirit",
+        "description": "Dire Maul"
+      },
+      "items": []
+    },
+    {
+      "id": 97183,
+      "name": "Blessed Arcanite Barding",
+      "side": "Horde",
+      "class": "Paladin",
+      "requiredLevel": 60,
+      "objective": "Return with the Blessed Arcanite Barding to Danitha Morr at Bandarion Keep in Tirisfal Glades.",
+      "requires": [97182],
+      "start": {
+        "npc": "Ancient Equine Spirit",
+        "description": "Dire Maul"
+      },
+      "turnIn": {
+        "npc": "Danitha Morr",
+        "location": [1420, 22, 44.6],
+        "description": "Bandarion Keep, Tirisfal Glades"
+      },
+      "items": []
+    },
+    {
+      "id": 97184,
+      "name": "The Divination Scryer",
+      "side": "Horde",
+      "class": "Paladin",
+      "requiredLevel": 60,
+      "objective": "Bring an Azerothian Diamond and a Pristine Black Diamond to Danitha Morr at Bandarion Keep in Tirisfal Glades.",
+      "requires": [97183],
+      "start": {
+        "npc": "Danitha Morr",
+        "location": [1420, 22, 44.6],
+        "description": "Bandarion Keep, Tirisfal Glades"
+      },
+      "turnIn": {
+        "npc": "Danitha Morr",
+        "location": [1420, 22, 44.6],
+        "description": "Bandarion Keep, Tirisfal Glades"
+      },
+      "items": []
+    },
+    {
+      "id": 97185,
+      "name": "Justice and Retribution",
+      "side": "Horde",
+      "class": "Paladin",
+      "requiredLevel": 60,
+      "xp": 19900,
+      "objective": "Use the Divination Scryer in the heart of the Great Ossuary's basement in the Scholomance. Doing so will bring forth the spirits you must judge. Defeating these spirits will summon forth Death Knight Darkreaver. Defeat him and reclaim the lost soul of the fallen charger. Give the Spirit of Retribution and the Blessed Enchanted Barding to Darkreaver's Fallen Charger.",
+      "description": "Use the Divination Scryer in the Great Ossuary basement to summon Death Knight Darkreaver. Completing this quest teaches Summon Forsaken Charger.",
+      "requires": [97184],
+      "start": {
+        "npc": "Danitha Morr",
+        "location": [1420, 22, 44.6],
+        "description": "Bandarion Keep, Tirisfal Glades"
+      },
+      "turnIn": {
+        "npc": "Darkreaver's Fallen Charger",
+        "description": "Scholomance"
+      },
+      "items": []
     }
   ]
 }

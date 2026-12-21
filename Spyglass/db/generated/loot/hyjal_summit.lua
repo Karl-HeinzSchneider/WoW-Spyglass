@@ -191,7 +191,6 @@ Data:AddBossLoot(3345, { -- Gharalis the Abyssal
     { 279491 }, -- Stagspeaker Sash
     { 278545 }, -- Dawnbloom Bracers
     { 279492 }, -- Boots of Gentle Rain
-    { 278441 }, -- Dreamless Sky Epaulets
 })
 
 Data:AddBossLoot(3346, { -- Kathris the Haunted

@@ -63,7 +63,7 @@
       "requiredLevel": 53,
       "xp": 6000,
       "objective": "Bring an Enchanted Thorium Bar, 5 Crystal Restore, and a Vial of Dire Water to Aurora Skycaller near the Northpass Tower in Eastern Plaguelands.",
-      "description": "Fill her vial at the dire pool along Eldreth Row in Dire Maul West; also bring 1 Enchanted Thorium Bar and 5 Crystal Restore.\n\nOptional introductory quest:",
+      "description": "Fill Aurora's vial at the dire pool along Eldreth Row in Dire Maul West. Make five Crystal Restores at the Northern Crystal Pylon in Un'Goro Crater and bring one Enchanted Thorium Bar.",
       "requires": [5246],
       "start": {
         "npc": "Aurora Skycaller",
@@ -313,7 +313,7 @@
       "requiredLevel": 60,
       "xp": 13200,
       "objective": "Read Mor'zul's Instructions. Summon a Xorothian Dreadsteed, defeat it, then bind its spirit to you.",
-      "description": "Warlock dreadsteed quest. After Immol'thar dies, run the ritual in his prison with J'eevee's Jar, the Black Lodestone and the Xorothian Glyphs. Bring Soul Shards.",
+      "description": "Warlock dreadsteed quest. After Immol'thar dies, run the ritual in his prison with J'eevee's Jar, the Black Lodestone and the Xorothian Glyphs. Bring Soul Shards. Completing this quest teaches Summon Dreadsteed.",
       "requires": [7630],
       "start": {
         "npc": "Mor'zul Bloodbringer",

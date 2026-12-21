@@ -879,6 +879,7 @@
       "requiredLevel": 37,
       "xp": 1850,
       "objective": "Deliver the Necklace and Gem Salvage to Dran Droffers in Orgrimmar.",
+      "description": "Jarkal gives you the Necklace and Gem Salvage when you accept the quest.",
       "requires": [2339],
       "followUps": [2341],
       "start": {

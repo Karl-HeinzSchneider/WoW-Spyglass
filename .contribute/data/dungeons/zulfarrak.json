@@ -498,6 +498,14 @@
         {
           "item": 251399,
           "name": "Plans: Sentinel's Boots"
+        },
+        {
+          "item": 5616,
+          "name": "Gutwrencher"
+        },
+        {
+          "item": 2040,
+          "name": "Troll Protector"
         }
       ]
     },
@@ -547,6 +555,18 @@
           "item": 251402,
           "name": "Plans: Justicar's Boots",
           "chance": 0.0013
+        },
+        {
+          "item": 9480,
+          "name": "Eyegouger"
+        },
+        {
+          "item": 6440,
+          "name": "Brainlash"
+        },
+        {
+          "item": 9512,
+          "name": "Blackmetal Cape"
         }
       ]
     },
@@ -566,6 +586,10 @@
           "item": 274659,
           "name": "Bloodsand Belt",
           "chance": 0.516
+        },
+        {
+          "item": 9512,
+          "name": "Blackmetal Cape"
         }
       ]
     },
