@@ -2,7 +2,7 @@ import { type Config, FALLBACK_LOCALE } from "./config.js";
 import type { CuratedFile } from "./curated.js";
 import { type ScannedItem, loadScannedItems } from "./items.js";
 import { type Recipe, type SkillLine, type TradeSkillCategory, linkRecipeItems, loadRecipes } from "./recipes.js";
-import { fetchTable, int } from "./wago.js";
+import { fetchTable, int, type Table } from "./wago.js";
 
 /**
  * Everything the generator draws on: instances, encounters and profession recipes from the game
@@ -80,11 +80,46 @@ const INSTANCE_TYPES: Record<string, InstanceType> = { "1": "dungeon", "2": "rai
 /**
  * One encounter set per map. A few maps (Blackfathom Deeps, Gnomeregan, Sunken Temple) also carry
  * other versions' sets for the same bosses (Season of Discovery raids, a second 5-player set); this
- * client has one version of each dungeon, the normal 5-player one. Per map, only the encounters of
- * the first difficulty in this list that the map has are kept: 0 = none (every other map),
- * 1 = Normal 5-player, 201 = Normal 5-player on a map without a difficulty-1 set (Gnomeregan).
+ * A map's default roster comes from its first matching difficulty. Confirmed curated encounters
+ * can supplement that roster when the client splits normal bosses across difficulty values.
  */
 const ENCOUNTER_DIFFICULTIES = [0, 1, 201];
+
+export function selectEncounters(rows: Table, curated: CuratedFile[]): Map<number, Encounter> {
+  const difficulties = new Map<number, Set<number>>();
+  const curatedMaps = new Map<number, number>();
+  for (const { folder, data } of curated) {
+    if (folder === "dungeon") {
+      for (const boss of data.encounters) curatedMaps.set(boss.id, data.map);
+    }
+  }
+  const curatedNames = new Map<number, Set<string>>();
+  for (const row of rows) {
+    const mapID = int(row.MapID);
+    const difficulty = int(row.DifficultyID);
+    const values = difficulties.get(mapID) ?? new Set<number>();
+    values.add(difficulty);
+    difficulties.set(mapID, values);
+    if (row.Name_lang && curatedMaps.get(int(row.ID)) === mapID && ENCOUNTER_DIFFICULTIES.includes(difficulty)) {
+      const names = curatedNames.get(mapID) ?? new Set<string>();
+      names.add(row.Name_lang);
+      curatedNames.set(mapID, names);
+    }
+  }
+  const encounters = new Map<number, Encounter>();
+  for (const row of rows) {
+    const id = int(row.ID);
+    const mapID = int(row.MapID);
+    const difficulty = int(row.DifficultyID);
+    const preferred = ENCOUNTER_DIFFICULTIES.find((value) => difficulties.get(mapID)!.has(value));
+    const isCurated = curatedMaps.get(id) === mapID && ENCOUNTER_DIFFICULTIES.includes(difficulty);
+    if (!isCurated && preferred !== undefined) {
+      if (difficulty !== preferred || (row.Name_lang && curatedNames.get(mapID)?.has(row.Name_lang))) continue;
+    }
+    encounters.set(id, { id, mapID, order: int(row.OrderIndex) });
+  }
+  return encounters;
+}
 
 export async function loadReference(
   config: Config,
@@ -109,27 +144,14 @@ export async function loadReference(
   }
 
   // Encounters first: an instance is a map that has at least one (weeds out unused maps).
-  const difficulties = new Map<number, Set<number>>(); // map -> difficulty ids of its encounters
-  for (const row of dungeonEncounters) {
-    const mapID = int(row.MapID);
-    const set = difficulties.get(mapID) ?? new Set<number>();
-    set.add(int(row.DifficultyID));
-    difficulties.set(mapID, set);
-  }
-  const encounters = new Map<number, Encounter>();
-  for (const row of dungeonEncounters) {
-    const id = int(row.ID);
-    const mapID = int(row.MapID);
-    const keep = ENCOUNTER_DIFFICULTIES.find((d) => difficulties.get(mapID)!.has(d));
-    if (keep !== undefined && int(row.DifficultyID) !== keep) continue;
-    encounters.set(id, { id, mapID, order: int(row.OrderIndex) });
-  }
+  const encounters = selectEncounters(dungeonEncounters, curated);
+  const mapsWithEncounters = new Set(dungeonEncounters.map((row) => int(row.MapID)));
 
   // Completion achievements can supply encounter IDs for raids whose DungeonEncounter rows are absent.
   const raidMaps = new Set(maps.filter((row) => row.InstanceType === "2").map((row) => int(row.ID)));
   const achievementNames = new Map<number, string>();
   for (const { folder, data } of curated) {
-    if (folder !== "raid" || !data.achievement || !raidMaps.has(data.map) || difficulties.has(data.map)) continue;
+    if (folder !== "raid" || !data.achievement || !raidMaps.has(data.map) || mapsWithEncounters.has(data.map)) continue;
     for (const [order, boss] of (data.encounters ?? []).entries()) {
       if (!Number.isInteger(boss.id) || boss.id <= 0 || !boss.name || encounters.has(boss.id)) continue;
       encounters.set(boss.id, { id: boss.id, mapID: data.map, order });

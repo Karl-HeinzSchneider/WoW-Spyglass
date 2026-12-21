@@ -124,7 +124,7 @@ Data:AddBossLoot(-9718, { -- Ghok Bashguud
     { 13198, 0.292 }, -- Hurd Smasher
 })
 
-Data:AddBossLoot(-16080, { -- Mor Grayhoof
+Data:AddBossLoot(3761, { -- Mor Grayhoof
     { 22306 }, -- Ironweave Belt
     { 22319 }, -- Tome of Divine Right
     { 22322 }, -- The Jaw Breaker

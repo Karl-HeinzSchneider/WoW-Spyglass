@@ -29,6 +29,14 @@ Data:AddBossLoot(549, { -- Ironaya
     { 274484, 0.114 }, -- Axe of Inevitable Ruin
 })
 
+Data:AddBossLoot(1887, { -- Obsidian Sentinel
+    { 274430 }, -- Rock Sentinel Slicer
+    { 274428 }, -- Dark Golem Breastplate
+    { 274425 }, -- White Obsidian Wand
+    { 274485 }, -- Axe of Lingering Dread
+    { 251400 }, -- Plans: Warder's Boots
+})
+
 Data:AddBossLoot(551, { -- Ancient Stone Keeper
     { 9410, 0.302 }, -- Cragfists
     { 9411, 0.324 }, -- Rockshard Pauldrons

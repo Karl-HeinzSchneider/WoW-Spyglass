@@ -182,6 +182,7 @@ Data:AddNames("itIT", "bosses", {
     [2758] = "Hamhock",
     [2759] = "Dextren Ward",
     [2760] = "Bazil Thredd",
+    [2768] = "Grubbis",
     [2769] = "Viscous Fallout",
     [2770] = "Electrocutioner 6000",
     [2771] = "Crowd Pummeler 9-60",

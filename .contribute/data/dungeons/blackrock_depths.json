@@ -259,7 +259,7 @@
       ]
     },
     {
-      "id": -16059,
+      "id": 3758,
       "name": "Theldren",
       "npc": 16059,
       "level": 60,
@@ -354,11 +354,6 @@
     {
       "id": 230,
       "name": "Ring of Law",
-      "loot": []
-    },
-    {
-      "id": 3758,
-      "name": "Theldren",
       "loot": []
     },
     {

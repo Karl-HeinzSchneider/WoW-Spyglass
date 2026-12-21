@@ -182,6 +182,7 @@ Data:AddNames("frFR", "bosses", {
     [2758] = "Hamhock",
     [2759] = "Dextren Ward",
     [2760] = "Bazil Thredd",
+    [2768] = "Grubbis",
     [2769] = "Retombée visqueuse",
     [2770] = "Électrocuteur 6000",
     [2771] = "Disperseur de foule 9-60",
