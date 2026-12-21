@@ -112,7 +112,8 @@ they are imported.
 
 ### Recorded in game
 
-The scraper also records loot: every item seen dropping that the database lacks, and per boss
+Enable **Automatically collect mob drops** in **Settings > AddOns > Spyglass Scraper** to record
+loot for export. The scraper records every item seen dropping that the database lacks, and per boss
 (`ENCOUNTER_END`) how often you killed it and which items were seen dropping (your own loot
 windows and the group's rolls). `npm run import -- --loot` turns that into loot rows in the boss's instance
 file, creating the file when needed, and prints what it saw as `seen/kills`. It never changes

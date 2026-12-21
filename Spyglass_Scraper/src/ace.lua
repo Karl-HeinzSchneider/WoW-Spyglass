@@ -15,8 +15,18 @@ local addon = {}
 LibStub("AceAddon-3.0"):NewAddon(addon, appName, "AceEvent-3.0")
 app.addon = addon
 
+---@param global SpyglassScraper.DB.Global
+local function clearLegacyLoot(global)
+    if (global.dbVersion or 1) < 2 then
+        -- Earlier versions could attribute unrelated loot to a recently killed boss.
+        global.discovered.loot = {}
+        global.dbVersion = 2
+    end
+end
+
 function addon:OnInitialize()
     local db = LibStub("AceDB-3.0"):New("SpyglassScraperDB", app.dbDefaults, true) --[[@as SpyglassScraper.DB]]
+    clearLegacyLoot(db.global)
     self.db = db
     app.db = db
 
@@ -30,7 +40,7 @@ function addon:OnInitialize()
                 order = 10,
                 width = "full",
                 name = "Automatically collect mob drops",
-                desc = "Record new items from loot and group rolls, and track boss kills and drops.",
+                desc = "Record new items from loot and group rolls, and track boss kills and drops for export.",
                 get = function()
                     return db.global.collectLoot
                 end,

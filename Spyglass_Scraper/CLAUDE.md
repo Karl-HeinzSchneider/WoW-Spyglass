@@ -19,7 +19,7 @@ read it before changing this addon. The contributor workflow it feeds is in
   (its `---@field`s are here, not in `types.lua`), stores `app.api`, `app.coreAPIVersion`, and
   `app.log`, a tiny logger whose `chat` / `info` / `debug` forward to `Spyglass.Log` /
   `Spyglass.LogAt`, so output shares the core's prefix and level setting.
-- `src/db.lua` — `app.dbDefaults` for AceDB: `global.dbVersion`,
+- `src/db.lua` — `app.dbDefaults` for AceDB: `global.collectLoot` (defaults off),
   `global.discovered = { build?, locale?, items = { [id] = DiscoveredItem }, loot = { [encounterID] = { id, kills, items = { [itemID] = count } } } }`,
   `global.discovered.trainers = { [npcID] = trainer snapshot }`, `global.scan = { next?, to?, limit?, batch? }`
   (progress that survives `/reload`). The Lua classes
@@ -27,7 +27,8 @@ read it before changing this addon. The contributor workflow it feeds is in
   `src/discovered.ts` reads.
 - `src/json.lua` — `app.json.encode`, a minimal encoder for `/sg export` (objects only, no arrays).
 - `src/ace.lua` — `app.addon`, the AceAddon object (AceEvent). `OnInitialize` opens
-  `SpyglassScraperDB`; `OnEnable` registers `scan`, `export`, `levels`, `trainer` and `portrait` through
+  `SpyglassScraperDB` and clears legacy boss loot once using `global.dbVersion`.
+  `OnEnable` registers `scan`, `export`, `levels`, `trainer` and `portrait` through
   `Spyglass:RegisterCommand`, `OnDisable` unregisters them. The handlers are stored on the
   object so unregistering matches.
 - `src/discovery.lua` — `app.discovery`, the Ace module doing the scanning, loot observation and
@@ -43,8 +44,8 @@ read it before changing this addon. The contributor workflow it feeds is in
 ## Conventions
 
 - Everything user-facing goes through `log:chat`; diagnostics through `log:info`/`log:debug`.
-- Never touch `SpyglassDB`; never require a core private. There is no migration code and no
-  legacy SavedVariables layout to support: nobody used the addon before the scraper split.
+- Never touch `SpyglassDB`; never require a core private. Boss loot observations are for contributor
+  exports. The startup cleanup preserves item scans, trainer snapshots and scan progress.
 - Globals: only `SpyglassScraperDB` and the XML-required `SpyglassScraper…` mixins/frames.
 - When the recorded shape changes, change `src/db.lua`'s classes, `src/discovered.ts`'s
   `normalize`, and the `ScannedItem` fields in `src/items.ts` together.

@@ -69,9 +69,9 @@ local _, app = ...
 ---@field batch? integer
 
 ---@class SpyglassScraper.DB.Global
+---@field dbVersion? integer # migration marker, absent in older SavedVariables
 local global = {
-    dbVersion = 1,
-    collectLoot = true,
+    collectLoot = false,
     ---@type SpyglassScraper.Discovered
     discovered = {
         items = {},

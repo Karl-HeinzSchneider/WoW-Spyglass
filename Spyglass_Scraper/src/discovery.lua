@@ -8,13 +8,13 @@ local ITEM = Data.ITEM
 
 -- Learns from the game what the shipped database doesn't have yet. WoW Forever's items are
 -- server-side, so no data export describes them; the client does, once it has fetched an item.
--- Two ways in, both recorded in `SpyglassScraperDB.global.discovered` and merged into Spyglass.Data:
+-- Two ways to record items in `SpyglassScraperDB.global.discovered` and merge them into Spyglass.Data:
 --
 --   /sg scan   asks the server about id ranges and records every item that exists — the way
 --              the shipped item database is built (.contribute/data/items/*.json via `npm run import`)
---   loot       any item dropping in front of us that the DB lacks, plus per boss how often it
---              was killed and which items were seen dropping (curated into the loot files)
+--   loot       any item dropping in front of us that the DB lacks, when collection is enabled
 --
+-- Boss kill and drop observations are saved separately for contributor exports.
 -- A record holds everything C_Item.GetItemInfo and C_Item.GetItemStats return, in the client's
 -- locale (`discovered.locale`).
 --
@@ -154,18 +154,6 @@ local function rowEquals(row, record)
     return true
 end
 
----@param bossID integer
----@param itemID integer
----@return boolean
-local function listed(bossID, itemID)
-    for _, row in ipairs(Data:GetBossLoot(bossID)) do
-        if row[1] == itemID then
-            return true
-        end
-    end
-    return false
-end
-
 -- Runs after addon:OnInitialize, so app.db is available.
 function module:OnInitialize()
     self.pendingItems = {}
@@ -220,7 +208,7 @@ function module:LootEntry(encounterID)
     return entry
 end
 
--- Pushes everything recorded so far into the DB. A record the shipped database states exactly
+-- Pushes recorded item metadata into the DB. A record the shipped database states exactly
 -- (it has been imported and generated since) is dropped; a differing one wins over the shipped
 -- row, since it is the newer observation.
 function module:MergeIntoData()
@@ -241,20 +229,7 @@ function module:MergeIntoData()
         Data:AddItems(rows)
         Data:AddNames(d.locale or GetLocale(), "items", names)
     end
-    local drops = 0
-    for bossID, entry in pairs(d.loot) do
-        local missing = {}
-        for itemID in pairs(entry.items) do
-            if not listed(bossID, itemID) then
-                missing[#missing + 1] = { itemID }
-            end
-        end
-        if #missing > 0 then
-            Data:AddBossLoot(bossID, missing)
-            drops = drops + #missing
-        end
-    end
-    log:debug("Discovered data merged: %d item(s), %d drop(s)", count, drops)
+    log:debug("Discovered data merged: %d item(s)", count)
 end
 
 -- Item records not exported yet.
@@ -363,9 +338,6 @@ function module:Attribute(itemID, guid)
     kill.seen[itemID] = true
     local entry = self:LootEntry(kill.id)
     entry.items[itemID] = (entry.items[itemID] or 0) + 1
-    if not listed(kill.id, itemID) then
-        Data:AddBossLoot(kill.id, { { itemID } })
-    end
     log:debug("Drop recorded: item %d from encounter %d (%d/%d)", itemID, kill.id, entry.items[itemID], entry.kills)
 end
 
