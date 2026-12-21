@@ -4,7 +4,32 @@ import { Checker, type CuratedFile, serialize, validate } from "../../src/curate
 import { type Config } from "../../src/config.js";
 import { build } from "../../src/generate.js";
 import { type CuratedQuest, type QuestFile, serializeQuests, validateQuests } from "../../src/quests.js";
-import { type Reference } from "../../src/reference.js";
+import { selectEncounters, type Reference } from "../../src/reference.js";
+
+test("curated Gnomeregan encounters can span normal difficulties without picking up raid variants", () => {
+  const encounter = (id: number, name: string, difficulty: number) => ({
+    ID: String(id),
+    MapID: "90",
+    Name_lang: name,
+    DifficultyID: String(difficulty),
+    OrderIndex: String(id === 2768 ? 0 : 1000),
+  });
+  const rows = [
+    encounter(2768, "Grubbis", 1),
+    encounter(2769, "Viscous Fallout", 0),
+    encounter(2925, "Grubbis", 198),
+    encounter(2935, "Mechanical Menagerie", 198),
+    encounter(5000, "Grubbis", 0),
+  ];
+  const curated = dungeonFile({
+    map: 90,
+    encounters: [
+      { id: 2768, name: "Grubbis", loot: [] },
+      { id: 2925, name: "Grubbis", loot: [] },
+    ],
+  });
+  assert.deepEqual([...selectEncounters(rows, [curated]).keys()], [2768, 2769]);
+});
 
 /** A one-boss dungeon file; `data` is spread over the defaults so a test only states what it cares about. */
 function dungeonFile(data: Partial<CuratedFile["data"]> = {}): CuratedFile {

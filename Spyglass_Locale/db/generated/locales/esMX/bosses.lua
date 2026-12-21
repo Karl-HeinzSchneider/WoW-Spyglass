@@ -182,6 +182,7 @@ Data:AddNames("esMX", "bosses", {
     [2758] = "Hamhock",
     [2759] = "Dextren Ward",
     [2760] = "Bazil Thredd",
+    [2768] = "Grubbis",
     [2769] = "Radiactivo viscoso",
     [2770] = "Electrocutor 6000",
     [2771] = "Golpeamasa 9-60",

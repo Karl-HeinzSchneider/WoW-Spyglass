@@ -122,7 +122,28 @@
       "portrait": "Interface\\EncounterJournal\\UI-EJ-BOSS-Obsidian Sentinel",
       "npc": 7023,
       "level": 42,
-      "loot": []
+      "loot": [
+        {
+          "item": 274430,
+          "name": "Rock Sentinel Slicer"
+        },
+        {
+          "item": 274428,
+          "name": "Dark Golem Breastplate"
+        },
+        {
+          "item": 274425,
+          "name": "White Obsidian Wand"
+        },
+        {
+          "item": 274485,
+          "name": "Axe of Lingering Dread"
+        },
+        {
+          "item": 251400,
+          "name": "Plans: Warder's Boots"
+        }
+      ]
     },
     {
       "id": 551,

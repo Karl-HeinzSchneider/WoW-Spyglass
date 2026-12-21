@@ -177,8 +177,9 @@ Data:AddInstance(90, {
     background = "Interface\\GLUES\\LOADINGSCREENS\\LoadScreenGnomeregan",
     backgroundCoords = { 0, 1, 0.305, 0.695 },
     entrance = { 1426, 24, 40 },
-    bosses = { 2769, 2770, 2771, 2772, -6228 },
+    bosses = { 2768, 2769, 2770, 2771, 2772, -6228 },
 })
+Data:AddBoss(2768, { instanceID = 90, order = 0, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Grubbis", level = 32 }) -- Grubbis
 Data:AddBoss(2769, { instanceID = 90, order = 1000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Viscous Fallout", level = 30 }) -- Viscous Fallout
 Data:AddBoss(2770, { instanceID = 90, order = 2000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Electrocutioner 6000", level = 32 }) -- Electrocutioner 6000
 Data:AddBoss(2771, { instanceID = 90, order = 3000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Crowd Pummeler 9-60", level = 32 }) -- Crowd Pummeler 9-60
@@ -351,7 +352,7 @@ Data:AddInstance(22901, {
     background = "Interface\\GLUES\\LOADINGSCREENS\\LoadScreenBlackrockSpire",
     backgroundCoords = { 0, 1, 0.305, 0.695 },
     entrance = { 1428, 29, 38 },
-    bosses = { 267, 268, 269, 270, 271, 272, 274, 273, 275, -9219, -9218, -9217, -10376, -9596, -9718, -16080, -10263 },
+    bosses = { 267, 268, 269, 270, 271, 272, 274, 273, 275, -9219, -9218, -9217, -10376, -9596, -9718, 3761, -10263 },
 })
 Data:AddBoss(267, { instanceID = 22901, order = 0, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Highlord Omokk", level = 59 }) -- Highlord Omokk
 Data:AddBoss(268, { instanceID = 22901, order = 1000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Shadow Hunter Voshgajin", level = 58 }) -- Shadow Hunter Vosh'gajin
@@ -368,7 +369,7 @@ Data:AddBoss(-9217, { instanceID = 22901, portrait = "Interface\\AddOns\\Spyglas
 Data:AddBoss(-10376, { instanceID = 22901, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\crystal_fang.blp", displayID = 9755, level = 60 }) -- Crystal Fang
 Data:AddBoss(-9596, { instanceID = 22901, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\bannok_grimaxe.blp", displayID = 9668, level = 59 }) -- Bannok Grimaxe
 Data:AddBoss(-9718, { instanceID = 22901, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\ghok_bashguud.blp", displayID = 11809, level = 59 }) -- Ghok Bashguud
-Data:AddBoss(-16080, { instanceID = 22901 }) -- Mor Grayhoof
+Data:AddBoss(3761, { instanceID = 22901, order = 14000 }) -- Mor Grayhoof
 Data:AddBoss(-10263, { instanceID = 22901 }) -- Burning Felguard
 
 -- Blackrock Spire: Upper
@@ -407,7 +408,7 @@ Data:AddInstance(230, {
     background = "Interface\\GLUES\\LOADINGSCREENS\\LoadScreenBlackrockDepths",
     backgroundCoords = { 0, 1, 0.305, 0.695 },
     entrance = { 1428, 29, 38 },
-    bosses = { 227, -9027, -9028, -9029, -9030, -9031, -9032, -8923, -16059, 228, 229, 230, 3758, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 2791, 242, 243, 244, 2789, 2790 },
+    bosses = { 227, -9027, -9028, -9029, -9030, -9031, -9032, -8923, 3758, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 2791, 242, 243, 244, 2789, 2790 },
 })
 Data:AddBoss(227, { instanceID = 230, order = 0, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-High Interrogator Gerstahn", level = 52 }) -- High Interrogator Gerstahn
 Data:AddBoss(-9027, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\gorosh_the_dervish.blp", displayID = 8760, level = 56 }) -- Gorosh the Dervish
@@ -417,11 +418,10 @@ Data:AddBoss(-9030, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\
 Data:AddBoss(-9031, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\anubshiah.blp", displayID = 3004, level = 54 }) -- Anub'shiah
 Data:AddBoss(-9032, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\hedrum_the_creeper.blp", displayID = 8271, level = 53 }) -- Hedrum the Creeper
 Data:AddBoss(-8923, { instanceID = 230, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\panzor_the_invincible.blp", displayID = 8270, level = 57 }) -- Panzor the Invincible
-Data:AddBoss(-16059, { instanceID = 230, level = 60, rare = true }) -- Theldren
+Data:AddBoss(3758, { instanceID = 230, order = 3500, level = 60, rare = true }) -- Theldren
 Data:AddBoss(228, { instanceID = 230, order = 1000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Lord Roccor", level = 51 }) -- Lord Roccor
 Data:AddBoss(229, { instanceID = 230, order = 2000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Houndmaster Grebmar", level = 52 }) -- Houndmaster Grebmar
 Data:AddBoss(230, { instanceID = 230, order = 3000 }) -- Ring of Law
-Data:AddBoss(3758, { instanceID = 230, order = 3500 }) -- Theldren
 Data:AddBoss(231, { instanceID = 230, order = 4000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Pyromancer Loregrain", level = 52 }) -- Pyromancer Loregrain
 Data:AddBoss(232, { instanceID = 230, order = 5000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Lord Incendius", level = 55 }) -- Lord Incendius
 Data:AddBoss(233, { instanceID = 230, order = 6000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Warder Stilgiss", level = 56 }) -- Warder Stilgiss
@@ -514,9 +514,8 @@ Data:AddInstance(329, {
     background = "Interface\\GLUES\\LOADINGSCREENS\\LoadScreenStrathome",
     backgroundCoords = { 0, 1, 0.305, 0.695 },
     entrance = { 1423, 31, 16 },
-    bosses = { -16101, 473, 474, 476, 475, 477, 478, 472, 479, 480, 481, 482, 483, 484, 2795, 2796, 2797, 2798, 2799, 2800, 3760 },
+    bosses = { 473, 474, 476, 475, 477, 478, 472, 479, 480, 481, 482, 483, 484, 2795, 2796, 2797, 2798, 2799, 2800, 3760 },
 })
-Data:AddBoss(-16101, { instanceID = 329 }) -- Jarien and Sothos
 Data:AddBoss(473, { instanceID = 329, order = 1000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Hearthsinger Forresten", level = 57 }) -- Hearthsinger Forresten
 Data:AddBoss(474, { instanceID = 329, order = 2000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Timmy the Cruel", level = 58 }) -- Timmy the Cruel
 Data:AddBoss(476, { instanceID = 329, order = 2500, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Commander Malor", level = 60 }) -- Malor the Zealous
@@ -612,14 +611,14 @@ Data:AddInstance(42901, {
     background = "Interface\\GLUES\\LOADINGSCREENS\\LoadScreenDireMaul",
     backgroundCoords = { 0, 1, 0.305, 0.695 },
     entrance = { 1444, 65, 30 },
-    bosses = { 343, 344, 345, 2792, 346, -16097 },
+    bosses = { 343, 344, 345, 2792, 346, 3759 },
 })
 Data:AddBoss(343, { instanceID = 42901, order = 0, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Zevrim Thornhoof", level = 57 }) -- Zevrim Thornhoof
 Data:AddBoss(344, { instanceID = 42901, order = 1000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Hydrospawn", level = 57 }) -- Hydrospawn
 Data:AddBoss(345, { instanceID = 42901, order = 2000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Lethtendris", level = 57 }) -- Lethtendris
 Data:AddBoss(2792, { instanceID = 42901, order = 2500, portrait = "Interface\\AddOns\\Spyglass\\assets\\bosses\\pusillin.blp", displayID = 7552, level = 57 }) -- Pusillin
 Data:AddBoss(346, { instanceID = 42901, order = 3000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Alzzin the Wildshaper", level = 58 }) -- Alzzin the Wildshaper
-Data:AddBoss(-16097, { instanceID = 42901, rare = true }) -- Isalien
+Data:AddBoss(3759, { instanceID = 42901, order = 3250, rare = true }) -- Isalien
 
 -- Dire Maul: West
 Data:AddInstance(42902, {

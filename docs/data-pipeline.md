@@ -23,9 +23,11 @@ non-English names above. It is never an item source.
 
 Several maps (Blackfathom Deeps, Gnomeregan, Sunken Temple) carry the same bosses more than once,
 for other difficulties (Season of Discovery raids, a second 5-player set). The client has one
-version of each dungeon, the normal 5-player one: per map, only the encounters of the first
-difficulty in `ENCOUNTER_DIFFICULTIES` (`src/reference.ts`: 0, 1, 201) the map has are kept, and
-the other ids are unknown to the tooling. Curated encounter ids absent from the selected build
+version of each dungeon, the normal 5-player one. The first matching difficulty in
+`ENCOUNTER_DIFFICULTIES` (`src/reference.ts`: 0, 1, 201) supplies the default roster. A curated
+dungeon encounter can select another supported row for the same map, including a boss present
+only at another normal difficulty. A curated boss takes precedence over a same-named default
+row. Curated encounter ids absent from the selected build
 are reported as `INFO` because they may belong to another WoW version; they do not block validation
 or generation.
 

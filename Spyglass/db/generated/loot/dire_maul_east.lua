@@ -47,7 +47,7 @@ Data:AddBossLoot(346, { -- Alzzin the Wildshaper
     { 18328, 0.193 }, -- Shadewood Cloak
 })
 
-Data:AddBossLoot(-16097, { -- Isalien
+Data:AddBossLoot(3759, { -- Isalien
     { 22314 }, -- Huntsman's Harpoon
     { 22472 }, -- Boots of Ferocity
     { 22315 }, -- Hammer of Revitalization

@@ -10,7 +10,7 @@
   "entrance": [1423, 31, 16],
   "encounters": [
     {
-      "id": -16101,
+      "id": 3760,
       "name": "Jarien and Sothos",
       "npc": 16101,
       "loot": [
@@ -903,11 +903,6 @@
           "chance": 0.265
         }
       ]
-    },
-    {
-      "id": 3760,
-      "name": "Jarien and Sothos",
-      "loot": []
     }
   ],
   "trash": [

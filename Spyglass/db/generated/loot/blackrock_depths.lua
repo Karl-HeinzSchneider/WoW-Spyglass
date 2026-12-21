@@ -61,7 +61,7 @@ Data:AddBossLoot(-8923, { -- Panzor the Invincible
     { 22245, 0.322 }, -- Soot Encrusted Footwear
 })
 
-Data:AddBossLoot(-16059, { -- Theldren
+Data:AddBossLoot(3758, { -- Theldren
     { 22305 }, -- Ironweave Mantle
     { 22330 }, -- Shroud of Arcane Mastery
     { 22317 }, -- Lefty's Brass Knuckle

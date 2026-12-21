@@ -182,6 +182,7 @@ Data:AddNames("ptBR", "bosses", {
     [2758] = "Ramoque",
     [2759] = "Flávio Lúcio",
     [2760] = "Basílio Taborda",
+    [2768] = "Grúdio",
     [2769] = "Precipitação Radioativa Viscosa",
     [2770] = "Eletrocutor 6000",
     [2771] = "Espanca-gente 9-60",

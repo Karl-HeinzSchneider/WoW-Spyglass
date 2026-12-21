@@ -3,7 +3,7 @@ local Data = Spyglass.Data
 
 -- Stratholme (map 329)
 
-Data:AddBossLoot(-16101, { -- Jarien and Sothos
+Data:AddBossLoot(3760, { -- Jarien and Sothos
     { 22301 }, -- Ironweave Robe
     { 22327 }, -- Amulet of the Redeemed
     { 22328 }, -- Legplates of Vigilance
