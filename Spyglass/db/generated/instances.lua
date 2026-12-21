@@ -654,7 +654,7 @@ Data:AddInstance(42903, {
     background = "Interface\\GLUES\\LOADINGSCREENS\\LoadScreenDireMaul",
     backgroundCoords = { 0, 1, 0.305, 0.695 },
     entrance = { 1444, 63, 25 },
-    bosses = { 362, 363, 364, 365, 366, 367, 368 },
+    bosses = { 362, 363, 364, 365, 366, 367, 368, -14353 },
 })
 Data:AddBoss(362, { instanceID = 42903, order = 8000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Guard Moldar", level = 59 }) -- Guard Mol'dar
 Data:AddBoss(363, { instanceID = 42903, order = 9000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Stomper Kreeg", level = 59 }) -- Stomper Kreeg
@@ -663,6 +663,7 @@ Data:AddBoss(365, { instanceID = 42903, order = 11000, portrait = "Interface\\En
 Data:AddBoss(366, { instanceID = 42903, order = 12000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-Captain Kromcrush", level = 61 }) -- Captain Kromcrush
 Data:AddBoss(367, { instanceID = 42903, order = 13000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-ChoRush the Observer", level = 60 }) -- Cho'Rush the Observer
 Data:AddBoss(368, { instanceID = 42903, order = 14000, portrait = "Interface\\EncounterJournal\\UI-EJ-BOSS-King Gordok", level = 62 }) -- King Gordok
+Data:AddBoss(-14353, { instanceID = 42903 }) -- Gordok Tribute Chest
 
 -- Blackwing Lair
 Data:AddInstance(469, {
