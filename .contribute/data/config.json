@@ -1,5 +1,5 @@
 {
-  "build": "1.60.2.71347",
+  "build": "1.60.2.71567",
   "locales": ["enUS", "deDE", "esES", "esMX", "frFR", "itIT", "koKR", "ptBR", "ruRU", "zhCN", "zhTW"],
   "excludeMaps": [13],
   "itemsPerFile": 2500
