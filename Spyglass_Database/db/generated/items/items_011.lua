@@ -3,6 +3,10 @@ local Data = Spyglass.Data
 
 -- { quality, itemLevel, reqLevel, classID, subclassID, slot, bind, icon, stats, sellPrice, stackCount, setID, expansionID, craftingReagent }; see Data.ITEM.
 Data:AddItems({
+    [280067] = { 3, 61, 56, 4, 3, "INVTYPE_WAIST", 1, 132501, { AGILITY = 17, DODGE_RATING = 12, RESISTANCE0_NAME = 202, STAMINA = 12 }, 15836, 1, 0, 0, false },
+    [280068] = { 3, 61, 56, 2, 13, "INVTYPE_WEAPON", 1, 134294, { ATTACK_POWER = 8, CRIT_RATING = 7, DAMAGE_PER_SECOND = 40.19 }, 54365, 1, 0, 0, false },
+    [280069] = { 3, 61, 56, 4, 3, "INVTYPE_WRIST", 1, 132607, { INTELLECT = 10, MANA_REGENERATION = 3, RESISTANCE0_NAME = 157, STAMINA = 13 }, 16367, 1, 0, 0, false },
+    [280070] = { 3, 61, 56, 4, 2, "INVTYPE_WAIST", 1, 132515, { AGILITY = 8, DEFENSE_SKILL_RATING = 9, RESISTANCE0_NAME = 97, SPIRIT = 8, STAMINA = 13 }, 13796, 1, 0, 0, false },
     [280071] = { 3, 61, 56, 4, 0, "INVTYPE_TRINKET", 1, 134396, { FIRE_RESISTANCE = 17, RESISTANCE2_NAME = 17 }, 19884, 1, 0, 0, false },
     [280072] = { 3, 61, 56, 4, 1, "INVTYPE_HEAD", 1, 133154, { INTELLECT = 16, RESISTANCE0_NAME = 70, SPELL_DAMAGE_DONE = 21, STAMINA = 18 }, 14971, 1, 0, 0, false },
     [280073] = { 3, 61, 56, 4, 4, "INVTYPE_CHEST", 1, 132742, { HIT_RATING = 10, RESISTANCE0_NAME = 637, SPIRIT = 19, STAMINA = 16, STRENGTH = 16 }, 35068, 1, 0, 0, false },
@@ -97,8 +101,8 @@ Data:AddItems({
     [280544] = { 4, 60, 60, 15, 5, "INVTYPE_NON_EQUIP_IGNORE", 1, 7749904, nil, 0, 1, 0, 0, false },
     [280567] = { 1, 1, 1, 0, 8, "INVTYPE_NON_EQUIP_IGNORE", 1, 133639, nil, 0, 1, 0, 0, false },
     [280573] = { 4, 72, 60, 4, 0, "INVTYPE_TRINKET", 1, 134229, { EXPERTISE_RATING = 11 }, 48347, 1, 0, 0, false },
-    [280579] = { 4, 60, 60, 15, 5, "INVTYPE_NON_EQUIP_IGNORE", 3, 7967614, nil, 0, 1, 0, 0, false },
-    [280603] = { 4, 60, 60, 15, 5, "INVTYPE_NON_EQUIP_IGNORE", 3, 7949972, nil, 0, 1, 0, 0, false },
+    [280579] = { 4, 60, 60, 15, 5, "INVTYPE_NON_EQUIP_IGNORE", 1, 7967614, nil, 0, 1, 0, 0, false },
+    [280603] = { 4, 60, 60, 15, 5, "INVTYPE_NON_EQUIP_IGNORE", 1, 7949972, nil, 0, 1, 0, 0, false },
     [280604] = { 3, 40, 1, 2, 5, "INVTYPE_2HWEAPON", 1, 133522, { DAMAGE_PER_SECOND = 35.56, STAMINA = 15, STRENGTH = 16 }, 16235, 1, 0, 0, false },
     [280605] = { 3, 40, 1, 2, 13, "INVTYPE_WEAPONMAINHAND", 1, 135606, { DAMAGE_PER_SECOND = 18.13, SPELL_DAMAGE_DONE = 28, SPELL_HEALING_DONE = 86, STAMINA = 5 }, 13035, 1, 0, 0, false },
     [280607] = { 3, 40, 1, 2, 13, "INVTYPE_WEAPONMAINHAND", 1, 135600, { DAMAGE_PER_SECOND = 18.18, INTELLECT = 6, SPELL_POWER = 46 }, 13133, 1, 0, 0, false },
@@ -779,6 +783,7 @@ Data:AddItems({
     [286010] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 135127, nil, 0, 1, 0, 0, false },
     [286011] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 237277, nil, 0, 1, 0, 0, false },
     [286012] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 961616, nil, 0, 1, 0, 0, false },
+    [286014] = { 4, 65, 60, 4, 0, "INVTYPE_TRINKET", 1, 237377, nil, 0, 1, 0, 0, false },
     [286017] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 237424, nil, 0, 6, 0, 0, false },
     [286069] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 134857, nil, 0, 1, 0, 0, false },
     [286075] = { 1, 1, 1, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 134151, nil, 0, 1, 0, 0, false },
@@ -865,7 +870,7 @@ Data:AddItems({
     [286405] = { 1, 1, 1, 0, 8, "INVTYPE_NON_EQUIP_IGNORE", 0, 133940, nil, 50, 20, 0, 0, false },
     [286408] = { 3, 58, 0, 2, 8, "INVTYPE_2HWEAPON", 1, 135326, { CRIT_RATING = 14, DAMAGE_PER_SECOND = 49.71, SPELL_POWER = 18, STRENGTH = 22 }, 44863, 1, 0, 0, false },
     [286411] = { 0, 1, 1, 15, 0, "INVTYPE_NON_EQUIP_IGNORE", 0, 960686, nil, 7, 20, 0, 0, false },
-    [286415] = { 4, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 465875, nil, 0, 1, 0, 0, false },
+    [286415] = { 3, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 465875, nil, 0, 1, 0, 0, false },
     [286424] = { 0, 1, 1, 2, 7, "INVTYPE_WEAPON", 0, 135325, { DAMAGE_PER_SECOND = 0.75 }, 3, 1, 0, 0, false },
     [286425] = { 0, 1, 1, 2, 7, "INVTYPE_WEAPON", 0, 135325, { DAMAGE_PER_SECOND = 0.75 }, 3, 1, 0, 0, false },
     [286426] = { 2, 15, 0, 4, 1, "INVTYPE_CLOAK", 1, 133766, { ATTACK_POWER = 1, RESISTANCE0_NAME = 14, SPELL_DAMAGE_DONE = 1, STAMINA = 1 }, 213, 1, 0, 0, false },

@@ -55219,7 +55219,7 @@
     "subclassID": 6,
     "slot": "INVTYPE_2HWEAPON",
     "bind": 1,
-    "icon": 5199689,
+    "icon": 7957673,
     "sellPrice": 134446,
     "stackCount": 1,
     "setID": 0,
@@ -62257,6 +62257,32 @@
       "SPIRIT": 16
     }
   },
+  "278948": {
+    "names": {
+      "enUS": "Destructive Bindings"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_WRIST",
+    "bind": 1,
+    "icon": 132600,
+    "sellPrice": 29339,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 11,
+      "HASTE_RATING": 11,
+      "HIT_RATING": 11,
+      "RESISTANCE0_NAME": 94,
+      "STAMINA": 11,
+      "STRENGTH": 12
+    }
+  },
   "278951": {
     "names": {
       "enUS": "Darklash Girdle"
@@ -62968,6 +62994,31 @@
       "STAMINA": 11
     }
   },
+  "278987": {
+    "names": {
+      "enUS": "Doomwarden Spaulders"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 2,
+    "slot": "INVTYPE_SHOULDER",
+    "bind": 1,
+    "icon": 135047,
+    "sellPrice": 43601,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "DEFENSE_SKILL_RATING": 9,
+      "EXPERTISE_RATING": 12,
+      "RESISTANCE0_NAME": 161,
+      "STAMINA": 24,
+      "STRENGTH": 17
+    }
+  },
   "278988": {
     "names": {
       "enUS": "Legionmaster's Handgrips"
@@ -62992,6 +63043,32 @@
       "SPELL_PENETRATION": 4,
       "SPELL_POWER": 23,
       "STAMINA": 12
+    }
+  },
+  "278989": {
+    "names": {
+      "enUS": "Worldbreaker Belt"
+    },
+    "quality": 4,
+    "itemLevel": 72,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_WAIST",
+    "bind": 1,
+    "icon": 236902,
+    "sellPrice": 41124,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "CRIT_RATING": 7,
+      "INTELLECT": 8,
+      "RESISTANCE0_NAME": 458,
+      "SPELL_POWER": 13,
+      "STAMINA": 8,
+      "STRENGTH": 27
     }
   },
   "278990": {

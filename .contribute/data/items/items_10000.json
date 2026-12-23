@@ -72192,6 +72192,30 @@
       "STRENGTH": 18
     }
   },
+  "14867": {
+    "names": {
+      "enUS": "Warleader's Leggings"
+    },
+    "quality": 2,
+    "itemLevel": 62,
+    "reqLevel": 57,
+    "classID": 4,
+    "subclassID": 4,
+    "slot": "INVTYPE_LEGS",
+    "bind": 2,
+    "icon": 134583,
+    "sellPrice": 17802,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false,
+    "stats": {
+      "AGILITY": 7,
+      "RESISTANCE0_NAME": 515,
+      "STAMINA": 18,
+      "STRENGTH": 15
+    }
+  },
   "14868": {
     "names": {
       "enUS": "Warleader's Shoulders"

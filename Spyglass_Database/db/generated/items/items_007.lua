@@ -3,6 +3,7 @@ local Data = Spyglass.Data
 
 -- { quality, itemLevel, reqLevel, classID, subclassID, slot, bind, icon, stats, sellPrice, stackCount, setID, expansionID, craftingReagent }; see Data.ITEM.
 Data:AddItems({
+    [20524] = { 3, 52, 0, 4, 2, "INVTYPE_LEGS", 1, 134599, { INTELLECT = 12, RESISTANCE0_NAME = 252, RESISTANCE5_NAME = 6, SHADOW_RESISTANCE = 6, SPIRIT = 6 }, 15146, 1, 0, 0, false },
     [20525] = { 3, 52, 0, 4, 0, "INVTYPE_TRINKET", 1, 136069, nil, 0, 1, 0, 0, false },
     [20526] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 0, 134938, nil, 500, 20, 0, 0, false },
     [20527] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 0, 134938, nil, 500, 20, 0, 0, false },
@@ -630,8 +631,8 @@ Data:AddItems({
     [21521] = { 4, 76, 60, 2, 7, "INVTYPE_WEAPONMAINHAND", 1, 135361, { DAMAGE_PER_SECOND = 38.41, INTELLECT = 9, SPELL_POWER = 104, SPIRIT = 7, STAMINA = 17 }, 137911, 1, 0, 0, false },
     [21522] = { 4, 76, 60, 2, 15, "INVTYPE_WEAPON", 1, 135661, { AGILITY = 13, DAMAGE_PER_SECOND = 57.35, STAMINA = 14, STRENGTH = 9 }, 142269, 1, 0, 0, false },
     [21523] = { 4, 76, 60, 2, 15, "INVTYPE_WEAPONMAINHAND", 1, 135665, { DAMAGE_PER_SECOND = 38.33, INTELLECT = 14, SPELL_DAMAGE_DONE = 65, SPELL_HEALING_DONE = 195, SPIRIT = 13, STAMINA = 9 }, 142805, 1, 0, 0, false },
-    [21524] = { 2, 1, 0, 4, 1, "INVTYPE_HEAD", 1, 133169, { RESISTANCE0_NAME = 2 }, 1, 1, 0, 0, false },
-    [21525] = { 2, 1, 0, 4, 1, "INVTYPE_HEAD", 1, 133170, { RESISTANCE0_NAME = 2 }, 1, 1, 0, 0, false },
+    [21524] = { 2, 1, 0, 4, 5, "INVTYPE_HEAD", 1, 133169, nil, 1, 1, 0, 0, false },
+    [21525] = { 2, 1, 0, 4, 5, "INVTYPE_HEAD", 1, 133170, nil, 1, 1, 0, 0, false },
     [21526] = { 4, 77, 60, 4, 0, "INVTYPE_FINGER", 1, 133377, { FROST_RESISTANCE = 20, RESISTANCE4_NAME = 20, STAMINA = 19 }, 828085, 1, 0, 0, false },
     [21527] = { 4, 77, 60, 4, 1, "INVTYPE_ROBE", 1, 132672, { FIRE_RESISTANCE = 30, FROST_DAMAGE_DONE = 39, INTELLECT = 17, RESISTANCE0_NAME = 117, RESISTANCE2_NAME = 30, STAMINA = 17 }, 60872, 1, 0, 0, false },
     [21528] = { 2, 60, 0, 15, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 133650, nil, 0, 1, 0, 0, false },
@@ -1740,7 +1741,7 @@ Data:AddItems({
     [34262] = { 2, 1, 0, 9, 1, "INVTYPE_NON_EQUIP_IGNORE", 1, 134939, nil, 1250, 1, 0, 0, false },
     [34319] = { 2, 1, 0, 9, 2, "INVTYPE_NON_EQUIP_IGNORE", 1, 134942, nil, 1250, 1, 0, 0, false },
     [44803] = { 2, 1, 0, 4, 5, "INVTYPE_HEAD", 2, 254859, nil, 50, 1, 0, 0, false },
-    [46102] = { 4, 60, 60, 15, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 132253, nil, 0, 1, 0, 0, false },
+    [46102] = { 4, 60, 60, 15, 5, "INVTYPE_NON_EQUIP_IGNORE", 1, 132253, nil, 0, 1, 0, 0, false },
     [46362] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 132193, nil, 0, 1, 0, 0, false },
     [49311] = { 0, 1, 1, 2, 10, "INVTYPE_2HWEAPON", 0, 135145, { DAMAGE_PER_SECOND = 0.83 }, 3, 1, 0, 0, false },
     [49715] = { 2, 1, 0, 4, 5, "INVTYPE_HEAD", 1, 133436, nil, 0, 1, 0, 0, false },
@@ -2502,5 +2503,4 @@ Data:AddItems({
     [216618] = { 1, 1, 1, 15, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 133640, nil, 0, 1, 0, 0, false },
     [216619] = { 2, 33, 0, 0, 8, "INVTYPE_NON_EQUIP_IGNORE", 1, 134057, nil, 0, 30, 0, 0, false },
     [216633] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 1, 133882, nil, 0, 1, 0, 0, false },
-    [216634] = { 1, 1, 0, 12, 0, "INVTYPE_NON_EQUIP_IGNORE", 4, 133012, nil, 0, 3, 0, 0, false },
 })

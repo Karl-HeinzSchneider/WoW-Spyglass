@@ -25,7 +25,7 @@
     "itemLevel": 60,
     "reqLevel": 60,
     "classID": 15,
-    "subclassID": 0,
+    "subclassID": 5,
     "slot": "INVTYPE_NON_EQUIP_IGNORE",
     "bind": 1,
     "icon": 132253,

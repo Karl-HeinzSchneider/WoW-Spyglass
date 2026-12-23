@@ -3,6 +3,7 @@ local Data = Spyglass.Data
 
 -- { quality, itemLevel, reqLevel, classID, subclassID, slot, bind, icon, stats, sellPrice, stackCount, setID, expansionID, craftingReagent }; see Data.ITEM.
 Data:AddItems({
+    [16498] = { 3, 63, 58, 4, 2, "INVTYPE_FEET", 1, 132539, { AGILITY = 11, RESISTANCE0_NAME = 121, STAMINA = 18 }, 10360, 1, 347, 0, false },
     [16499] = { 3, 63, 58, 4, 2, "INVTYPE_HAND", 1, 132949, { AGILITY = 10, ATTACK_POWER = 32, RESISTANCE0_NAME = 110, STAMINA = 15 }, 6932, 1, 347, 0, false },
     [16500] = { 3, 60, 55, 4, 2, "INVTYPE_WAIST", 1, 132495, { AGILITY = 15, RESISTANCE0_NAME = 95, STAMINA = 14, STRENGTH = 9 }, 6011, 1, 0, 0, false },
     [16501] = { 3, 63, 58, 4, 2, "INVTYPE_SHOULDER", 1, 135038, { AGILITY = 10, INTELLECT = 6, RESISTANCE0_NAME = 132, SPELL_POWER = 8, SPIRIT = 10, STAMINA = 10, STRENGTH = 10 }, 10479, 1, 0, 0, false },
@@ -2502,5 +2503,4 @@ Data:AddItems({
     [20520] = { 2, 55, 0, 7, 11, "INVTYPE_NON_EQUIP_IGNORE", 0, 136192, nil, 2000, 20, 0, 0, true },
     [20521] = { 3, 52, 0, 4, 4, "INVTYPE_HEAD", 1, 133069, { CRIT_RATING = 14, HIT_RATING = 10, RESISTANCE0_NAME = 445, SPIRIT = 9, STRENGTH = 18 }, 16666, 1, 0, 0, false },
     [20522] = { 3, 52, 0, 2, 10, "INVTYPE_2HWEAPON", 1, 135157, { AGILITY = 16, DAMAGE_PER_SECOND = 45, RESISTANCE0_NAME = 110, STRENGTH = 17 }, 41554, 1, 0, 0, false },
-    [20524] = { 3, 52, 0, 4, 2, "INVTYPE_LEGS", 1, 134599, { INTELLECT = 12, RESISTANCE0_NAME = 252, RESISTANCE5_NAME = 6, SHADOW_RESISTANCE = 6, SPIRIT = 6 }, 15146, 1, 0, 0, false },
 })

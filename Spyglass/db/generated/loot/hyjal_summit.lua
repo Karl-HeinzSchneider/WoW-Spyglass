@@ -268,7 +268,7 @@ Data:AddBossLoot(3349, { -- The Wild King
     { 280208 }, -- Bracers of the Unmade King
     { 278478 }, -- Temerabor, Greatsword of Reckoning
     { 280212 }, -- Band of Fallen Ambition
-    { 280603 }, -- Gray Druid Moose Mount
+    { 280603 }, -- Mossmane Groverunner
 })
 
 Data:AddTrashLoot(2981, {

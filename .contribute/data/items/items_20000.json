@@ -23315,7 +23315,7 @@
     "itemLevel": 1,
     "reqLevel": 0,
     "classID": 4,
-    "subclassID": 1,
+    "subclassID": 5,
     "slot": "INVTYPE_HEAD",
     "bind": 1,
     "icon": 133169,
@@ -23323,10 +23323,7 @@
     "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
-    "craftingReagent": false,
-    "stats": {
-      "RESISTANCE0_NAME": 2
-    }
+    "craftingReagent": false
   },
   "21525": {
     "names": {
@@ -23336,7 +23333,7 @@
     "itemLevel": 1,
     "reqLevel": 0,
     "classID": 4,
-    "subclassID": 1,
+    "subclassID": 5,
     "slot": "INVTYPE_HEAD",
     "bind": 1,
     "icon": 133170,
@@ -23344,10 +23341,7 @@
     "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
-    "craftingReagent": false,
-    "stats": {
-      "RESISTANCE0_NAME": 2
-    }
+    "craftingReagent": false
   },
   "21526": {
     "names": {

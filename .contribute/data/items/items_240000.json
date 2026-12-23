@@ -7609,7 +7609,7 @@
     "classID": 9,
     "subclassID": 8,
     "slot": "INVTYPE_NON_EQUIP_IGNORE",
-    "bind": 1,
+    "bind": 0,
     "icon": 134327,
     "sellPrice": 2000,
     "stackCount": 1,

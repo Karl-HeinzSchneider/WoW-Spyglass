@@ -8593,23 +8593,23 @@
       "enUS": "Twisted Bough of the World Tree"
     },
     "quality": 4,
-    "itemLevel": 62,
+    "itemLevel": 65,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 10,
     "slot": "INVTYPE_2HWEAPON",
     "bind": 1,
     "icon": 7957679,
-    "sellPrice": 95294,
+    "sellPrice": 110315,
     "stackCount": 1,
     "setID": 0,
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 43.5,
-      "INTELLECT": 36,
-      "SPELL_DAMAGE_DONE": 56,
-      "SPELL_HEALING_DONE": 169,
+      "DAMAGE_PER_SECOND": 45.67,
+      "INTELLECT": 38,
+      "SPELL_DAMAGE_DONE": 58,
+      "SPELL_HEALING_DONE": 176,
       "SPIRIT": 15,
       "STAMINA": 10
     }
@@ -8619,7 +8619,7 @@
       "enUS": "Bough of the World Tree"
     },
     "quality": 4,
-    "itemLevel": 65,
+    "itemLevel": 70,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 10,
@@ -8632,12 +8632,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 45.67,
-      "INTELLECT": 38,
-      "SPELL_DAMAGE_DONE": 58,
-      "SPELL_HEALING_DONE": 176,
-      "SPIRIT": 15,
-      "STAMINA": 10
+      "DAMAGE_PER_SECOND": 49.83,
+      "INTELLECT": 39,
+      "SPELL_DAMAGE_DONE": 61,
+      "SPELL_HEALING_DONE": 184,
+      "SPIRIT": 16,
+      "STAMINA": 11
     }
   },
   "266153": {
@@ -8645,7 +8645,7 @@
       "enUS": "Taldramir, the Whispering Wood"
     },
     "quality": 5,
-    "itemLevel": 65,
+    "itemLevel": 72,
     "reqLevel": 60,
     "classID": 2,
     "subclassID": 10,
@@ -8658,12 +8658,12 @@
     "expansionID": 0,
     "craftingReagent": false,
     "stats": {
-      "DAMAGE_PER_SECOND": 45.67,
-      "INTELLECT": 38,
-      "SPELL_DAMAGE_DONE": 58,
-      "SPELL_HEALING_DONE": 176,
-      "SPIRIT": 15,
-      "STAMINA": 10
+      "DAMAGE_PER_SECOND": 51.67,
+      "INTELLECT": 40,
+      "SPELL_DAMAGE_DONE": 62,
+      "SPELL_HEALING_DONE": 188,
+      "SPIRIT": 16,
+      "STAMINA": 11
     }
   },
   "266154": {

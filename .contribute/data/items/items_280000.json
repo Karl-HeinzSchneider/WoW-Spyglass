@@ -2912,7 +2912,7 @@
   },
   "280579": {
     "names": {
-      "enUS": "Gray Warden Saber Mount"
+      "enUS": "Shadowsong Prowler"
     },
     "quality": 4,
     "itemLevel": 60,
@@ -2920,7 +2920,7 @@
     "classID": 15,
     "subclassID": 5,
     "slot": "INVTYPE_NON_EQUIP_IGNORE",
-    "bind": 3,
+    "bind": 1,
     "icon": 7967614,
     "sellPrice": 0,
     "stackCount": 1,
@@ -2930,7 +2930,7 @@
   },
   "280603": {
     "names": {
-      "enUS": "Gray Druid Moose Mount"
+      "enUS": "Mossmane Groverunner"
     },
     "quality": 4,
     "itemLevel": 60,
@@ -2938,7 +2938,7 @@
     "classID": 15,
     "subclassID": 5,
     "slot": "INVTYPE_NON_EQUIP_IGNORE",
-    "bind": 3,
+    "bind": 1,
     "icon": 7949972,
     "sellPrice": 0,
     "stackCount": 1,
@@ -17889,6 +17889,24 @@
     "expansionID": 0,
     "craftingReagent": false
   },
+  "286014": {
+    "names": {
+      "enUS": "Ravenlock's War Horn"
+    },
+    "quality": 4,
+    "itemLevel": 65,
+    "reqLevel": 60,
+    "classID": 4,
+    "subclassID": 0,
+    "slot": "INVTYPE_TRINKET",
+    "bind": 1,
+    "icon": 237377,
+    "sellPrice": 0,
+    "stackCount": 1,
+    "setID": 0,
+    "expansionID": 0,
+    "craftingReagent": false
+  },
   "286017": {
     "names": {
       "enUS": "Dewy Lasher Frond"
@@ -19453,7 +19471,7 @@
     "names": {
       "enUS": "Reliquary of Tyr"
     },
-    "quality": 4,
+    "quality": 3,
     "itemLevel": 1,
     "reqLevel": 0,
     "classID": 12,
