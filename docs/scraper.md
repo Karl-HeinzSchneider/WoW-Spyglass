@@ -6,10 +6,10 @@ How `Spyglass_Scraper` records the data the repository is built from. The contri
 [data-pipeline.md](data-pipeline.md).
 
 Everything lives in `src/discovery.lua` (`app.discovery`), apart from the two windows at the end.
-Scans and loot observations are both written to `SpyglassScraperDB.global.discovered` and
-merged into `Spyglass.Data` (tracked in `module.merged`). Loot observations are merged immediately.
-Scanned items are merged on the scan timer and flushed when the scan ends, so an entire batch
-shares its cache invalidations and browser refreshes. Trainer snapshots are saved alongside them for import.
+Scans and loot observations are both written to `SpyglassScraperDB.global.discovered`.
+Item metadata is merged into `Spyglass.Data` (tracked in `module.merged`). Scanned items are merged
+on the scan timer and flushed when the scan ends, so an entire batch shares its cache invalidations
+and browser refreshes. Boss kill and drop counts and trainer snapshots are saved for export.
 
 New items found by a scan or loot observation appear in your local chat as item links when the
 client provides a link. Click a link to inspect the item, or Shift-click it with the chat input
@@ -50,8 +50,13 @@ matches dungeon activities and writes `.contribute/data/dungeon-levels.json`.
 ## Loot observation
 
 In **Settings > AddOns > Spyglass Scraper**, **Automatically collect mob drops** controls
-passive collection from loot windows, group rolls and boss encounters. It is enabled by default
-and applies account-wide. Manual scans and trainer snapshots remain available.
+passive collection from loot windows, group rolls and boss encounters. It is off by default
+and applies account-wide. Manual scans and trainer snapshots remain available. Item tooltips and
+the browser use curated boss loot tables.
+
+On the first startup after upgrading, the scraper clears previously observed boss kill and drop
+counts because older versions could misattribute loot. Item records, trainer snapshots, scan
+progress and explicit collection settings are preserved. Future observations survive reloads.
 
 **Delete scraper cache** asks for confirmation, stops any active item scan, and clears collected
 items, boss kill and drop counts, and trainer snapshots. The UI reloads to remove discoveries
